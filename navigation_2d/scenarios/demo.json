@@ -1,0 +1,94 @@
+{
+  "task_id": "demo_carry_detour",
+  "seed": 42,
+  "planner": "astar",
+  "map": [
+    "###############",
+    "#.............#",
+    "#....#........#",
+    "#....#........#",
+    "#.............#",
+    "#....#........#",
+    "#....#........#",
+    "#.............#",
+    "###############"
+  ],
+  "start": [
+    1,
+    1
+  ],
+  "destination": [
+    12,
+    6
+  ],
+  "objects": [
+    {
+      "id": "box_1",
+      "category": "box",
+      "position": [
+        3,
+        2
+      ]
+    },
+    {
+      "id": "bottle_1",
+      "category": "bottle",
+      "position": [
+        9,
+        2
+      ]
+    },
+    {
+      "id": "tool_1",
+      "category": "tool",
+      "position": [
+        3,
+        6
+      ]
+    }
+  ],
+  "faults": [
+    {
+      "type": "path_blocked",
+      "step": 4,
+      "position": [
+        3,
+        3
+      ]
+    },
+    {
+      "type": "lidar_dropout",
+      "step": 8,
+      "duration": 2
+    }
+  ],
+  "robot": {
+    "name": "B-01",
+    "radius_m": 0.22
+  },
+  "work_areas": {
+    "west_picking": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "east_picking": [
+      [
+        9,
+        2
+      ]
+    ],
+    "drop_station": [
+      [
+        12,
+        6
+      ]
+    ]
+  },
+  "scan_directions": 8
+}

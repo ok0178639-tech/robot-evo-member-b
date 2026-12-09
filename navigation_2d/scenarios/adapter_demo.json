@@ -1,0 +1,70 @@
+{
+  "task_id": "baseline_001",
+  "seed": 42,
+  "planner": "astar",
+  "start": [
+    1,
+    1
+  ],
+  "destination": [
+    12,
+    6
+  ],
+  "objects": [
+    {
+      "id": "box_1",
+      "category": "box",
+      "position": [
+        3,
+        2
+      ]
+    },
+    {
+      "id": "bottle_1",
+      "category": "bottle",
+      "position": [
+        9,
+        2
+      ]
+    },
+    {
+      "id": "tool_1",
+      "category": "tool",
+      "position": [
+        3,
+        6
+      ]
+    }
+  ],
+  "faults": [],
+  "map_file": "indoor_map.json",
+  "robot_file": "compact_robot.json",
+  "data_source": {
+    "mode": "simulation"
+  },
+  "work_areas": {
+    "west_picking": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "east_picking": [
+      [
+        9,
+        2
+      ]
+    ],
+    "drop_station": [
+      [
+        12,
+        6
+      ]
+    ]
+  },
+  "scan_directions": 8
+}

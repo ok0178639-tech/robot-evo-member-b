@@ -1,0 +1,457 @@
+[
+  {
+    "step": 0,
+    "event": "reset",
+    "position": [
+      1,
+      7
+    ]
+  },
+  {
+    "step": 0,
+    "event": "task_order",
+    "object_id": "box_1",
+    "strategy": "nearest"
+  },
+  {
+    "step": 1,
+    "event": "fault_injected",
+    "failure": "kidnap"
+  },
+  {
+    "step": 1,
+    "event": "localization_hold",
+    "verdict": "wait",
+    "raw_candidates": 1,
+    "fused_candidates": 1,
+    "frames": 1
+  },
+  {
+    "step": 2,
+    "event": "localization_mismatch",
+    "cause": "kidnap",
+    "command_prediction": [
+      1,
+      7
+    ],
+    "expected": [
+      12,
+      0,
+      0,
+      6,
+      0,
+      3,
+      0,
+      0
+    ],
+    "observed": [
+      4,
+      3,
+      1,
+      3,
+      3,
+      4,
+      3,
+      3
+    ],
+    "candidate_count": 1,
+    "before": [
+      1,
+      7
+    ]
+  },
+  {
+    "step": 2,
+    "event": "recovery",
+    "failure": "kidnap",
+    "action": "scan_match_relocalization",
+    "position": [
+      9,
+      5
+    ]
+  },
+  {
+    "step": 5,
+    "event": "localization_hold",
+    "verdict": "wait",
+    "raw_candidates": 2,
+    "fused_candidates": 2,
+    "frames": 1
+  },
+  {
+    "step": 6,
+    "event": "localization_hold",
+    "verdict": "wait",
+    "raw_candidates": 2,
+    "fused_candidates": 2,
+    "frames": 2
+  },
+  {
+    "step": 7,
+    "event": "navigation_arrived",
+    "goal": [
+      3,
+      6
+    ]
+  },
+  {
+    "step": 7,
+    "event": "identified",
+    "object_id": "box_1",
+    "category": "box",
+    "rgb": [
+      204,
+      111,
+      51
+    ],
+    "position": [
+      3,
+      6
+    ]
+  },
+  {
+    "step": 7,
+    "event": "manipulation",
+    "action": "pick",
+    "object_id": "box_1",
+    "position": [
+      3,
+      6
+    ],
+    "success": true
+  },
+  {
+    "step": 12,
+    "event": "localization_hold",
+    "verdict": "wait",
+    "raw_candidates": 2,
+    "fused_candidates": 2,
+    "frames": 1
+  },
+  {
+    "step": 14,
+    "event": "localization_hold",
+    "verdict": "wait",
+    "raw_candidates": 2,
+    "fused_candidates": 2,
+    "frames": 1
+  },
+  {
+    "step": 15,
+    "event": "navigation_arrived",
+    "goal": [
+      12,
+      2
+    ]
+  },
+  {
+    "step": 15,
+    "event": "manipulation",
+    "action": "place",
+    "object_id": "box_1",
+    "position": [
+      12,
+      2
+    ],
+    "success": true
+  },
+  {
+    "step": 15,
+    "event": "task_order",
+    "object_id": "bottle_1",
+    "strategy": "nearest"
+  },
+  {
+    "step": 16,
+    "event": "localization_hold",
+    "verdict": "wait",
+    "raw_candidates": 3,
+    "fused_candidates": 3,
+    "frames": 1
+  },
+  {
+    "step": 17,
+    "event": "localization_hold",
+    "verdict": "wait",
+    "raw_candidates": 2,
+    "fused_candidates": 2,
+    "frames": 2
+  },
+  {
+    "step": 18,
+    "event": "localization_hold",
+    "verdict": "wait",
+    "raw_candidates": 2,
+    "fused_candidates": 2,
+    "frames": 3
+  },
+  {
+    "step": 20,
+    "event": "localization_hold",
+    "verdict": "wait",
+    "raw_candidates": 2,
+    "fused_candidates": 2,
+    "frames": 1
+  },
+  {
+    "step": 22,
+    "event": "localization_hold",
+    "verdict": "wait",
+    "raw_candidates": 4,
+    "fused_candidates": 4,
+    "frames": 1
+  },
+  {
+    "step": 23,
+    "event": "localization_hold",
+    "verdict": "wait",
+    "raw_candidates": 2,
+    "fused_candidates": 2,
+    "frames": 2
+  },
+  {
+    "step": 24,
+    "event": "navigation_arrived",
+    "goal": [
+      9,
+      6
+    ]
+  },
+  {
+    "step": 24,
+    "event": "identified",
+    "object_id": "bottle_1",
+    "category": "bottle",
+    "rgb": [
+      61,
+      157,
+      209
+    ],
+    "position": [
+      9,
+      6
+    ]
+  },
+  {
+    "step": 24,
+    "event": "manipulation",
+    "action": "pick",
+    "object_id": "bottle_1",
+    "position": [
+      9,
+      6
+    ],
+    "success": true
+  },
+  {
+    "step": 27,
+    "event": "localization_hold",
+    "verdict": "wait",
+    "raw_candidates": 4,
+    "fused_candidates": 4,
+    "frames": 1
+  },
+  {
+    "step": 28,
+    "event": "navigation_arrived",
+    "goal": [
+      12,
+      2
+    ]
+  },
+  {
+    "step": 28,
+    "event": "manipulation",
+    "action": "place",
+    "object_id": "bottle_1",
+    "position": [
+      12,
+      2
+    ],
+    "success": true
+  },
+  {
+    "step": 28,
+    "event": "task_order",
+    "object_id": "tool_1",
+    "strategy": "nearest"
+  },
+  {
+    "step": 29,
+    "event": "localization_hold",
+    "verdict": "wait",
+    "raw_candidates": 2,
+    "fused_candidates": 2,
+    "frames": 1
+  },
+  {
+    "step": 31,
+    "event": "localization_hold",
+    "verdict": "wait",
+    "raw_candidates": 2,
+    "fused_candidates": 2,
+    "frames": 1
+  },
+  {
+    "step": 33,
+    "event": "localization_hold",
+    "verdict": "wait",
+    "raw_candidates": 2,
+    "fused_candidates": 2,
+    "frames": 1
+  },
+  {
+    "step": 36,
+    "event": "localization_hold",
+    "verdict": "wait",
+    "raw_candidates": 2,
+    "fused_candidates": 2,
+    "frames": 1
+  },
+  {
+    "step": 37,
+    "event": "localization_hold",
+    "verdict": "wait",
+    "raw_candidates": 2,
+    "fused_candidates": 2,
+    "frames": 2
+  },
+  {
+    "step": 38,
+    "event": "navigation_arrived",
+    "goal": [
+      3,
+      2
+    ]
+  },
+  {
+    "step": 38,
+    "event": "identified",
+    "object_id": "tool_1",
+    "category": "tool",
+    "rgb": [
+      137,
+      96,
+      182
+    ],
+    "position": [
+      3,
+      2
+    ]
+  },
+  {
+    "step": 38,
+    "event": "manipulation",
+    "action": "pick",
+    "object_id": "tool_1",
+    "position": [
+      3,
+      2
+    ],
+    "success": true
+  },
+  {
+    "step": 43,
+    "event": "localization_hold",
+    "verdict": "wait",
+    "raw_candidates": 2,
+    "fused_candidates": 2,
+    "frames": 1
+  },
+  {
+    "step": 44,
+    "event": "navigation_arrived",
+    "goal": [
+      12,
+      2
+    ]
+  },
+  {
+    "step": 44,
+    "event": "manipulation",
+    "action": "place",
+    "object_id": "tool_1",
+    "position": [
+      12,
+      2
+    ],
+    "success": true
+  },
+  {
+    "step": 46,
+    "event": "localization_hold",
+    "verdict": "wait",
+    "raw_candidates": 3,
+    "fused_candidates": 3,
+    "frames": 1
+  },
+  {
+    "step": 47,
+    "event": "localization_hold",
+    "verdict": "wait",
+    "raw_candidates": 3,
+    "fused_candidates": 3,
+    "frames": 2
+  },
+  {
+    "step": 48,
+    "event": "localization_hold",
+    "verdict": "wait",
+    "raw_candidates": 2,
+    "fused_candidates": 2,
+    "frames": 3
+  },
+  {
+    "step": 50,
+    "event": "localization_hold",
+    "verdict": "wait",
+    "raw_candidates": 2,
+    "fused_candidates": 2,
+    "frames": 1
+  },
+  {
+    "step": 52,
+    "event": "localization_hold",
+    "verdict": "wait",
+    "raw_candidates": 3,
+    "fused_candidates": 3,
+    "frames": 1
+  },
+  {
+    "step": 53,
+    "event": "localization_hold",
+    "verdict": "wait",
+    "raw_candidates": 2,
+    "fused_candidates": 2,
+    "frames": 2
+  },
+  {
+    "step": 54,
+    "event": "localization_hold",
+    "verdict": "wait",
+    "raw_candidates": 2,
+    "fused_candidates": 2,
+    "frames": 3
+  },
+  {
+    "step": 58,
+    "event": "localization_hold",
+    "verdict": "wait",
+    "raw_candidates": 2,
+    "fused_candidates": 2,
+    "frames": 1
+  },
+  {
+    "step": 60,
+    "event": "navigation_arrived",
+    "goal": [
+      1,
+      7
+    ]
+  },
+  {
+    "step": 60,
+    "event": "task_finished",
+    "success": true
+  }
+]

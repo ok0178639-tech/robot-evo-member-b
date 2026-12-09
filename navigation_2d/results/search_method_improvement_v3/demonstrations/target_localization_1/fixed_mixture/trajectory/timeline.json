@@ -1,0 +1,7619 @@
+[
+  {
+    "step": 0,
+    "label": "reset",
+    "details": {
+      "step": 0,
+      "event": "reset",
+      "position": [
+        1,
+        7
+      ]
+    },
+    "pos": [
+      1,
+      7
+    ],
+    "estimate": [
+      1,
+      7
+    ],
+    "heading": [
+      1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          3,
+          2
+        ],
+        "state": "available"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [],
+    "gap": 0.28
+  },
+  {
+    "step": 0,
+    "label": "task_order",
+    "details": {
+      "step": 0,
+      "event": "task_order",
+      "object_id": "tool_1",
+      "strategy": "input"
+    },
+    "pos": [
+      1,
+      7
+    ],
+    "estimate": [
+      1,
+      7
+    ],
+    "heading": [
+      1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          3,
+          2
+        ],
+        "state": "available"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [],
+    "gap": 0.28
+  },
+  {
+    "step": 1,
+    "label": "fault_injected",
+    "details": {
+      "step": 1,
+      "event": "fault_injected",
+      "failure": "kidnap"
+    },
+    "pos": [
+      1,
+      7
+    ],
+    "estimate": [
+      1,
+      7
+    ],
+    "heading": [
+      1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          3,
+          2
+        ],
+        "state": "available"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [],
+    "gap": 0.28
+  },
+  {
+    "step": 1,
+    "label": "localization_hold",
+    "details": {
+      "step": 1,
+      "event": "localization_hold",
+      "verdict": "wait",
+      "raw_candidates": 1,
+      "fused_candidates": 1,
+      "frames": 1
+    },
+    "pos": [
+      9,
+      5
+    ],
+    "estimate": [
+      1,
+      7
+    ],
+    "heading": [
+      1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          3,
+          2
+        ],
+        "state": "available"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [],
+    "gap": 2.28
+  },
+  {
+    "step": 2,
+    "label": "localization_mismatch",
+    "details": {
+      "step": 2,
+      "event": "localization_mismatch",
+      "cause": "kidnap",
+      "command_prediction": [
+        1,
+        7
+      ],
+      "expected": [
+        12,
+        0,
+        0,
+        6,
+        0,
+        3,
+        0,
+        0
+      ],
+      "observed": [
+        5,
+        4,
+        1,
+        5,
+        3,
+        5,
+        3,
+        3
+      ],
+      "candidate_count": 1,
+      "before": [
+        1,
+        7
+      ]
+    },
+    "pos": [
+      9,
+      5
+    ],
+    "estimate": [
+      1,
+      7
+    ],
+    "heading": [
+      1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          3,
+          2
+        ],
+        "state": "available"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [],
+    "gap": 2.28
+  },
+  {
+    "step": 2,
+    "label": "recovery",
+    "details": {
+      "step": 2,
+      "event": "recovery",
+      "failure": "kidnap",
+      "action": "scan_match_relocalization",
+      "position": [
+        9,
+        5
+      ]
+    },
+    "pos": [
+      9,
+      5
+    ],
+    "estimate": [
+      9,
+      5
+    ],
+    "heading": [
+      1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          3,
+          2
+        ],
+        "state": "available"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [],
+    "gap": 2.28
+  },
+  {
+    "step": 2,
+    "label": "move",
+    "details": {},
+    "pos": [
+      8,
+      4
+    ],
+    "estimate": [
+      8,
+      4
+    ],
+    "heading": [
+      -1,
+      -1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          3,
+          2
+        ],
+        "state": "available"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        8,
+        4
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "gap": 2.33
+  },
+  {
+    "step": 3,
+    "label": "localization_hold",
+    "details": {
+      "step": 3,
+      "event": "localization_hold",
+      "verdict": "wait",
+      "raw_candidates": 2,
+      "fused_candidates": 2,
+      "frames": 1
+    },
+    "pos": [
+      8,
+      4
+    ],
+    "estimate": [
+      8,
+      4
+    ],
+    "heading": [
+      -1,
+      -1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          3,
+          2
+        ],
+        "state": "available"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        8,
+        4
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "gap": 2.33
+  },
+  {
+    "step": 4,
+    "label": "localization_hold",
+    "details": {
+      "step": 4,
+      "event": "localization_hold",
+      "verdict": "wait",
+      "raw_candidates": 2,
+      "fused_candidates": 2,
+      "frames": 2
+    },
+    "pos": [
+      8,
+      4
+    ],
+    "estimate": [
+      8,
+      4
+    ],
+    "heading": [
+      -1,
+      -1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          3,
+          2
+        ],
+        "state": "available"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        8,
+        4
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "gap": 2.33
+  },
+  {
+    "step": 5,
+    "label": "move",
+    "details": {},
+    "pos": [
+      7,
+      4
+    ],
+    "estimate": [
+      7,
+      4
+    ],
+    "heading": [
+      -1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          3,
+          2
+        ],
+        "state": "available"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        7,
+        4
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "gap": 1.361
+  },
+  {
+    "step": 6,
+    "label": "move",
+    "details": {},
+    "pos": [
+      6,
+      4
+    ],
+    "estimate": [
+      6,
+      4
+    ],
+    "heading": [
+      -1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          3,
+          2
+        ],
+        "state": "available"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        6,
+        4
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "gap": 0.487
+  },
+  {
+    "step": 7,
+    "label": "move",
+    "details": {},
+    "pos": [
+      5,
+      4
+    ],
+    "estimate": [
+      5,
+      4
+    ],
+    "heading": [
+      -1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          3,
+          2
+        ],
+        "state": "available"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        5,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "gap": 0.28
+  },
+  {
+    "step": 8,
+    "label": "move",
+    "details": {},
+    "pos": [
+      4,
+      4
+    ],
+    "estimate": [
+      4,
+      4
+    ],
+    "heading": [
+      -1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          3,
+          2
+        ],
+        "state": "available"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "gap": 0.487
+  },
+  {
+    "step": 9,
+    "label": "move",
+    "details": {},
+    "pos": [
+      4,
+      3
+    ],
+    "estimate": [
+      4,
+      3
+    ],
+    "heading": [
+      0,
+      -1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          3,
+          2
+        ],
+        "state": "available"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        4,
+        3
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "gap": 0.28
+  },
+  {
+    "step": 10,
+    "label": "move",
+    "details": {},
+    "pos": [
+      3,
+      2
+    ],
+    "estimate": [
+      3,
+      2
+    ],
+    "heading": [
+      -1,
+      -1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          3,
+          2
+        ],
+        "state": "available"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        3,
+        2
+      ]
+    ],
+    "gap": 0.487
+  },
+  {
+    "step": 10,
+    "label": "navigation_arrived",
+    "details": {
+      "step": 10,
+      "event": "navigation_arrived",
+      "goal": [
+        3,
+        2
+      ]
+    },
+    "pos": [
+      3,
+      2
+    ],
+    "estimate": [
+      3,
+      2
+    ],
+    "heading": [
+      -1,
+      -1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          3,
+          2
+        ],
+        "state": "available"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [],
+    "gap": 0.487
+  },
+  {
+    "step": 10,
+    "label": "identified",
+    "details": {
+      "step": 10,
+      "event": "identified",
+      "object_id": "tool_1",
+      "category": "tool",
+      "rgb": [
+        134,
+        93,
+        177
+      ],
+      "position": [
+        3,
+        2
+      ]
+    },
+    "pos": [
+      3,
+      2
+    ],
+    "estimate": [
+      3,
+      2
+    ],
+    "heading": [
+      -1,
+      -1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          3,
+          2
+        ],
+        "state": "available"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [],
+    "gap": 0.487
+  },
+  {
+    "step": 10,
+    "label": "manipulation",
+    "details": {
+      "step": 10,
+      "event": "manipulation",
+      "action": "pick",
+      "object_id": "tool_1",
+      "position": [
+        3,
+        2
+      ],
+      "success": true
+    },
+    "pos": [
+      3,
+      2
+    ],
+    "estimate": [
+      3,
+      2
+    ],
+    "heading": [
+      -1,
+      -1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          3,
+          2
+        ],
+        "state": "carried"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": "tool_1",
+    "blocked": [],
+    "person": null,
+    "plan": [],
+    "gap": 0.487
+  },
+  {
+    "step": 11,
+    "label": "move",
+    "details": {},
+    "pos": [
+      4,
+      1
+    ],
+    "estimate": [
+      4,
+      1
+    ],
+    "heading": [
+      1,
+      -1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          4,
+          1
+        ],
+        "state": "carried"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": "tool_1",
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        4,
+        1
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        12,
+        2
+      ]
+    ],
+    "gap": 0.28
+  },
+  {
+    "step": 12,
+    "label": "move",
+    "details": {},
+    "pos": [
+      5,
+      1
+    ],
+    "estimate": [
+      5,
+      1
+    ],
+    "heading": [
+      1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          5,
+          1
+        ],
+        "state": "carried"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": "tool_1",
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        5,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        12,
+        2
+      ]
+    ],
+    "gap": 0.28
+  },
+  {
+    "step": 13,
+    "label": "move",
+    "details": {},
+    "pos": [
+      6,
+      1
+    ],
+    "estimate": [
+      6,
+      1
+    ],
+    "heading": [
+      1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          6,
+          1
+        ],
+        "state": "carried"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": "tool_1",
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        12,
+        2
+      ]
+    ],
+    "gap": 0.28
+  },
+  {
+    "step": 14,
+    "label": "move",
+    "details": {},
+    "pos": [
+      7,
+      1
+    ],
+    "estimate": [
+      7,
+      1
+    ],
+    "heading": [
+      1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          7,
+          1
+        ],
+        "state": "carried"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": "tool_1",
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        7,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        12,
+        2
+      ]
+    ],
+    "gap": 0.28
+  },
+  {
+    "step": 15,
+    "label": "localization_hold",
+    "details": {
+      "step": 15,
+      "event": "localization_hold",
+      "verdict": "wait",
+      "raw_candidates": 2,
+      "fused_candidates": 2,
+      "frames": 1
+    },
+    "pos": [
+      7,
+      1
+    ],
+    "estimate": [
+      7,
+      1
+    ],
+    "heading": [
+      1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          7,
+          1
+        ],
+        "state": "carried"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": "tool_1",
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        7,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        12,
+        2
+      ]
+    ],
+    "gap": 0.28
+  },
+  {
+    "step": 16,
+    "label": "move",
+    "details": {},
+    "pos": [
+      8,
+      1
+    ],
+    "estimate": [
+      8,
+      1
+    ],
+    "heading": [
+      1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          8,
+          1
+        ],
+        "state": "carried"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": "tool_1",
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        8,
+        1
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        12,
+        2
+      ]
+    ],
+    "gap": 0.28
+  },
+  {
+    "step": 17,
+    "label": "move",
+    "details": {},
+    "pos": [
+      9,
+      1
+    ],
+    "estimate": [
+      9,
+      1
+    ],
+    "heading": [
+      1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          9,
+          1
+        ],
+        "state": "carried"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": "tool_1",
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        9,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        12,
+        2
+      ]
+    ],
+    "gap": 0.28
+  },
+  {
+    "step": 18,
+    "label": "move",
+    "details": {},
+    "pos": [
+      10,
+      1
+    ],
+    "estimate": [
+      10,
+      1
+    ],
+    "heading": [
+      1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          10,
+          1
+        ],
+        "state": "carried"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": "tool_1",
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        10,
+        1
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        12,
+        2
+      ]
+    ],
+    "gap": 0.28
+  },
+  {
+    "step": 19,
+    "label": "localization_hold",
+    "details": {
+      "step": 19,
+      "event": "localization_hold",
+      "verdict": "wait",
+      "raw_candidates": 2,
+      "fused_candidates": 2,
+      "frames": 1
+    },
+    "pos": [
+      10,
+      1
+    ],
+    "estimate": [
+      10,
+      1
+    ],
+    "heading": [
+      1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          10,
+          1
+        ],
+        "state": "carried"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": "tool_1",
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        10,
+        1
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        12,
+        2
+      ]
+    ],
+    "gap": 0.28
+  },
+  {
+    "step": 20,
+    "label": "move",
+    "details": {},
+    "pos": [
+      11,
+      2
+    ],
+    "estimate": [
+      11,
+      2
+    ],
+    "heading": [
+      1,
+      1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          11,
+          2
+        ],
+        "state": "carried"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": "tool_1",
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        11,
+        2
+      ],
+      [
+        12,
+        2
+      ]
+    ],
+    "gap": 1.28
+  },
+  {
+    "step": 21,
+    "label": "localization_hold",
+    "details": {
+      "step": 21,
+      "event": "localization_hold",
+      "verdict": "wait",
+      "raw_candidates": 3,
+      "fused_candidates": 3,
+      "frames": 1
+    },
+    "pos": [
+      11,
+      2
+    ],
+    "estimate": [
+      11,
+      2
+    ],
+    "heading": [
+      1,
+      1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          11,
+          2
+        ],
+        "state": "carried"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": "tool_1",
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        11,
+        2
+      ],
+      [
+        12,
+        2
+      ]
+    ],
+    "gap": 1.28
+  },
+  {
+    "step": 22,
+    "label": "localization_hold",
+    "details": {
+      "step": 22,
+      "event": "localization_hold",
+      "verdict": "wait",
+      "raw_candidates": 2,
+      "fused_candidates": 2,
+      "frames": 2
+    },
+    "pos": [
+      11,
+      2
+    ],
+    "estimate": [
+      11,
+      2
+    ],
+    "heading": [
+      1,
+      1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          11,
+          2
+        ],
+        "state": "carried"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": "tool_1",
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        11,
+        2
+      ],
+      [
+        12,
+        2
+      ]
+    ],
+    "gap": 1.28
+  },
+  {
+    "step": 23,
+    "label": "localization_hold",
+    "details": {
+      "step": 23,
+      "event": "localization_hold",
+      "verdict": "wait",
+      "raw_candidates": 2,
+      "fused_candidates": 2,
+      "frames": 3
+    },
+    "pos": [
+      11,
+      2
+    ],
+    "estimate": [
+      11,
+      2
+    ],
+    "heading": [
+      1,
+      1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          11,
+          2
+        ],
+        "state": "carried"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": "tool_1",
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        11,
+        2
+      ],
+      [
+        12,
+        2
+      ]
+    ],
+    "gap": 1.28
+  },
+  {
+    "step": 24,
+    "label": "move",
+    "details": {},
+    "pos": [
+      12,
+      2
+    ],
+    "estimate": [
+      12,
+      2
+    ],
+    "heading": [
+      1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "carried"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": "tool_1",
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        12,
+        2
+      ]
+    ],
+    "gap": 1.28
+  },
+  {
+    "step": 24,
+    "label": "navigation_arrived",
+    "details": {
+      "step": 24,
+      "event": "navigation_arrived",
+      "goal": [
+        12,
+        2
+      ]
+    },
+    "pos": [
+      12,
+      2
+    ],
+    "estimate": [
+      12,
+      2
+    ],
+    "heading": [
+      1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "carried"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": "tool_1",
+    "blocked": [],
+    "person": null,
+    "plan": [],
+    "gap": 1.28
+  },
+  {
+    "step": 24,
+    "label": "manipulation",
+    "details": {
+      "step": 24,
+      "event": "manipulation",
+      "action": "place",
+      "object_id": "tool_1",
+      "position": [
+        12,
+        2
+      ],
+      "success": true
+    },
+    "pos": [
+      12,
+      2
+    ],
+    "estimate": [
+      12,
+      2
+    ],
+    "heading": [
+      1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [],
+    "gap": 1.28
+  },
+  {
+    "step": 24,
+    "label": "task_order",
+    "details": {
+      "step": 24,
+      "event": "task_order",
+      "object_id": "bottle_1",
+      "strategy": "input"
+    },
+    "pos": [
+      12,
+      2
+    ],
+    "estimate": [
+      12,
+      2
+    ],
+    "heading": [
+      1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [],
+    "gap": 1.28
+  },
+  {
+    "step": 25,
+    "label": "localization_hold",
+    "details": {
+      "step": 25,
+      "event": "localization_hold",
+      "verdict": "wait",
+      "raw_candidates": 6,
+      "fused_candidates": 6,
+      "frames": 1
+    },
+    "pos": [
+      12,
+      2
+    ],
+    "estimate": [
+      12,
+      2
+    ],
+    "heading": [
+      1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [],
+    "gap": 1.28
+  },
+  {
+    "step": 26,
+    "label": "move",
+    "details": {},
+    "pos": [
+      12,
+      3
+    ],
+    "estimate": [
+      12,
+      3
+    ],
+    "heading": [
+      0,
+      1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        12,
+        3
+      ],
+      [
+        11,
+        4
+      ],
+      [
+        10,
+        5
+      ],
+      [
+        9,
+        6
+      ]
+    ],
+    "gap": 1.28
+  },
+  {
+    "step": 27,
+    "label": "move",
+    "details": {},
+    "pos": [
+      11,
+      4
+    ],
+    "estimate": [
+      11,
+      4
+    ],
+    "heading": [
+      -1,
+      1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        11,
+        4
+      ],
+      [
+        10,
+        5
+      ],
+      [
+        9,
+        6
+      ]
+    ],
+    "gap": 2.28
+  },
+  {
+    "step": 28,
+    "label": "localization_hold",
+    "details": {
+      "step": 28,
+      "event": "localization_hold",
+      "verdict": "wait",
+      "raw_candidates": 2,
+      "fused_candidates": 2,
+      "frames": 1
+    },
+    "pos": [
+      11,
+      4
+    ],
+    "estimate": [
+      11,
+      4
+    ],
+    "heading": [
+      -1,
+      1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        11,
+        4
+      ],
+      [
+        10,
+        5
+      ],
+      [
+        9,
+        6
+      ]
+    ],
+    "gap": 2.28
+  },
+  {
+    "step": 29,
+    "label": "move",
+    "details": {},
+    "pos": [
+      10,
+      5
+    ],
+    "estimate": [
+      10,
+      5
+    ],
+    "heading": [
+      -1,
+      1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        10,
+        5
+      ],
+      [
+        9,
+        6
+      ]
+    ],
+    "gap": 2.28
+  },
+  {
+    "step": 30,
+    "label": "move",
+    "details": {},
+    "pos": [
+      9,
+      6
+    ],
+    "estimate": [
+      9,
+      6
+    ],
+    "heading": [
+      -1,
+      1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        9,
+        6
+      ]
+    ],
+    "gap": 1.28
+  },
+  {
+    "step": 30,
+    "label": "navigation_arrived",
+    "details": {
+      "step": 30,
+      "event": "navigation_arrived",
+      "goal": [
+        9,
+        6
+      ]
+    },
+    "pos": [
+      9,
+      6
+    ],
+    "estimate": [
+      9,
+      6
+    ],
+    "heading": [
+      -1,
+      1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [],
+    "gap": 1.28
+  },
+  {
+    "step": 30,
+    "label": "identified",
+    "details": {
+      "step": 30,
+      "event": "identified",
+      "object_id": "bottle_1",
+      "category": "bottle",
+      "rgb": [
+        61,
+        161,
+        204
+      ],
+      "position": [
+        9,
+        6
+      ]
+    },
+    "pos": [
+      9,
+      6
+    ],
+    "estimate": [
+      9,
+      6
+    ],
+    "heading": [
+      -1,
+      1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "available"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [],
+    "gap": 1.28
+  },
+  {
+    "step": 30,
+    "label": "manipulation",
+    "details": {
+      "step": 30,
+      "event": "manipulation",
+      "action": "pick",
+      "object_id": "bottle_1",
+      "position": [
+        9,
+        6
+      ],
+      "success": true
+    },
+    "pos": [
+      9,
+      6
+    ],
+    "estimate": [
+      9,
+      6
+    ],
+    "heading": [
+      -1,
+      1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          6
+        ],
+        "state": "carried"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": "bottle_1",
+    "blocked": [],
+    "person": null,
+    "plan": [],
+    "gap": 1.28
+  },
+  {
+    "step": 31,
+    "label": "move",
+    "details": {},
+    "pos": [
+      9,
+      5
+    ],
+    "estimate": [
+      9,
+      5
+    ],
+    "heading": [
+      0,
+      -1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          5
+        ],
+        "state": "carried"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": "bottle_1",
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        9,
+        5
+      ],
+      [
+        10,
+        4
+      ],
+      [
+        11,
+        3
+      ],
+      [
+        12,
+        2
+      ]
+    ],
+    "gap": 2.28
+  },
+  {
+    "step": 32,
+    "label": "localization_hold",
+    "details": {
+      "step": 32,
+      "event": "localization_hold",
+      "verdict": "wait",
+      "raw_candidates": 4,
+      "fused_candidates": 4,
+      "frames": 1
+    },
+    "pos": [
+      9,
+      5
+    ],
+    "estimate": [
+      9,
+      5
+    ],
+    "heading": [
+      0,
+      -1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          9,
+          5
+        ],
+        "state": "carried"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": "bottle_1",
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        9,
+        5
+      ],
+      [
+        10,
+        4
+      ],
+      [
+        11,
+        3
+      ],
+      [
+        12,
+        2
+      ]
+    ],
+    "gap": 2.28
+  },
+  {
+    "step": 33,
+    "label": "move",
+    "details": {},
+    "pos": [
+      10,
+      4
+    ],
+    "estimate": [
+      10,
+      4
+    ],
+    "heading": [
+      1,
+      -1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          10,
+          4
+        ],
+        "state": "carried"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": "bottle_1",
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        10,
+        4
+      ],
+      [
+        11,
+        3
+      ],
+      [
+        12,
+        2
+      ]
+    ],
+    "gap": 3.28
+  },
+  {
+    "step": 34,
+    "label": "localization_hold",
+    "details": {
+      "step": 34,
+      "event": "localization_hold",
+      "verdict": "wait",
+      "raw_candidates": 2,
+      "fused_candidates": 2,
+      "frames": 1
+    },
+    "pos": [
+      10,
+      4
+    ],
+    "estimate": [
+      10,
+      4
+    ],
+    "heading": [
+      1,
+      -1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          10,
+          4
+        ],
+        "state": "carried"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": "bottle_1",
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        10,
+        4
+      ],
+      [
+        11,
+        3
+      ],
+      [
+        12,
+        2
+      ]
+    ],
+    "gap": 3.28
+  },
+  {
+    "step": 35,
+    "label": "localization_hold",
+    "details": {
+      "step": 35,
+      "event": "localization_hold",
+      "verdict": "wait",
+      "raw_candidates": 3,
+      "fused_candidates": 2,
+      "frames": 2
+    },
+    "pos": [
+      10,
+      4
+    ],
+    "estimate": [
+      10,
+      4
+    ],
+    "heading": [
+      1,
+      -1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          10,
+          4
+        ],
+        "state": "carried"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": "bottle_1",
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        10,
+        4
+      ],
+      [
+        11,
+        3
+      ],
+      [
+        12,
+        2
+      ]
+    ],
+    "gap": 3.28
+  },
+  {
+    "step": 36,
+    "label": "move",
+    "details": {},
+    "pos": [
+      11,
+      3
+    ],
+    "estimate": [
+      11,
+      3
+    ],
+    "heading": [
+      1,
+      -1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          11,
+          3
+        ],
+        "state": "carried"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": "bottle_1",
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        11,
+        3
+      ],
+      [
+        12,
+        2
+      ]
+    ],
+    "gap": 2.28
+  },
+  {
+    "step": 37,
+    "label": "move",
+    "details": {},
+    "pos": [
+      12,
+      2
+    ],
+    "estimate": [
+      12,
+      2
+    ],
+    "heading": [
+      1,
+      -1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "carried"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": "bottle_1",
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        12,
+        2
+      ]
+    ],
+    "gap": 1.28
+  },
+  {
+    "step": 37,
+    "label": "navigation_arrived",
+    "details": {
+      "step": 37,
+      "event": "navigation_arrived",
+      "goal": [
+        12,
+        2
+      ]
+    },
+    "pos": [
+      12,
+      2
+    ],
+    "estimate": [
+      12,
+      2
+    ],
+    "heading": [
+      1,
+      -1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "carried"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": "bottle_1",
+    "blocked": [],
+    "person": null,
+    "plan": [],
+    "gap": 1.28
+  },
+  {
+    "step": 37,
+    "label": "manipulation",
+    "details": {
+      "step": 37,
+      "event": "manipulation",
+      "action": "place",
+      "object_id": "bottle_1",
+      "position": [
+        12,
+        2
+      ],
+      "success": true
+    },
+    "pos": [
+      12,
+      2
+    ],
+    "estimate": [
+      12,
+      2
+    ],
+    "heading": [
+      1,
+      -1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [],
+    "gap": 1.28
+  },
+  {
+    "step": 37,
+    "label": "task_order",
+    "details": {
+      "step": 37,
+      "event": "task_order",
+      "object_id": "box_1",
+      "strategy": "input"
+    },
+    "pos": [
+      12,
+      2
+    ],
+    "estimate": [
+      12,
+      2
+    ],
+    "heading": [
+      1,
+      -1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [],
+    "gap": 1.28
+  },
+  {
+    "step": 38,
+    "label": "localization_hold",
+    "details": {
+      "step": 38,
+      "event": "localization_hold",
+      "verdict": "wait",
+      "raw_candidates": 2,
+      "fused_candidates": 2,
+      "frames": 1
+    },
+    "pos": [
+      12,
+      2
+    ],
+    "estimate": [
+      12,
+      2
+    ],
+    "heading": [
+      1,
+      -1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [],
+    "gap": 1.28
+  },
+  {
+    "step": 39,
+    "label": "localization_hold",
+    "details": {
+      "step": 39,
+      "event": "localization_hold",
+      "verdict": "wait",
+      "raw_candidates": 3,
+      "fused_candidates": 2,
+      "frames": 2
+    },
+    "pos": [
+      12,
+      2
+    ],
+    "estimate": [
+      12,
+      2
+    ],
+    "heading": [
+      1,
+      -1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [],
+    "gap": 1.28
+  },
+  {
+    "step": 40,
+    "label": "move",
+    "details": {},
+    "pos": [
+      11,
+      2
+    ],
+    "estimate": [
+      11,
+      2
+    ],
+    "heading": [
+      -1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        11,
+        2
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "gap": 1.28
+  },
+  {
+    "step": 41,
+    "label": "localization_hold",
+    "details": {
+      "step": 41,
+      "event": "localization_hold",
+      "verdict": "wait",
+      "raw_candidates": 2,
+      "fused_candidates": 2,
+      "frames": 1
+    },
+    "pos": [
+      11,
+      2
+    ],
+    "estimate": [
+      11,
+      2
+    ],
+    "heading": [
+      -1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        11,
+        2
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "gap": 1.28
+  },
+  {
+    "step": 42,
+    "label": "move",
+    "details": {},
+    "pos": [
+      10,
+      2
+    ],
+    "estimate": [
+      10,
+      2
+    ],
+    "heading": [
+      -1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        10,
+        2
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "gap": 1.28
+  },
+  {
+    "step": 43,
+    "label": "move",
+    "details": {},
+    "pos": [
+      9,
+      2
+    ],
+    "estimate": [
+      9,
+      2
+    ],
+    "heading": [
+      -1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        9,
+        2
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "gap": 1.28
+  },
+  {
+    "step": 44,
+    "label": "move",
+    "details": {},
+    "pos": [
+      8,
+      2
+    ],
+    "estimate": [
+      8,
+      2
+    ],
+    "heading": [
+      -1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        8,
+        2
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "gap": 1.28
+  },
+  {
+    "step": 45,
+    "label": "move",
+    "details": {},
+    "pos": [
+      7,
+      3
+    ],
+    "estimate": [
+      7,
+      3
+    ],
+    "heading": [
+      -1,
+      1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        7,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "gap": 1.28
+  },
+  {
+    "step": 46,
+    "label": "localization_hold",
+    "details": {
+      "step": 46,
+      "event": "localization_hold",
+      "verdict": "wait",
+      "raw_candidates": 2,
+      "fused_candidates": 2,
+      "frames": 1
+    },
+    "pos": [
+      7,
+      3
+    ],
+    "estimate": [
+      7,
+      3
+    ],
+    "heading": [
+      -1,
+      1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        7,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "gap": 1.28
+  },
+  {
+    "step": 47,
+    "label": "move",
+    "details": {},
+    "pos": [
+      6,
+      4
+    ],
+    "estimate": [
+      6,
+      4
+    ],
+    "heading": [
+      -1,
+      1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        6,
+        4
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "gap": 0.487
+  },
+  {
+    "step": 48,
+    "label": "move",
+    "details": {},
+    "pos": [
+      5,
+      4
+    ],
+    "estimate": [
+      5,
+      4
+    ],
+    "heading": [
+      -1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        5,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "gap": 0.28
+  },
+  {
+    "step": 49,
+    "label": "move",
+    "details": {},
+    "pos": [
+      4,
+      4
+    ],
+    "estimate": [
+      4,
+      4
+    ],
+    "heading": [
+      -1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "gap": 0.487
+  },
+  {
+    "step": 50,
+    "label": "move",
+    "details": {},
+    "pos": [
+      4,
+      5
+    ],
+    "estimate": [
+      4,
+      5
+    ],
+    "heading": [
+      0,
+      1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        4,
+        5
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "gap": 0.28
+  },
+  {
+    "step": 51,
+    "label": "move",
+    "details": {},
+    "pos": [
+      3,
+      6
+    ],
+    "estimate": [
+      3,
+      6
+    ],
+    "heading": [
+      -1,
+      1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        3,
+        6
+      ]
+    ],
+    "gap": 1.28
+  },
+  {
+    "step": 51,
+    "label": "navigation_arrived",
+    "details": {
+      "step": 51,
+      "event": "navigation_arrived",
+      "goal": [
+        3,
+        6
+      ]
+    },
+    "pos": [
+      3,
+      6
+    ],
+    "estimate": [
+      3,
+      6
+    ],
+    "heading": [
+      -1,
+      1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [],
+    "gap": 1.28
+  },
+  {
+    "step": 51,
+    "label": "identified",
+    "details": {
+      "step": 51,
+      "event": "identified",
+      "object_id": "box_1",
+      "category": "box",
+      "rgb": [
+        204,
+        109,
+        51
+      ],
+      "position": [
+        3,
+        6
+      ]
+    },
+    "pos": [
+      3,
+      6
+    ],
+    "estimate": [
+      3,
+      6
+    ],
+    "heading": [
+      -1,
+      1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [],
+    "gap": 1.28
+  },
+  {
+    "step": 51,
+    "label": "manipulation",
+    "details": {
+      "step": 51,
+      "event": "manipulation",
+      "action": "pick",
+      "object_id": "box_1",
+      "position": [
+        3,
+        6
+      ],
+      "success": true
+    },
+    "pos": [
+      3,
+      6
+    ],
+    "estimate": [
+      3,
+      6
+    ],
+    "heading": [
+      -1,
+      1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          3,
+          6
+        ],
+        "state": "carried"
+      }
+    ],
+    "carried": "box_1",
+    "blocked": [],
+    "person": null,
+    "plan": [],
+    "gap": 1.28
+  },
+  {
+    "step": 52,
+    "label": "move",
+    "details": {},
+    "pos": [
+      4,
+      5
+    ],
+    "estimate": [
+      4,
+      5
+    ],
+    "heading": [
+      1,
+      -1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          4,
+          5
+        ],
+        "state": "carried"
+      }
+    ],
+    "carried": "box_1",
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        12,
+        2
+      ]
+    ],
+    "gap": 0.28
+  },
+  {
+    "step": 53,
+    "label": "localization_hold",
+    "details": {
+      "step": 53,
+      "event": "localization_hold",
+      "verdict": "wait",
+      "raw_candidates": 2,
+      "fused_candidates": 2,
+      "frames": 1
+    },
+    "pos": [
+      4,
+      5
+    ],
+    "estimate": [
+      4,
+      5
+    ],
+    "heading": [
+      1,
+      -1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          4,
+          5
+        ],
+        "state": "carried"
+      }
+    ],
+    "carried": "box_1",
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        12,
+        2
+      ]
+    ],
+    "gap": 0.28
+  },
+  {
+    "step": 54,
+    "label": "move",
+    "details": {},
+    "pos": [
+      4,
+      4
+    ],
+    "estimate": [
+      4,
+      4
+    ],
+    "heading": [
+      0,
+      -1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          4,
+          4
+        ],
+        "state": "carried"
+      }
+    ],
+    "carried": "box_1",
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        4,
+        4
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        12,
+        2
+      ]
+    ],
+    "gap": 0.487
+  },
+  {
+    "step": 55,
+    "label": "move",
+    "details": {},
+    "pos": [
+      5,
+      4
+    ],
+    "estimate": [
+      5,
+      4
+    ],
+    "heading": [
+      1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          5,
+          4
+        ],
+        "state": "carried"
+      }
+    ],
+    "carried": "box_1",
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        12,
+        2
+      ]
+    ],
+    "gap": 0.28
+  },
+  {
+    "step": 56,
+    "label": "move",
+    "details": {},
+    "pos": [
+      6,
+      4
+    ],
+    "estimate": [
+      6,
+      4
+    ],
+    "heading": [
+      1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          6,
+          4
+        ],
+        "state": "carried"
+      }
+    ],
+    "carried": "box_1",
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        6,
+        4
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        12,
+        2
+      ]
+    ],
+    "gap": 0.487
+  },
+  {
+    "step": 57,
+    "label": "move",
+    "details": {},
+    "pos": [
+      7,
+      3
+    ],
+    "estimate": [
+      7,
+      3
+    ],
+    "heading": [
+      1,
+      -1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          7,
+          3
+        ],
+        "state": "carried"
+      }
+    ],
+    "carried": "box_1",
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        7,
+        3
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        12,
+        2
+      ]
+    ],
+    "gap": 1.28
+  },
+  {
+    "step": 58,
+    "label": "localization_hold",
+    "details": {
+      "step": 58,
+      "event": "localization_hold",
+      "verdict": "wait",
+      "raw_candidates": 2,
+      "fused_candidates": 2,
+      "frames": 1
+    },
+    "pos": [
+      7,
+      3
+    ],
+    "estimate": [
+      7,
+      3
+    ],
+    "heading": [
+      1,
+      -1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          7,
+          3
+        ],
+        "state": "carried"
+      }
+    ],
+    "carried": "box_1",
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        7,
+        3
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        12,
+        2
+      ]
+    ],
+    "gap": 1.28
+  },
+  {
+    "step": 59,
+    "label": "move",
+    "details": {},
+    "pos": [
+      8,
+      2
+    ],
+    "estimate": [
+      8,
+      2
+    ],
+    "heading": [
+      1,
+      -1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          8,
+          2
+        ],
+        "state": "carried"
+      }
+    ],
+    "carried": "box_1",
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        8,
+        2
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        12,
+        2
+      ]
+    ],
+    "gap": 1.28
+  },
+  {
+    "step": 60,
+    "label": "localization_hold",
+    "details": {
+      "step": 60,
+      "event": "localization_hold",
+      "verdict": "wait",
+      "raw_candidates": 2,
+      "fused_candidates": 2,
+      "frames": 1
+    },
+    "pos": [
+      8,
+      2
+    ],
+    "estimate": [
+      8,
+      2
+    ],
+    "heading": [
+      1,
+      -1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          8,
+          2
+        ],
+        "state": "carried"
+      }
+    ],
+    "carried": "box_1",
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        8,
+        2
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        12,
+        2
+      ]
+    ],
+    "gap": 1.28
+  },
+  {
+    "step": 61,
+    "label": "move",
+    "details": {},
+    "pos": [
+      9,
+      2
+    ],
+    "estimate": [
+      9,
+      2
+    ],
+    "heading": [
+      1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          9,
+          2
+        ],
+        "state": "carried"
+      }
+    ],
+    "carried": "box_1",
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        9,
+        2
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        12,
+        2
+      ]
+    ],
+    "gap": 1.28
+  },
+  {
+    "step": 62,
+    "label": "move",
+    "details": {},
+    "pos": [
+      10,
+      2
+    ],
+    "estimate": [
+      10,
+      2
+    ],
+    "heading": [
+      1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          10,
+          2
+        ],
+        "state": "carried"
+      }
+    ],
+    "carried": "box_1",
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        10,
+        2
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        12,
+        2
+      ]
+    ],
+    "gap": 1.28
+  },
+  {
+    "step": 63,
+    "label": "localization_hold",
+    "details": {
+      "step": 63,
+      "event": "localization_hold",
+      "verdict": "wait",
+      "raw_candidates": 2,
+      "fused_candidates": 2,
+      "frames": 1
+    },
+    "pos": [
+      10,
+      2
+    ],
+    "estimate": [
+      10,
+      2
+    ],
+    "heading": [
+      1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          10,
+          2
+        ],
+        "state": "carried"
+      }
+    ],
+    "carried": "box_1",
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        10,
+        2
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        12,
+        2
+      ]
+    ],
+    "gap": 1.28
+  },
+  {
+    "step": 64,
+    "label": "move",
+    "details": {},
+    "pos": [
+      11,
+      2
+    ],
+    "estimate": [
+      11,
+      2
+    ],
+    "heading": [
+      1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          11,
+          2
+        ],
+        "state": "carried"
+      }
+    ],
+    "carried": "box_1",
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        11,
+        2
+      ],
+      [
+        12,
+        2
+      ]
+    ],
+    "gap": 1.28
+  },
+  {
+    "step": 65,
+    "label": "move",
+    "details": {},
+    "pos": [
+      12,
+      2
+    ],
+    "estimate": [
+      12,
+      2
+    ],
+    "heading": [
+      1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          12,
+          2
+        ],
+        "state": "carried"
+      }
+    ],
+    "carried": "box_1",
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        12,
+        2
+      ]
+    ],
+    "gap": 1.28
+  },
+  {
+    "step": 65,
+    "label": "navigation_arrived",
+    "details": {
+      "step": 65,
+      "event": "navigation_arrived",
+      "goal": [
+        12,
+        2
+      ]
+    },
+    "pos": [
+      12,
+      2
+    ],
+    "estimate": [
+      12,
+      2
+    ],
+    "heading": [
+      1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          12,
+          2
+        ],
+        "state": "carried"
+      }
+    ],
+    "carried": "box_1",
+    "blocked": [],
+    "person": null,
+    "plan": [],
+    "gap": 1.28
+  },
+  {
+    "step": 65,
+    "label": "manipulation",
+    "details": {
+      "step": 65,
+      "event": "manipulation",
+      "action": "place",
+      "object_id": "box_1",
+      "position": [
+        12,
+        2
+      ],
+      "success": true
+    },
+    "pos": [
+      12,
+      2
+    ],
+    "estimate": [
+      12,
+      2
+    ],
+    "heading": [
+      1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [],
+    "gap": 1.28
+  },
+  {
+    "step": 66,
+    "label": "localization_hold",
+    "details": {
+      "step": 66,
+      "event": "localization_hold",
+      "verdict": "wait",
+      "raw_candidates": 2,
+      "fused_candidates": 2,
+      "frames": 1
+    },
+    "pos": [
+      12,
+      2
+    ],
+    "estimate": [
+      12,
+      2
+    ],
+    "heading": [
+      1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [],
+    "gap": 1.28
+  },
+  {
+    "step": 67,
+    "label": "move",
+    "details": {},
+    "pos": [
+      11,
+      2
+    ],
+    "estimate": [
+      11,
+      2
+    ],
+    "heading": [
+      -1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        11,
+        2
+      ],
+      [
+        10,
+        3
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        8,
+        5
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        1,
+        7
+      ]
+    ],
+    "gap": 1.28
+  },
+  {
+    "step": 68,
+    "label": "localization_hold",
+    "details": {
+      "step": 68,
+      "event": "localization_hold",
+      "verdict": "wait",
+      "raw_candidates": 6,
+      "fused_candidates": 6,
+      "frames": 1
+    },
+    "pos": [
+      11,
+      2
+    ],
+    "estimate": [
+      11,
+      2
+    ],
+    "heading": [
+      -1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        11,
+        2
+      ],
+      [
+        10,
+        3
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        8,
+        5
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        1,
+        7
+      ]
+    ],
+    "gap": 1.28
+  },
+  {
+    "step": 69,
+    "label": "move",
+    "details": {},
+    "pos": [
+      10,
+      3
+    ],
+    "estimate": [
+      10,
+      3
+    ],
+    "heading": [
+      -1,
+      1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        10,
+        3
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        8,
+        5
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        1,
+        7
+      ]
+    ],
+    "gap": 2.28
+  },
+  {
+    "step": 70,
+    "label": "move",
+    "details": {},
+    "pos": [
+      9,
+      4
+    ],
+    "estimate": [
+      9,
+      4
+    ],
+    "heading": [
+      -1,
+      1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        9,
+        4
+      ],
+      [
+        8,
+        5
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        1,
+        7
+      ]
+    ],
+    "gap": 3.28
+  },
+  {
+    "step": 71,
+    "label": "localization_hold",
+    "details": {
+      "step": 71,
+      "event": "localization_hold",
+      "verdict": "wait",
+      "raw_candidates": 2,
+      "fused_candidates": 2,
+      "frames": 1
+    },
+    "pos": [
+      9,
+      4
+    ],
+    "estimate": [
+      9,
+      4
+    ],
+    "heading": [
+      -1,
+      1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        9,
+        4
+      ],
+      [
+        8,
+        5
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        1,
+        7
+      ]
+    ],
+    "gap": 3.28
+  },
+  {
+    "step": 72,
+    "label": "localization_hold",
+    "details": {
+      "step": 72,
+      "event": "localization_hold",
+      "verdict": "wait",
+      "raw_candidates": 3,
+      "fused_candidates": 2,
+      "frames": 2
+    },
+    "pos": [
+      9,
+      4
+    ],
+    "estimate": [
+      9,
+      4
+    ],
+    "heading": [
+      -1,
+      1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        9,
+        4
+      ],
+      [
+        8,
+        5
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        1,
+        7
+      ]
+    ],
+    "gap": 3.28
+  },
+  {
+    "step": 73,
+    "label": "move",
+    "details": {},
+    "pos": [
+      8,
+      5
+    ],
+    "estimate": [
+      8,
+      5
+    ],
+    "heading": [
+      -1,
+      1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        8,
+        5
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        1,
+        7
+      ]
+    ],
+    "gap": 2.28
+  },
+  {
+    "step": 74,
+    "label": "move",
+    "details": {},
+    "pos": [
+      7,
+      6
+    ],
+    "estimate": [
+      7,
+      6
+    ],
+    "heading": [
+      -1,
+      1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        7,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        1,
+        7
+      ]
+    ],
+    "gap": 1.28
+  },
+  {
+    "step": 75,
+    "label": "move",
+    "details": {},
+    "pos": [
+      6,
+      7
+    ],
+    "estimate": [
+      6,
+      7
+    ],
+    "heading": [
+      -1,
+      1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        6,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        1,
+        7
+      ]
+    ],
+    "gap": 0.28
+  },
+  {
+    "step": 76,
+    "label": "localization_hold",
+    "details": {
+      "step": 76,
+      "event": "localization_hold",
+      "verdict": "wait",
+      "raw_candidates": 2,
+      "fused_candidates": 2,
+      "frames": 1
+    },
+    "pos": [
+      6,
+      7
+    ],
+    "estimate": [
+      6,
+      7
+    ],
+    "heading": [
+      -1,
+      1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        6,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        1,
+        7
+      ]
+    ],
+    "gap": 0.28
+  },
+  {
+    "step": 77,
+    "label": "localization_hold",
+    "details": {
+      "step": 77,
+      "event": "localization_hold",
+      "verdict": "wait",
+      "raw_candidates": 2,
+      "fused_candidates": 2,
+      "frames": 2
+    },
+    "pos": [
+      6,
+      7
+    ],
+    "estimate": [
+      6,
+      7
+    ],
+    "heading": [
+      -1,
+      1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        6,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        1,
+        7
+      ]
+    ],
+    "gap": 0.28
+  },
+  {
+    "step": 78,
+    "label": "localization_hold",
+    "details": {
+      "step": 78,
+      "event": "localization_hold",
+      "verdict": "wait",
+      "raw_candidates": 2,
+      "fused_candidates": 2,
+      "frames": 3
+    },
+    "pos": [
+      6,
+      7
+    ],
+    "estimate": [
+      6,
+      7
+    ],
+    "heading": [
+      -1,
+      1
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        6,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        1,
+        7
+      ]
+    ],
+    "gap": 0.28
+  },
+  {
+    "step": 79,
+    "label": "move",
+    "details": {},
+    "pos": [
+      5,
+      7
+    ],
+    "estimate": [
+      5,
+      7
+    ],
+    "heading": [
+      -1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        5,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        1,
+        7
+      ]
+    ],
+    "gap": 0.28
+  },
+  {
+    "step": 80,
+    "label": "move",
+    "details": {},
+    "pos": [
+      4,
+      7
+    ],
+    "estimate": [
+      4,
+      7
+    ],
+    "heading": [
+      -1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        4,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        1,
+        7
+      ]
+    ],
+    "gap": 0.28
+  },
+  {
+    "step": 81,
+    "label": "move",
+    "details": {},
+    "pos": [
+      3,
+      7
+    ],
+    "estimate": [
+      3,
+      7
+    ],
+    "heading": [
+      -1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        3,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        1,
+        7
+      ]
+    ],
+    "gap": 0.28
+  },
+  {
+    "step": 82,
+    "label": "localization_hold",
+    "details": {
+      "step": 82,
+      "event": "localization_hold",
+      "verdict": "wait",
+      "raw_candidates": 2,
+      "fused_candidates": 2,
+      "frames": 1
+    },
+    "pos": [
+      3,
+      7
+    ],
+    "estimate": [
+      3,
+      7
+    ],
+    "heading": [
+      -1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        3,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        1,
+        7
+      ]
+    ],
+    "gap": 0.28
+  },
+  {
+    "step": 83,
+    "label": "move",
+    "details": {},
+    "pos": [
+      2,
+      7
+    ],
+    "estimate": [
+      2,
+      7
+    ],
+    "heading": [
+      -1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        2,
+        7
+      ],
+      [
+        1,
+        7
+      ]
+    ],
+    "gap": 0.28
+  },
+  {
+    "step": 84,
+    "label": "move",
+    "details": {},
+    "pos": [
+      1,
+      7
+    ],
+    "estimate": [
+      1,
+      7
+    ],
+    "heading": [
+      -1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        1,
+        7
+      ]
+    ],
+    "gap": 0.28
+  },
+  {
+    "step": 84,
+    "label": "navigation_arrived",
+    "details": {
+      "step": 84,
+      "event": "navigation_arrived",
+      "goal": [
+        1,
+        7
+      ]
+    },
+    "pos": [
+      1,
+      7
+    ],
+    "estimate": [
+      1,
+      7
+    ],
+    "heading": [
+      -1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [],
+    "gap": 0.28
+  },
+  {
+    "step": 84,
+    "label": "task_finished",
+    "details": {
+      "step": 84,
+      "event": "task_finished",
+      "success": true
+    },
+    "pos": [
+      1,
+      7
+    ],
+    "estimate": [
+      1,
+      7
+    ],
+    "heading": [
+      -1,
+      0
+    ],
+    "items": [
+      {
+        "id": "tool_1",
+        "category": "tool",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "bottle_1",
+        "category": "bottle",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      },
+      {
+        "id": "box_1",
+        "category": "box",
+        "position": [
+          12,
+          2
+        ],
+        "state": "placed"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [],
+    "gap": 0.28
+  }
+]

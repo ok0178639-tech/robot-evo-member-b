@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>stella星 · 机器人任务回放</title>
+<style>
+:root{color-scheme:light;--ink:#172a30;--muted:#61747a;--border:#d9e4e6;--teal:#126d64}
+*{box-sizing:border-box}body{margin:0;background:#edf3f3;color:var(--ink);font:15px/1.48 "Microsoft YaHei","PingFang SC",system-ui,sans-serif}
+main{max-width:1230px;margin:26px auto 40px;padding:0 20px}header{display:flex;align-items:end;justify-content:space-between;gap:16px;margin:0 0 16px}
+h1{font-size:clamp(24px,3vw,36px);line-height:1.18;letter-spacing:-.03em;margin:0 0 5px}
+h2{font-size:16px;margin:0 0 12px}.sub,.muted{margin:0;color:var(--muted);font-size:13px}
+.task{font:13px Consolas,monospace;color:var(--muted)}
+.layout{display:grid;grid-template-columns:minmax(0,3fr) minmax(245px,1fr);gap:14px;align-items:start}
+.panel,aside{background:#fff;border:1px solid var(--border);border-radius:16px;overflow:hidden}
+.canvas-wrap{background:#23343d;padding:10px}canvas{width:100%;display:block}
+.tools{padding:13px 15px}.toolbar,.jumps,.legend{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+button,select{font:inherit;font-size:13px;border:1px solid var(--border);border-radius:7px;color:var(--ink);background:#fff;padding:6px 10px}
+button{cursor:pointer}button:hover{background:#edf3f3}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #168e81;outline-offset:2px}
+#play{min-width:74px;background:var(--teal);color:white;border-color:transparent}
+#counter{margin-left:auto}.slider{width:100%;accent-color:#168375;margin:12px 0 9px}
+.legend{margin-top:10px;color:var(--muted);font-size:12px;gap:14px}
+.legend i{width:10px;height:10px;border-radius:2px;display:inline-block;margin-right:5px;background:var(--key)}
+aside{padding:16px}.stage{background:#edf5f4;border-radius:9px;padding:12px;margin-bottom:13px}
+.stage[data-tone="warn"]{background:#fff0e3}.stage[data-tone="stop"]{background:#fbe9e8}
+.stage strong{font-size:18px;display:block}.stage p{margin:3px 0 0;font-size:13px;color:#40595d}
+dl{margin:0}dt{font-size:12px;color:var(--muted);padding-top:9px;border-top:1px solid #e6eeee}
+dd{font-weight:650;margin:4px 0 9px;min-height:21px}.mono{font-family:Consolas,"Microsoft YaHei",monospace}
+details{font-size:12px;color:var(--muted);border-top:1px solid #e6eeee;padding-top:8px}summary{cursor:pointer}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f4f7f7;border-radius:8px;padding:9px;max-height:160px;overflow:auto}
+@media(max-width:800px){main{padding:0 10px;margin-top:15px}.layout{grid-template-columns:1fr}.task{display:none}}
+</style>
+<main>
+<header><div><h1>移动机器人 · 任务回放</h1><p id="mode" class="sub"></p></div><span id="task" class="task"></span></header>
+<div class="layout">
+<section class="panel" aria-label="仿真演示">
+<div class="canvas-wrap"><canvas id="map" aria-label="室内俯视图，显示底盘、活动路线、物体及障碍"></canvas></div>
+<div class="tools">
+<div class="toolbar"><button id="play">播放</button><button id="prev">上一帧</button><button id="next">下一帧</button>
+<select id="speed" aria-label="播放速度"><option value=".55">0.55×</option><option value="1" selected>1×</option><option value="2">2×</option></select>
+<select id="view" aria-label="地图视角" hidden><option value="overview">全图</option><option value="follow">跟随底盘</option></select>
+<span id="counter" class="muted mono"></span></div>
+<input id="seek" class="slider" type="range" min="0" value="0" aria-label="事件帧">
+<div class="jumps" id="jumps"></div>
+<div class="legend"><span><i style="--key:#006c61"></i>底盘</span><span><i style="--key:#1b8db7"></i>活动路线</span><span><i style="--key:#d06841"></i>路障 / 行人</span><span><i style="--key:#b88b4c"></i>目标物</span></div>
+</div></section>
+<aside>
+<h2>任务仪表</h2>
+<div class="stage" id="stage"><strong id="event"></strong><p id="message"></p></div>
+<dl><dt>仿真步 / 底盘坐标</dt><dd id="pos" class="mono"></dd>
+<dt>夹具 / 已放置</dt><dd id="load"></dd>
+<dt>全程行驶 / 碰撞数</dt><dd id="metrics" class="mono"></dd>
+<dt>当前帧障碍间隙</dt><dd id="gap" class="mono"></dd></dl>
+<details><summary>此帧原始证据</summary><pre id="info"></pre></details>
+</aside>
+</div>
+</main>
+<script type="application/json" id="data">{"task":"target/localization/0/test/0","title":null,"grid":["###############","#.............#","#....#........#","#.#..#........#","#.............#","#....#........#","#....#........#","#.............#","###############"],"home":[1,7],"drop":[12,2],"shortcut":true,"rounded":false,"features":[],"frames":[{"step":0,"label":"reset","details":{"step":0,"event":"reset","position":[1,7]},"pos":[1,7],"estimate":[1,7],"heading":[1,0],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[9,6],"state":"available"},{"id":"box_1","category":"box","position":[3,6],"state":"available"}],"carried":null,"blocked":[],"person":null,"plan":[],"gap":0.28},{"step":0,"label":"task_order","details":{"step":0,"event":"task_order","object_id":"box_1","strategy":"route_cost"},"pos":[1,7],"estimate":[1,7],"heading":[1,0],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[9,6],"state":"available"},{"id":"box_1","category":"box","position":[3,6],"state":"available"}],"carried":null,"blocked":[],"person":null,"plan":[],"gap":0.28},{"step":1,"label":"fault_injected","details":{"step":1,"event":"fault_injected","failure":"kidnap"},"pos":[1,7],"estimate":[1,7],"heading":[1,0],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[9,6],"state":"available"},{"id":"box_1","category":"box","position":[3,6],"state":"available"}],"carried":null,"blocked":[],"person":null,"plan":[],"gap":0.28},{"step":1,"label":"localization_hold","details":{"step":1,"event":"localization_hold","verdict":"wait","raw_candidates":2,"fused_candidates":2,"frames":1},"pos":[9,5],"estimate":[1,7],"heading":[1,0],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[9,6],"state":"available"},{"id":"box_1","category":"box","position":[3,6],"state":"available"}],"carried":null,"blocked":[],"person":null,"plan":[],"gap":2.28},{"step":2,"label":"localization_mismatch","details":{"step":2,"event":"localization_mismatch","cause":"kidnap","command_prediction":[1,7],"expected":[12,0,0,6,0,3,0,0],"observed":[4,4,3,5,3,5,2,3],"candidate_count":1,"before":[1,7]},"pos":[9,5],"estimate":[1,7],"heading":[1,0],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[9,6],"state":"available"},{"id":"box_1","category":"box","position":[3,6],"state":"available"}],"carried":null,"blocked":[],"person":null,"plan":[],"gap":2.28},{"step":2,"label":"recovery","details":{"step":2,"event":"recovery","failure":"kidnap","action":"scan_match_relocalization","position":[9,5]},"pos":[9,5],"estimate":[9,5],"heading":[1,0],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[9,6],"state":"available"},{"id":"box_1","category":"box","position":[3,6],"state":"available"}],"carried":null,"blocked":[],"person":null,"plan":[],"gap":2.28},{"step":2,"label":"move","details":{},"pos":[7,6],"estimate":[7,6],"heading":[-2,1],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[9,6],"state":"available"},{"id":"box_1","category":"box","position":[3,6],"state":"available"}],"carried":null,"blocked":[],"person":null,"plan":[[7,6],[6,7],[4,7],[3,6]],"gap":1.28},{"step":3,"label":"move","details":{},"pos":[6,7],"estimate":[6,7],"heading":[-1,1],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[9,6],"state":"available"},{"id":"box_1","category":"box","position":[3,6],"state":"available"}],"carried":null,"blocked":[],"person":null,"plan":[[6,7],[4,7],[3,6]],"gap":0.28},{"step":4,"label":"localization_hold","details":{"step":4,"event":"localization_hold","verdict":"wait","raw_candidates":2,"fused_candidates":2,"frames":1},"pos":[6,7],"estimate":[6,7],"heading":[-1,1],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[9,6],"state":"available"},{"id":"box_1","category":"box","position":[3,6],"state":"available"}],"carried":null,"blocked":[],"person":null,"plan":[[6,7],[4,7],[3,6]],"gap":0.28},{"step":5,"label":"localization_hold","details":{"step":5,"event":"localization_hold","verdict":"wait","raw_candidates":2,"fused_candidates":2,"frames":2},"pos":[6,7],"estimate":[6,7],"heading":[-1,1],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[9,6],"state":"available"},{"id":"box_1","category":"box","position":[3,6],"state":"available"}],"carried":null,"blocked":[],"person":null,"plan":[[6,7],[4,7],[3,6]],"gap":0.28},{"step":6,"label":"move","details":{},"pos":[4,7],"estimate":[4,7],"heading":[-2,0],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[9,6],"state":"available"},{"id":"box_1","category":"box","position":[3,6],"state":"available"}],"carried":null,"blocked":[],"person":null,"plan":[[4,7],[3,6]],"gap":0.28},{"step":7,"label":"localization_hold","details":{"step":7,"event":"localization_hold","verdict":"wait","raw_candidates":2,"fused_candidates":2,"frames":1},"pos":[4,7],"estimate":[4,7],"heading":[-2,0],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[9,6],"state":"available"},{"id":"box_1","category":"box","position":[3,6],"state":"available"}],"carried":null,"blocked":[],"person":null,"plan":[[4,7],[3,6]],"gap":0.28},{"step":8,"label":"move","details":{},"pos":[3,6],"estimate":[3,6],"heading":[-1,-1],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[9,6],"state":"available"},{"id":"box_1","category":"box","position":[3,6],"state":"available"}],"carried":null,"blocked":[],"person":null,"plan":[[3,6]],"gap":1.28},{"step":8,"label":"navigation_arrived","details":{"step":8,"event":"navigation_arrived","goal":[3,6]},"pos":[3,6],"estimate":[3,6],"heading":[-1,-1],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[9,6],"state":"available"},{"id":"box_1","category":"box","position":[3,6],"state":"available"}],"carried":null,"blocked":[],"person":null,"plan":[],"gap":1.28},{"step":8,"label":"identified","details":{"step":8,"event":"identified","object_id":"box_1","category":"box","rgb":[202,110,55],"position":[3,6]},"pos":[3,6],"estimate":[3,6],"heading":[-1,-1],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[9,6],"state":"available"},{"id":"box_1","category":"box","position":[3,6],"state":"available"}],"carried":null,"blocked":[],"person":null,"plan":[],"gap":1.28},{"step":8,"label":"manipulation","details":{"step":8,"event":"manipulation","action":"pick","object_id":"box_1","position":[3,6],"success":true},"pos":[3,6],"estimate":[3,6],"heading":[-1,-1],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[9,6],"state":"available"},{"id":"box_1","category":"box","position":[3,6],"state":"carried"}],"carried":"box_1","blocked":[],"person":null,"plan":[],"gap":1.28},{"step":9,"label":"move","details":{},"pos":[4,4],"estimate":[4,4],"heading":[1,-2],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[9,6],"state":"available"},{"id":"box_1","category":"box","position":[4,4],"state":"carried"}],"carried":"box_1","blocked":[],"person":null,"plan":[[4,4],[6,4],[7,3],[9,2],[11,2],[12,2]],"gap":0.487},{"step":10,"label":"move","details":{},"pos":[6,4],"estimate":[6,4],"heading":[2,0],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[9,6],"state":"available"},{"id":"box_1","category":"box","position":[6,4],"state":"carried"}],"carried":"box_1","blocked":[],"person":null,"plan":[[6,4],[7,3],[9,2],[11,2],[12,2]],"gap":0.487},{"step":11,"label":"move","details":{},"pos":[7,3],"estimate":[7,3],"heading":[1,-1],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[9,6],"state":"available"},{"id":"box_1","category":"box","position":[7,3],"state":"carried"}],"carried":"box_1","blocked":[],"person":null,"plan":[[7,3],[9,2],[11,2],[12,2]],"gap":1.28},{"step":12,"label":"localization_hold","details":{"step":12,"event":"localization_hold","verdict":"wait","raw_candidates":2,"fused_candidates":2,"frames":1},"pos":[7,3],"estimate":[7,3],"heading":[1,-1],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[9,6],"state":"available"},{"id":"box_1","category":"box","position":[7,3],"state":"carried"}],"carried":"box_1","blocked":[],"person":null,"plan":[[7,3],[9,2],[11,2],[12,2]],"gap":1.28},{"step":13,"label":"move","details":{},"pos":[9,2],"estimate":[9,2],"heading":[2,-1],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[9,6],"state":"available"},{"id":"box_1","category":"box","position":[9,2],"state":"carried"}],"carried":"box_1","blocked":[],"person":null,"plan":[[9,2],[11,2],[12,2]],"gap":1.28},{"step":14,"label":"localization_hold","details":{"step":14,"event":"localization_hold","verdict":"wait","raw_candidates":2,"fused_candidates":2,"frames":1},"pos":[9,2],"estimate":[9,2],"heading":[2,-1],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[9,6],"state":"available"},{"id":"box_1","category":"box","position":[9,2],"state":"carried"}],"carried":"box_1","blocked":[],"person":null,"plan":[[9,2],[11,2],[12,2]],"gap":1.28},{"step":15,"label":"move","details":{},"pos":[11,2],"estimate":[11,2],"heading":[2,0],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[9,6],"state":"available"},{"id":"box_1","category":"box","position":[11,2],"state":"carried"}],"carried":"box_1","blocked":[],"person":null,"plan":[[11,2],[12,2]],"gap":1.28},{"step":16,"label":"localization_hold","details":{"step":16,"event":"localization_hold","verdict":"wait","raw_candidates":2,"fused_candidates":2,"frames":1},"pos":[11,2],"estimate":[11,2],"heading":[2,0],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[9,6],"state":"available"},{"id":"box_1","category":"box","position":[11,2],"state":"carried"}],"carried":"box_1","blocked":[],"person":null,"plan":[[11,2],[12,2]],"gap":1.28},{"step":17,"label":"move","details":{},"pos":[12,2],"estimate":[12,2],"heading":[1,0],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[9,6],"state":"available"},{"id":"box_1","category":"box","position":[12,2],"state":"carried"}],"carried":"box_1","blocked":[],"person":null,"plan":[[12,2]],"gap":1.28},{"step":17,"label":"navigation_arrived","details":{"step":17,"event":"navigation_arrived","goal":[12,2]},"pos":[12,2],"estimate":[12,2],"heading":[1,0],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[9,6],"state":"available"},{"id":"box_1","category":"box","position":[12,2],"state":"carried"}],"carried":"box_1","blocked":[],"person":null,"plan":[],"gap":1.28},{"step":17,"label":"manipulation","details":{"step":17,"event":"manipulation","action":"place","object_id":"box_1","position":[12,2],"success":true},"pos":[12,2],"estimate":[12,2],"heading":[1,0],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[9,6],"state":"available"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":null,"blocked":[],"person":null,"plan":[],"gap":1.28},{"step":17,"label":"task_order","details":{"step":17,"event":"task_order","object_id":"bottle_1","strategy":"route_cost"},"pos":[12,2],"estimate":[12,2],"heading":[1,0],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[9,6],"state":"available"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":null,"blocked":[],"person":null,"plan":[],"gap":1.28},{"step":18,"label":"localization_hold","details":{"step":18,"event":"localization_hold","verdict":"wait","raw_candidates":2,"fused_candidates":2,"frames":1},"pos":[12,2],"estimate":[12,2],"heading":[1,0],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[9,6],"state":"available"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":null,"blocked":[],"person":null,"plan":[],"gap":1.28},{"step":19,"label":"move","details":{},"pos":[11,4],"estimate":[11,4],"heading":[-1,2],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[9,6],"state":"available"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":null,"blocked":[],"person":null,"plan":[[11,4],[10,5],[9,6]],"gap":2.28},{"step":20,"label":"move","details":{},"pos":[10,5],"estimate":[10,5],"heading":[-1,1],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[9,6],"state":"available"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":null,"blocked":[],"person":null,"plan":[[10,5],[9,6]],"gap":2.28},{"step":21,"label":"localization_hold","details":{"step":21,"event":"localization_hold","verdict":"wait","raw_candidates":2,"fused_candidates":2,"frames":1},"pos":[10,5],"estimate":[10,5],"heading":[-1,1],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[9,6],"state":"available"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":null,"blocked":[],"person":null,"plan":[[10,5],[9,6]],"gap":2.28},{"step":22,"label":"move","details":{},"pos":[9,6],"estimate":[9,6],"heading":[-1,1],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[9,6],"state":"available"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":null,"blocked":[],"person":null,"plan":[[9,6]],"gap":1.28},{"step":22,"label":"navigation_arrived","details":{"step":22,"event":"navigation_arrived","goal":[9,6]},"pos":[9,6],"estimate":[9,6],"heading":[-1,1],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[9,6],"state":"available"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":null,"blocked":[],"person":null,"plan":[],"gap":1.28},{"step":22,"label":"identified","details":{"step":22,"event":"identified","object_id":"bottle_1","category":"bottle","rgb":[57,159,204],"position":[9,6]},"pos":[9,6],"estimate":[9,6],"heading":[-1,1],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[9,6],"state":"available"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":null,"blocked":[],"person":null,"plan":[],"gap":1.28},{"step":22,"label":"manipulation","details":{"step":22,"event":"manipulation","action":"pick","object_id":"bottle_1","position":[9,6],"success":true},"pos":[9,6],"estimate":[9,6],"heading":[-1,1],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[9,6],"state":"carried"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":"bottle_1","blocked":[],"person":null,"plan":[],"gap":1.28},{"step":23,"label":"move","details":{},"pos":[10,4],"estimate":[10,4],"heading":[1,-2],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[10,4],"state":"carried"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":"bottle_1","blocked":[],"person":null,"plan":[[10,4],[11,3],[12,2]],"gap":3.28},{"step":24,"label":"move","details":{},"pos":[11,3],"estimate":[11,3],"heading":[1,-1],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[11,3],"state":"carried"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":"bottle_1","blocked":[],"person":null,"plan":[[11,3],[12,2]],"gap":2.28},{"step":25,"label":"localization_hold","details":{"step":25,"event":"localization_hold","verdict":"wait","raw_candidates":4,"fused_candidates":4,"frames":1},"pos":[11,3],"estimate":[11,3],"heading":[1,-1],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[11,3],"state":"carried"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":"bottle_1","blocked":[],"person":null,"plan":[[11,3],[12,2]],"gap":2.28},{"step":26,"label":"move","details":{},"pos":[12,2],"estimate":[12,2],"heading":[1,-1],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[12,2],"state":"carried"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":"bottle_1","blocked":[],"person":null,"plan":[[12,2]],"gap":1.28},{"step":26,"label":"navigation_arrived","details":{"step":26,"event":"navigation_arrived","goal":[12,2]},"pos":[12,2],"estimate":[12,2],"heading":[1,-1],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[12,2],"state":"carried"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":"bottle_1","blocked":[],"person":null,"plan":[],"gap":1.28},{"step":26,"label":"manipulation","details":{"step":26,"event":"manipulation","action":"place","object_id":"bottle_1","position":[12,2],"success":true},"pos":[12,2],"estimate":[12,2],"heading":[1,-1],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[12,2],"state":"placed"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":null,"blocked":[],"person":null,"plan":[],"gap":1.28},{"step":26,"label":"task_order","details":{"step":26,"event":"task_order","object_id":"tool_1","strategy":"route_cost"},"pos":[12,2],"estimate":[12,2],"heading":[1,-1],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[12,2],"state":"placed"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":null,"blocked":[],"person":null,"plan":[],"gap":1.28},{"step":27,"label":"localization_hold","details":{"step":27,"event":"localization_hold","verdict":"wait","raw_candidates":2,"fused_candidates":2,"frames":1},"pos":[12,2],"estimate":[12,2],"heading":[1,-1],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[12,2],"state":"placed"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":null,"blocked":[],"person":null,"plan":[],"gap":1.28},{"step":28,"label":"move","details":{},"pos":[10,2],"estimate":[10,2],"heading":[-2,0],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[12,2],"state":"placed"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":null,"blocked":[],"person":null,"plan":[[10,2],[8,2],[6,1],[4,1],[3,2]],"gap":1.28},{"step":29,"label":"move","details":{},"pos":[8,2],"estimate":[8,2],"heading":[-2,0],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[12,2],"state":"placed"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":null,"blocked":[],"person":null,"plan":[[8,2],[6,1],[4,1],[3,2]],"gap":1.28},{"step":30,"label":"move","details":{},"pos":[6,1],"estimate":[6,1],"heading":[-2,-1],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[12,2],"state":"placed"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":null,"blocked":[],"person":null,"plan":[[6,1],[4,1],[3,2]],"gap":0.28},{"step":31,"label":"move","details":{},"pos":[4,1],"estimate":[4,1],"heading":[-2,0],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[12,2],"state":"placed"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":null,"blocked":[],"person":null,"plan":[[4,1],[3,2]],"gap":0.28},{"step":32,"label":"localization_hold","details":{"step":32,"event":"localization_hold","verdict":"wait","raw_candidates":2,"fused_candidates":2,"frames":1},"pos":[4,1],"estimate":[4,1],"heading":[-2,0],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[12,2],"state":"placed"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":null,"blocked":[],"person":null,"plan":[[4,1],[3,2]],"gap":0.28},{"step":33,"label":"move","details":{},"pos":[3,2],"estimate":[3,2],"heading":[-1,1],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[12,2],"state":"placed"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":null,"blocked":[],"person":null,"plan":[[3,2]],"gap":0.487},{"step":33,"label":"navigation_arrived","details":{"step":33,"event":"navigation_arrived","goal":[3,2]},"pos":[3,2],"estimate":[3,2],"heading":[-1,1],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[12,2],"state":"placed"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":null,"blocked":[],"person":null,"plan":[],"gap":0.487},{"step":33,"label":"identified","details":{"step":33,"event":"identified","object_id":"tool_1","category":"tool","rgb":[133,95,177],"position":[3,2]},"pos":[3,2],"estimate":[3,2],"heading":[-1,1],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"available"},{"id":"bottle_1","category":"bottle","position":[12,2],"state":"placed"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":null,"blocked":[],"person":null,"plan":[],"gap":0.487},{"step":33,"label":"manipulation","details":{"step":33,"event":"manipulation","action":"pick","object_id":"tool_1","position":[3,2],"success":true},"pos":[3,2],"estimate":[3,2],"heading":[-1,1],"items":[{"id":"tool_1","category":"tool","position":[3,2],"state":"carried"},{"id":"bottle_1","category":"bottle","position":[12,2],"state":"placed"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":"tool_1","blocked":[],"person":null,"plan":[],"gap":0.487},{"step":34,"label":"move","details":{},"pos":[4,1],"estimate":[4,1],"heading":[1,-1],"items":[{"id":"tool_1","category":"tool","position":[4,1],"state":"carried"},{"id":"bottle_1","category":"bottle","position":[12,2],"state":"placed"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":"tool_1","blocked":[],"person":null,"plan":[[4,1],[6,1],[8,1],[10,1],[12,2]],"gap":0.28},{"step":35,"label":"localization_hold","details":{"step":35,"event":"localization_hold","verdict":"wait","raw_candidates":2,"fused_candidates":2,"frames":1},"pos":[4,1],"estimate":[4,1],"heading":[1,-1],"items":[{"id":"tool_1","category":"tool","position":[4,1],"state":"carried"},{"id":"bottle_1","category":"bottle","position":[12,2],"state":"placed"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":"tool_1","blocked":[],"person":null,"plan":[[4,1],[6,1],[8,1],[10,1],[12,2]],"gap":0.28},{"step":36,"label":"localization_hold","details":{"step":36,"event":"localization_hold","verdict":"wait","raw_candidates":2,"fused_candidates":2,"frames":2},"pos":[4,1],"estimate":[4,1],"heading":[1,-1],"items":[{"id":"tool_1","category":"tool","position":[4,1],"state":"carried"},{"id":"bottle_1","category":"bottle","position":[12,2],"state":"placed"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":"tool_1","blocked":[],"person":null,"plan":[[4,1],[6,1],[8,1],[10,1],[12,2]],"gap":0.28},{"step":37,"label":"move","details":{},"pos":[6,1],"estimate":[6,1],"heading":[2,0],"items":[{"id":"tool_1","category":"tool","position":[6,1],"state":"carried"},{"id":"bottle_1","category":"bottle","position":[12,2],"state":"placed"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":"tool_1","blocked":[],"person":null,"plan":[[6,1],[8,1],[10,1],[12,2]],"gap":0.28},{"step":38,"label":"localization_hold","details":{"step":38,"event":"localization_hold","verdict":"wait","raw_candidates":2,"fused_candidates":2,"frames":1},"pos":[6,1],"estimate":[6,1],"heading":[2,0],"items":[{"id":"tool_1","category":"tool","position":[6,1],"state":"carried"},{"id":"bottle_1","category":"bottle","position":[12,2],"state":"placed"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":"tool_1","blocked":[],"person":null,"plan":[[6,1],[8,1],[10,1],[12,2]],"gap":0.28},{"step":39,"label":"move","details":{},"pos":[8,1],"estimate":[8,1],"heading":[2,0],"items":[{"id":"tool_1","category":"tool","position":[8,1],"state":"carried"},{"id":"bottle_1","category":"bottle","position":[12,2],"state":"placed"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":"tool_1","blocked":[],"person":null,"plan":[[8,1],[10,1],[12,2]],"gap":0.28},{"step":40,"label":"move","details":{},"pos":[10,1],"estimate":[10,1],"heading":[2,0],"items":[{"id":"tool_1","category":"tool","position":[10,1],"state":"carried"},{"id":"bottle_1","category":"bottle","position":[12,2],"state":"placed"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":"tool_1","blocked":[],"person":null,"plan":[[10,1],[12,2]],"gap":0.28},{"step":41,"label":"localization_hold","details":{"step":41,"event":"localization_hold","verdict":"wait","raw_candidates":2,"fused_candidates":2,"frames":1},"pos":[10,1],"estimate":[10,1],"heading":[2,0],"items":[{"id":"tool_1","category":"tool","position":[10,1],"state":"carried"},{"id":"bottle_1","category":"bottle","position":[12,2],"state":"placed"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":"tool_1","blocked":[],"person":null,"plan":[[10,1],[12,2]],"gap":0.28},{"step":42,"label":"move","details":{},"pos":[12,2],"estimate":[12,2],"heading":[2,1],"items":[{"id":"tool_1","category":"tool","position":[12,2],"state":"carried"},{"id":"bottle_1","category":"bottle","position":[12,2],"state":"placed"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":"tool_1","blocked":[],"person":null,"plan":[[12,2]],"gap":1.28},{"step":42,"label":"navigation_arrived","details":{"step":42,"event":"navigation_arrived","goal":[12,2]},"pos":[12,2],"estimate":[12,2],"heading":[2,1],"items":[{"id":"tool_1","category":"tool","position":[12,2],"state":"carried"},{"id":"bottle_1","category":"bottle","position":[12,2],"state":"placed"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":"tool_1","blocked":[],"person":null,"plan":[],"gap":1.28},{"step":42,"label":"manipulation","details":{"step":42,"event":"manipulation","action":"place","object_id":"tool_1","position":[12,2],"success":true},"pos":[12,2],"estimate":[12,2],"heading":[2,1],"items":[{"id":"tool_1","category":"tool","position":[12,2],"state":"placed"},{"id":"bottle_1","category":"bottle","position":[12,2],"state":"placed"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":null,"blocked":[],"person":null,"plan":[],"gap":1.28},{"step":43,"label":"move","details":{},"pos":[10,3],"estimate":[10,3],"heading":[-2,1],"items":[{"id":"tool_1","category":"tool","position":[12,2],"state":"placed"},{"id":"bottle_1","category":"bottle","position":[12,2],"state":"placed"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":null,"blocked":[],"person":null,"plan":[[10,3],[9,4],[8,5],[7,6],[6,7],[4,7],[2,7],[1,7]],"gap":2.28},{"step":44,"label":"move","details":{},"pos":[9,4],"estimate":[9,4],"heading":[-1,1],"items":[{"id":"tool_1","category":"tool","position":[12,2],"state":"placed"},{"id":"bottle_1","category":"bottle","position":[12,2],"state":"placed"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":null,"blocked":[],"person":null,"plan":[[9,4],[8,5],[7,6],[6,7],[4,7],[2,7],[1,7]],"gap":3.28},{"step":45,"label":"move","details":{},"pos":[8,5],"estimate":[8,5],"heading":[-1,1],"items":[{"id":"tool_1","category":"tool","position":[12,2],"state":"placed"},{"id":"bottle_1","category":"bottle","position":[12,2],"state":"placed"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":null,"blocked":[],"person":null,"plan":[[8,5],[7,6],[6,7],[4,7],[2,7],[1,7]],"gap":2.28},{"step":46,"label":"localization_hold","details":{"step":46,"event":"localization_hold","verdict":"wait","raw_candidates":3,"fused_candidates":3,"frames":1},"pos":[8,5],"estimate":[8,5],"heading":[-1,1],"items":[{"id":"tool_1","category":"tool","position":[12,2],"state":"placed"},{"id":"bottle_1","category":"bottle","position":[12,2],"state":"placed"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":null,"blocked":[],"person":null,"plan":[[8,5],[7,6],[6,7],[4,7],[2,7],[1,7]],"gap":2.28},{"step":47,"label":"move","details":{},"pos":[7,6],"estimate":[7,6],"heading":[-1,1],"items":[{"id":"tool_1","category":"tool","position":[12,2],"state":"placed"},{"id":"bottle_1","category":"bottle","position":[12,2],"state":"placed"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":null,"blocked":[],"person":null,"plan":[[7,6],[6,7],[4,7],[2,7],[1,7]],"gap":1.28},{"step":48,"label":"move","details":{},"pos":[6,7],"estimate":[6,7],"heading":[-1,1],"items":[{"id":"tool_1","category":"tool","position":[12,2],"state":"placed"},{"id":"bottle_1","category":"bottle","position":[12,2],"state":"placed"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":null,"blocked":[],"person":null,"plan":[[6,7],[4,7],[2,7],[1,7]],"gap":0.28},{"step":49,"label":"localization_hold","details":{"step":49,"event":"localization_hold","verdict":"wait","raw_candidates":2,"fused_candidates":2,"frames":1},"pos":[6,7],"estimate":[6,7],"heading":[-1,1],"items":[{"id":"tool_1","category":"tool","position":[12,2],"state":"placed"},{"id":"bottle_1","category":"bottle","position":[12,2],"state":"placed"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":null,"blocked":[],"person":null,"plan":[[6,7],[4,7],[2,7],[1,7]],"gap":0.28},{"step":50,"label":"move","details":{},"pos":[4,7],"estimate":[4,7],"heading":[-2,0],"items":[{"id":"tool_1","category":"tool","position":[12,2],"state":"placed"},{"id":"bottle_1","category":"bottle","position":[12,2],"state":"placed"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":null,"blocked":[],"person":null,"plan":[[4,7],[2,7],[1,7]],"gap":0.28},{"step":51,"label":"localization_hold","details":{"step":51,"event":"localization_hold","verdict":"wait","raw_candidates":2,"fused_candidates":2,"frames":1},"pos":[4,7],"estimate":[4,7],"heading":[-2,0],"items":[{"id":"tool_1","category":"tool","position":[12,2],"state":"placed"},{"id":"bottle_1","category":"bottle","position":[12,2],"state":"placed"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":null,"blocked":[],"person":null,"plan":[[4,7],[2,7],[1,7]],"gap":0.28},{"step":52,"label":"localization_hold","details":{"step":52,"event":"localization_hold","verdict":"wait","raw_candidates":2,"fused_candidates":2,"frames":2},"pos":[4,7],"estimate":[4,7],"heading":[-2,0],"items":[{"id":"tool_1","category":"tool","position":[12,2],"state":"placed"},{"id":"bottle_1","category":"bottle","position":[12,2],"state":"placed"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":null,"blocked":[],"person":null,"plan":[[4,7],[2,7],[1,7]],"gap":0.28},{"step":53,"label":"move","details":{},"pos":[2,7],"estimate":[2,7],"heading":[-2,0],"items":[{"id":"tool_1","category":"tool","position":[12,2],"state":"placed"},{"id":"bottle_1","category":"bottle","position":[12,2],"state":"placed"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":null,"blocked":[],"person":null,"plan":[[2,7],[1,7]],"gap":0.28},{"step":54,"label":"move","details":{},"pos":[1,7],"estimate":[1,7],"heading":[-1,0],"items":[{"id":"tool_1","category":"tool","position":[12,2],"state":"placed"},{"id":"bottle_1","category":"bottle","position":[12,2],"state":"placed"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":null,"blocked":[],"person":null,"plan":[[1,7]],"gap":0.28},{"step":54,"label":"navigation_arrived","details":{"step":54,"event":"navigation_arrived","goal":[1,7]},"pos":[1,7],"estimate":[1,7],"heading":[-1,0],"items":[{"id":"tool_1","category":"tool","position":[12,2],"state":"placed"},{"id":"bottle_1","category":"bottle","position":[12,2],"state":"placed"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":null,"blocked":[],"person":null,"plan":[],"gap":0.28},{"step":54,"label":"task_finished","details":{"step":54,"event":"task_finished","success":true},"pos":[1,7],"estimate":[1,7],"heading":[-1,0],"items":[{"id":"tool_1","category":"tool","position":[12,2],"state":"placed"},{"id":"bottle_1","category":"bottle","position":[12,2],"state":"placed"},{"id":"box_1","category":"box","position":[12,2],"state":"placed"}],"carried":null,"blocked":[],"person":null,"plan":[],"gap":0.28}],"result":{"task_id":"target/localization/0/test/0","status":"success","failure_type":null,"recovery_action":"scan_match_relocalization","risk_score":0.667,"metrics":{"success":true,"simulation_steps":54,"planner_calls":19,"expanded_nodes":268,"collision_count":0,"replan_count":1,"recovery_count":1,"motion_steps":34,"path_length_cells":60.27332,"min_wall_distance_cells":1,"min_obstacle_clearance_m":0.28,"relocations":[{"step":2,"cause":"kidnap","before_m":8.246211251235321,"after_m":0.0}],"duration_sec":54.0,"path_length_m":60.27332,"final_position_error_m":0.0,"final_position_error_cells":0.0},"evidence":["map.json","observations.json","trajectory/base_path.csv","trajectory/manipulation.json","logs/execution.json","trajectory/overview.svg","trajectory/replay.html","trajectory/timeline.json"]}}</script>
+<script>
+const recording = JSON.parse(document.querySelector('#data').textContent);
+const frames = recording.frames;
+const el = id => document.getElementById(id);
+const canvas = el('map');
+const ctx = canvas.getContext('2d');
+const tile = 60;
+const width = recording.grid[0].length * tile;
+const height = recording.grid.length * tile;
+const palette = {floor:'#e6e9e5', wall:'#44545a', route:'#1b8db7', robot:'#006c61', warning:'#ac492d'};
+const displayScale=Math.min(1,1480/width);
+canvas.width=Math.round(width*displayScale);
+canvas.height=Math.round(height*displayScale);
+const bigMap=recording.grid[0].length>=80;
+let cameraMode='overview';
+el('view').hidden=!bigMap;
+
+const names = {
+  reset:'任务就绪', move:'底盘行进中', task_order:'选择取货目标', identified:'识别到目标',
+  navigation_arrived:'抵达目标点', manipulation:'夹具动作', safe_stop:'安全终止',
+  fault_injected:'环境或传感器变化', recovery:'恢复运行', sensor_missing:'停车等待测距',
+  task_finished:'任务结束', target_acquired:'已提前锁定目标', pedestrian_detected:'行人预警 · 停车',
+  localization_hold:'停车确认定位', localization_mismatch:'定位观测不一致', grasp_retry:'重新尝试抓取',
+  obstacle_camera_reading:'视觉观察障碍', inspect_cut:'前往安全探测点', target_updated:'更新物体位置', tf_diagnostic:'坐标变换异常', experience_used:'载入历史安全距离'
+};
+const actions = {
+  pick:'抓取', place:'放置', replan:'检测路障 · 重新规划',
+  wait_for_fresh_scan:'测距恢复 · 继续', scan_match_relocalization:'重新定位',
+  resume_after_clear:'危险解除 · 继续', wait_for_valid_transform:'坐标变换恢复'
+};
+const itemNames = {box:'箱子', bottle:'瓶子', tool:'工具'};
+const labels = frame => actions[frame.details.action] || names[frame.label] || frame.label;
+
+function roundRect(c,x,y,w,h,r) {
+  c.beginPath();
+  c.roundRect(x,y,w,h,r);
+}
+function fillBox(c,x,y,w,h,r,fill,edge) {
+  roundRect(c,x,y,w,h,r);
+  c.fillStyle=fill; c.fill();
+  if(edge){c.strokeStyle=edge; c.lineWidth=1.4; c.stroke();}
+}
+function at(point) { return [(point[0]+.5)*tile,(point[1]+.5)*tile]; }
+function label(c,text,x,y,fill,size=15) {
+  c.fillStyle=fill; c.font='600 '+size+'px "Microsoft YaHei", sans-serif';
+  c.textAlign='center'; c.textBaseline='middle'; c.fillText(text,x,y);
+}
+function drawZone(c,point,text) {
+  const [x,y]=at(point);
+  c.save(); c.setLineDash([5,3]); c.lineWidth=1.4; c.strokeStyle='#487b75';
+  roundRect(c,x-25,y-25,50,50,7); c.stroke();
+  c.restore(); label(c,text,x,y+29,'#325a56',11);
+}
+
+const floor = document.createElement('canvas');
+const floorScale=Math.min(1,3200/width);
+floor.width=Math.round(width*floorScale);floor.height=Math.round(height*floorScale);
+const background=floor.getContext('2d');
+background.scale(floor.width/width,floor.height/height);
+const floorTint=background.createLinearGradient(0,0,width,height);
+floorTint.addColorStop(0,'#f1f1e8'); floorTint.addColorStop(1,'#dae3df');
+background.fillStyle=floorTint; background.fillRect(0,0,width,height);
+background.shadowColor='#1b2b3240'; background.shadowBlur=11; background.shadowOffsetY=5;
+recording.grid.forEach((row,y)=>{
+  for(let left=0;left<row.length;){
+    if(row[left]!=='#'){left++; continue;}
+    let right=left+1;
+    while(row[right]==='#')right++;
+    background.fillStyle=palette.wall;
+    background.fillRect(left*tile,y*tile,(right-left)*tile,tile);
+    left=right;
+  }
+});
+background.shadowColor='transparent';
+recording.grid.forEach((row,y)=>Array.from(row).forEach((v,x)=>{
+  if(v!=='#')return;
+  background.strokeStyle='#76878b'; background.lineWidth=2;
+  const line=(x1,y1,x2,y2)=>{background.beginPath();background.moveTo(x1,y1);background.lineTo(x2,y2);background.stroke();};
+  if(row[x-1]==='.')line(x*tile,y*tile,x*tile,(y+1)*tile);
+  if(row[x+1]==='.')line((x+1)*tile,y*tile,(x+1)*tile,(y+1)*tile);
+  if(recording.grid[y-1]?.[x]==='.')line(x*tile,y*tile,(x+1)*tile,y*tile);
+  if(recording.grid[y+1]?.[x]==='.')line(x*tile,(y+1)*tile,(x+1)*tile,(y+1)*tile);
+}));
+drawZone(background,recording.home,'返回点');
+if(recording.drop[0]>=0 && recording.drop[0]<recording.grid[0].length && recording.grid[recording.drop[1]]){
+  if(recording.grid[recording.drop[1]][recording.drop[0]]==='.') drawZone(background,recording.drop,'放置区');
+}
+function polygon(c, points, color, stroke) {
+  c.beginPath();
+  points.forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y));
+  c.closePath();
+  c.fillStyle=color;c.fill();
+  if(stroke){c.strokeStyle=stroke;c.lineWidth=1.2;c.stroke();}
+}
+function drawObstacle(c,feature) {
+  const dx=feature.height*tile*.15,dy=-feature.height*tile*.26;
+  const side='#3d5055',front='#485e63',top='#657a7f',edge='#52686d';
+  const xs=feature.cells.map(p=>p[0]),ys=feature.cells.map(p=>p[1]);
+  const x=(Math.min(...xs))*tile+5,y=(Math.min(...ys))*tile+5;
+  const w=(Math.max(...xs)-Math.min(...xs)+1)*tile-10;
+  const h=(Math.max(...ys)-Math.min(...ys)+1)*tile-10;
+  c.save();
+  if(['cylinder','pillar','round','post'].includes(feature.shape)){
+    const rx=w*.43,ry=h*.37,cx=x+w/2,cy=y+h*.58;
+    fillBox(c,cx-rx,cy+dy,rx*2,-dy+ry*.52,ry*.44,front);
+    c.beginPath();c.ellipse(cx+dx*.25,cy+dy,rx,ry,0,0,Math.PI*2);
+    c.fillStyle=top;c.fill();c.strokeStyle=edge;c.stroke();
+    c.beginPath();c.ellipse(cx+dx*.25,cy+dy,rx*.70,ry*.70,0,0,Math.PI*2);
+    c.strokeStyle='#7d9091';c.stroke();
+  }else if(feature.shape==='wedge'){
+    polygon(c,[[x,y+h],[x+w,y+h],[x+w+dx,y+h+dy],[x+dx,y+h+dy]],side,edge);
+    polygon(c,[[x+dx,y+h+dy],[x+w+dx,y+h+dy],[x,y],[x,y+h]],top,edge);
+  }else{
+    const blocks=['l_wall','elbow','cross','fork','zigzag','diamond','arch','pallet'].includes(feature.shape)?feature.cells.map(([a,b])=>[a*tile+4,b*tile+4,tile-8,tile-8]):[[x,y,w,h]];
+    for(const [a,b,cw,ch] of blocks){
+      polygon(c,[[a,b+ch],[a+cw,b+ch],[a+cw+dx,b+ch+dy],[a+dx,b+ch+dy]],front,edge);
+      polygon(c,[[a,b],[a,b+ch],[a+dx,b+ch+dy],[a+dx,b+dy]],side,edge);
+      polygon(c,[[a+dx,b+dy],[a+cw+dx,b+dy],[a+cw+dx,b+ch+dy],[a+dx,b+ch+dy]],top,edge);
+      if(feature.shape==='cabinet'||feature.shape==='rack'){
+        c.strokeStyle=edge;c.lineWidth=1.3;
+        for(let j=1;j<3;j++){c.beginPath();c.moveTo(a+dx,b+dy+ch*j/3);
+          c.lineTo(a+dx+cw,b+dy+ch*j/3);c.stroke();}
+      }
+    }
+  }
+  c.restore();
+}
+for(const feature of recording.features||[])drawObstacle(background,feature);
+function drawItem(c,type,x,y,scale=1) {
+  c.save(); c.translate(x,y);c.scale(scale,scale);
+  if(type==='bottle'){
+    fillBox(c,-7,-8,14,20,4,'#81bbd2','#2d677c');
+    fillBox(c,-3.5,-12,7,5,1,'#3b7386');
+    fillBox(c,-5,0,10,5,2,'#e5f2f4');
+  }else if(type==='tool'){
+    fillBox(c,-12,-6,24,13,3,'#a68bbd','#665073');
+    fillBox(c,-5,-8,10,4,1,'#614b71');
+  }else{
+    fillBox(c,-11,-10,22,20,3,'#cf9d57','#916631');
+    fillBox(c,-2,-10,4,20,1,'#f1d192');
+  }
+  c.restore();
+}
+function drawRobot(position,angle,frame) {
+  const [x,y]=at(position);
+  ctx.save();ctx.translate(x,y);ctx.rotate(angle);
+  if(bigMap && cameraMode==='overview')ctx.scale(1.65,1.65);
+  ctx.shadowColor='#162b35a0';ctx.shadowBlur=9;ctx.shadowOffsetY=2;
+  fillBox(ctx,-17,-10,34,20,7,palette.robot,'#17483f');
+  ctx.shadowColor='transparent';
+  fillBox(ctx,-12,-12,19,4,2,'#2e3f43');
+  fillBox(ctx,-12,8,19,4,2,'#2e3f43');
+  fillBox(ctx,-12,-6,19,12,4,'#207f70');
+  ctx.fillStyle='#adf1d7';ctx.beginPath();ctx.moveTo(11,-4);ctx.lineTo(17,0);ctx.lineTo(11,4);ctx.closePath();ctx.fill();
+  const held=frame.items.find(item=>item.id===frame.carried);
+  if(held)drawItem(ctx,held.category,0,0,.52);
+  ctx.restore();
+}
+function drawPlan(points, invalid=false) {
+  if(points.length<2)return;
+  ctx.save();ctx.lineJoin='round';ctx.lineCap='round';
+  ctx.beginPath();points.forEach((point,i)=>{
+    const [x,y]=at(point);
+    if(i)ctx.lineTo(x,y);else ctx.moveTo(x,y);
+  });
+  ctx.strokeStyle='#f7faf8';ctx.lineWidth=6;ctx.stroke();
+  ctx.strokeStyle=invalid?palette.warning:palette.route;ctx.lineWidth=2.6;ctx.setLineDash([9,6]);ctx.stroke();
+  ctx.restore();
+}
+function drawMotion(pieces,invalid=false) {
+  if(!pieces.length)return;
+  ctx.save();ctx.lineCap='round';ctx.lineJoin='round';
+  ctx.beginPath();ctx.moveTo(...at(pieces[0].start));
+  for(const piece of pieces) {
+    if(piece.kind==='line'){ctx.lineTo(...at(piece.end));continue;}
+    const start=Math.atan2(piece.start[1]-piece.center[1],piece.start[0]-piece.center[0]);
+    const radius=Math.hypot(piece.start[0]-piece.center[0],piece.start[1]-piece.center[1])*tile;
+    ctx.arc(...at(piece.center),radius,start,start+piece.sweep,piece.sweep<0);
+  }
+  const full=bigMap&&cameraMode==='overview';
+  ctx.strokeStyle='#f7faf8';ctx.lineWidth=full?12:6;ctx.stroke();
+  ctx.strokeStyle=invalid?palette.warning:palette.route;ctx.lineWidth=full?7:3;
+  ctx.setLineDash(full?[20,8]:[10,5]);ctx.stroke();ctx.restore();
+}
+function sampleMotion(motion,fraction) {
+  let distance=fraction*motion.reduce((sum,p)=>sum+p.length,0);
+  for(let i=0;i<motion.length;i++){
+    const p=motion[i];
+    if(distance>p.length&&i<motion.length-1){distance-=p.length;continue;}
+    const t=Math.max(0,Math.min(1,distance/p.length));
+    if(p.kind==='line'){
+      return {position:p.start.map((v,j)=>v+(p.end[j]-v)*t),
+              angle:Math.atan2(p.end[1]-p.start[1],p.end[0]-p.start[0]),part:i,t};
+    }
+    const dx=p.start[0]-p.center[0],dy=p.start[1]-p.center[1];
+    const theta=Math.atan2(dy,dx)+p.sweep*t,r=Math.hypot(dx,dy);
+    return {position:[p.center[0]+r*Math.cos(theta),p.center[1]+r*Math.sin(theta)],
+            angle:theta+Math.sign(p.sweep)*Math.PI/2,part:i,t};
+  }
+}
+function remainingMotion(motion,pose) {
+  const current=motion[pose.part];
+  const fragment={...current,start:pose.position};
+  if(fragment.kind==='arc')fragment.sweep*=1-pose.t;
+  return [fragment,...motion.slice(pose.part+1)];
+}
+function angleFrom(heading) { return Math.atan2(heading[1],heading[0]); }
+function poseBetween(i,fraction) {
+  const a=frames[i], b=frames[i+1];
+  const angle=angleFrom(a.heading);
+  if(!b || b.label!=='move' || fraction===0)return {position:a.pose||a.pos,angle};
+  if(b.motion?.length){
+    const initial=sampleMotion(b.motion,0);
+    const turn=Math.atan2(Math.sin(initial.angle-angle),Math.cos(initial.angle-angle));
+    const pause=Math.abs(turn)>.08?.22:0;
+    if(fraction<pause)return {...initial,angle:angle+turn*fraction/pause};
+    return sampleMotion(b.motion,(fraction-pause)/(1-pause));
+  }
+  const t=fraction*fraction*(3-2*fraction);
+  const target=angleFrom(b.heading);
+  const turn=Math.atan2(Math.sin(target-angle),Math.cos(target-angle));
+  return {position:a.pos.map((v,j)=>v+(b.pos[j]-v)*t),angle:angle+turn*Math.min(1,fraction*2.4)};
+}
+function scene(i,fraction=0) {
+  const a=frames[i], pose=poseBetween(i,fraction);
+  const scale=displayScale*(cameraMode==='follow'?3.6:1);
+  const spanX=canvas.width/scale,spanY=canvas.height/scale;
+  const [originX,originY]=at(pose.position);
+  const camX=Math.max(0,Math.min(width-spanX,originX-spanX/2));
+  const camY=Math.max(0,Math.min(height-spanY,originY-spanY/2));
+  ctx.setTransform(scale,0,0,scale,-camX*scale,-camY*scale);
+  ctx.drawImage(floor,0,0,width,height);
+  const b=frames[i+1];
+  const active=fraction>0 && b?.label==='move' ? [pose.position,...b.plan] : a.plan;
+  const invalid=fraction===0&&a.details.action==='replan';
+  if(fraction>0 && b?.motion?.length && pose.part!==undefined){
+    drawMotion([...remainingMotion(b.motion,pose),...b.preview]);
+  }else if(a.preview?.length){
+    drawMotion(a.preview,invalid);
+  }else{
+    drawPlan(active,invalid);
+  }
+  for(const point of a.blocked){
+    const [x,y]=at(point);
+    fillBox(ctx,x-17,y-13,34,26,5,'#d77a53','#9f4629');
+    ctx.save();ctx.beginPath();ctx.rect(x-16,y-12,32,24);ctx.clip();
+    ctx.strokeStyle='#ffe4b9';ctx.lineWidth=3;
+    for(let stripe=-26;stripe<25;stripe+=10){
+      ctx.beginPath();ctx.moveTo(x+stripe,y+14);ctx.lineTo(x+stripe+20,y-14);ctx.stroke();
+    }
+    ctx.restore();
+  }
+  if(a.person){
+    const [x,y]=at(a.person);
+    ctx.fillStyle='#c7725c';ctx.beginPath();ctx.arc(x,y,12,0,Math.PI*2);ctx.fill();
+    label(ctx,'人',x,y,'white',12);
+  }
+  for(const item of a.items.filter(item=>item.state==='available')){
+    const [x,y]=at(item.position);
+    drawItem(ctx,item.category,x,y);
+    label(ctx,itemNames[item.category]||'目标',x,y+21,'#42565b',11);
+  }
+  const placed=a.items.filter(item=>item.state==='placed');
+  const [dx,dy]=at(recording.drop);
+  placed.forEach((item,k)=>drawItem(ctx,item.category,dx+(k-(placed.length-1)/2)*14,dy-8,.5));
+  drawRobot(pose.position,pose.angle,a);
+}
+function explanation(frame){
+  const {label:kind,details}=frame;
+  if(details.action==='replan')return '路线受到阻挡，检查底盘扫过区域后重新规划。';
+  if(kind==='sensor_missing')return '缺少有效测距，保持原位等下一帧。';
+  if(kind==='localization_hold')return '对照多帧测距缩小候选位置，确认前保持停车。';
+  if(kind==='task_finished')return details.success?'完成放置并返回指定位置。':'任务终止，具体原因见原始证据。';
+  if(kind==='inspect_cut')return '原路线不可达，先到可达的探测点复核障碍占用。';
+  if(kind==='obstacle_camera_reading')return details.observed_class==='unknown'?'类别不明确，仍按占用避让。':'相机分类 '+details.observed_class;
+  if(kind==='safe_stop')return '底盘停止，等待重新开始任务。';
+  if(details.object_id)return details.object_id;
+  if(details.action==='wait_for_fresh_scan')return '有效测距已恢复。';
+  return '';
+}
+function updatePanel(i){
+  const a=frames[i];
+  const placed=a.items.filter(item=>item.state==='placed').length;
+  let event=labels(a);
+  if(a.label==='manipulation')event+=a.details.success?'成功':'失败';
+  if(a.label==='task_finished')event=a.details.success?'任务完成':'任务终止';
+  el('event').textContent=event;
+  el('message').textContent=explanation(a);
+  const warn=['inspect_cut','sensor_missing','localization_hold','pedestrian_detected','fault_injected','tf_diagnostic'].includes(a.label)||a.details.action==='replan';
+  el('stage').dataset.tone=a.label==='safe_stop'||(a.label==='task_finished'&&!a.details.success)?'stop':warn?'warn':'normal';
+  el('pos').textContent=a.step+' / ('+a.pos.join(', ')+')';
+  el('load').textContent=(a.carried||'空载')+' / '+placed+' 件';
+  el('gap').textContent=a.gap.toFixed(2)+' m';
+  el('counter').textContent=(i+1)+' / '+frames.length;
+  el('info').textContent=JSON.stringify(a.details,null,2);
+  el('seek').value=i;
+}
+function segmentTime(a,b){
+  if(b.motion?.length)return Math.max(220,195*b.motion.reduce((sum,p)=>sum+p.length,0));
+  if(b.label==='move')return Math.max(175,165*Math.hypot(b.pos[0]-a.pos[0],b.pos[1]-a.pos[1]));
+  if(['manipulation','safe_stop','sensor_missing','task_finished','pedestrian_detected'].includes(a.label)||a.details.action==='replan')return 400;
+  return 105;
+}
+const times=[0];
+for(let i=1;i<frames.length;i++)times.push(times[i-1]+segmentTime(frames[i-1],frames[i]));
+const endTime=times.at(-1);
+let frameIndex=-1, position=0, animation=null, previousTime=null;
+function setTime(ms){
+  position=Math.max(0,Math.min(endTime,ms));
+  let low=0, high=times.length-1;
+  while(low<high){
+    const middle=Math.ceil((low+high)/2);
+    if(times[middle]<=position)low=middle;else high=middle-1;
+  }
+  if(frameIndex!==low){frameIndex=low;updatePanel(low);}
+  const fraction=low+1<times.length?(position-times[low])/(times[low+1]-times[low]):0;
+  scene(low,fraction);
+  return poseBetween(low,fraction).position;
+}
+function pause(){
+  if(animation!==null)cancelAnimationFrame(animation);
+  animation=null;previousTime=null;el('play').textContent='播放';
+}
+function advance(stamp){
+  if(previousTime!==null)setTime(position+Math.min(stamp-previousTime,75)*Number(el('speed').value));
+  previousTime=stamp;
+  if(position>=endTime){pause();return;}
+  animation=requestAnimationFrame(advance);
+}
+function showFrame(i){pause();setTime(times[Math.max(0,Math.min(frames.length-1,i))]);}
+el('task').textContent=recording.title ? recording.title + ' / ' + recording.task : recording.task;
+el('mode').textContent=bigMap?'大型赛道 · 24 类地面占用模型':recording.rounded?'自适应圆弧 · 立体障碍物按地面占用避让':recording.shortcut?'八向规划 · 带间隙检查的局部捷径':'二维室内导航与移动操作';
+el('metrics').textContent=recording.result.metrics.path_length_m.toFixed(2)+' m / '+recording.result.metrics.collision_count+' 次';
+el('play').onclick=()=>{
+  if(animation!==null){pause();return;}
+  if(position>=endTime)setTime(0);
+  el('play').textContent='暂停';animation=requestAnimationFrame(advance);
+};
+el('view').onchange=event=>{cameraMode=event.target.value;setTime(position);};
+el('prev').onclick=()=>showFrame(frameIndex-1);
+el('next').onclick=()=>showFrame(frameIndex+1);
+el('seek').max=frames.length-1;
+el('seek').oninput=event=>showFrame(Number(event.target.value));
+for(const [name,predicate] of [
+  ['首次抓取',a=>a.details.action==='pick'],['异常处置',a=>['recovery','safe_stop','pedestrian_detected'].includes(a.label)],
+  ['首次放置',a=>a.details.action==='place'],['任务结束',a=>a.label==='task_finished']
+]){
+  const index=frames.findIndex(predicate);
+  if(index<0)continue;
+  const button=document.createElement('button');button.textContent=name;button.onclick=()=>showFrame(index);
+  el('jumps').appendChild(button);
+}
+window.replay={endTime,setTime,showFrame,frames,times};
+setTime(0);
+</script></html>

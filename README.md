@@ -13,10 +13,36 @@
 
 核心仿真、适配器与自动评测使用 Python 标准库，不依赖 ROS 或 Gazebo。视觉、抓取与碰撞的含义以随包二维模型为准。
 
+## 新增：根据实验反馈改进搜索方法
+
+最新源码位于 [`navigation_2d/`](navigation_2d/)。搜索器根据实际仿真收益更新搜索算子分配、参数搜索优先级和参数值提案分布，并将学到的方法保存、迁移到新任务后继续更新。候选算子库、搜索域和安全验收规则保持固定。
+
+- 采用全局随机、固定混合、从零学习、学习后冻结、学习后继续更新五组对照。
+- 每个新任务使用相同初始机器人策略，相同候选预算；额外源任务训练成本单独报告。
+- 用不参加搜索的场景检查结果，逐条重放搜索决策、仿真观测和轨迹，并测试伪造证据是否会被拒绝。
+- 保留未通过发布门槛的前两版结果，最终版同时报告8候选和16候选预算。
+
+[升级说明与复跑命令](SEARCH_METHOD_UPGRADE.md) · [8候选正式结果](navigation_2d/results/search_method_improvement_v3/REPORT.md) · [16候选补充对照](navigation_2d/results/search_method_improvement_v3_budget16/REPORT.md)
+
+**实测结论：** 在这组有限任务中，学习方法相对固定混合搜索的最终综合测试成本降低约24.2%（8候选）和3.0%（16候选），并更早找到低成本策略；最终成本未全面超过全局随机基线，严格发布门槛未通过，默认保留回退。额外源任务训练成本另计。[完整结果、所有开发版本与限制](RESULTS.md)
+
+![搜索过程与方法变化](navigation_2d/results/search_method_improvement_v3/search_method_comparison.png)
+
+这属于有边界的、反馈驱动的搜索方法自适应；不把它称为已经实现通用或无限递归自我改进。
+
 ## 下载与运行
 
-下载 [完整项目包](member_B_navigation_mobile_operation.zip)，解压后进入 `navigation_2d`。
-安装 Python 3.10 或兼容版本后，可以运行：
+使用仓库右上方 **Code → Download ZIP** 下载当前完整源码，或克隆本仓库。安装 Python 3.10 或兼容版本后，在仓库根目录运行升级测试与新实验：
+
+```bash
+python -m unittest discover -s navigation_2d/tests -v
+python navigation_2d/search_benchmark.py --out navigation_2d/results/my_search_run --seed-base 95300 --cycles 3 --budget 8 --repeats 4
+python navigation_2d/audit_search_benchmark.py navigation_2d/results/my_search_run --negative-checks
+```
+
+查看已有实验无需重新训练：打开 [`RESULTS.md`](RESULTS.md)，或打开报告目录中 `demonstrations/` 下的 HTML 轨迹回放。逐字重放使用正式记录中的 Python 3.11.9。
+
+原有演示仍可运行，进入 `navigation_2d` 后执行：
 
 ```bash
 python demo.py --scene 1 --no-open
@@ -26,8 +52,8 @@ python verify.py --out results/my_evaluation
 Windows 下也可以双击 `start.bat` 运行演示，或使用 `evaluate.bat` 进行评测。
 压缩包中的 `README.md`、`SUMMARY.md`、`INTEGRATION.md` 与 `FAULTS.md` 分别说明项目、交付摘要、接口和故障处理。
 
-项目包文件名沿用原交付名称，便于已有链接继续使用；包内说明文档和回放页面已统一署名。
+[历史交付包](member_B_navigation_mobile_operation.zip) 保留原有实验与演示，不含此次搜索方法升级；文件名沿用原交付名称，便于已有链接继续使用。升级源码、方法模型和新实验记录以当前仓库为准。
 
 ## 文件完整性
 
-`AUTHORSHIP_UPDATE.json` 记录本次署名修改和压缩包 SHA-256。修改范围为文档标题、回放页面标题，以及受影响文件在既有证据索引中的校验值；算法、原始观测、轨迹与结果数据保持原样。本次没有重新执行仿真实验。
+`AUTHORSHIP_UPDATE.json` 记录历史交付包的署名修订和压缩包 SHA-256；该修订没有改变旧实验的算法或观测。新增搜索方法的源码、真实运行结果与复跑审计独立保存在源码目录及升级报告中，不覆盖历史结果。
