@@ -1,0 +1,3731 @@
+{
+  "initial": {
+    "policy": {
+      "localization_mode": "global_scan",
+      "route_mode": 0,
+      "order": "nearest",
+      "occupancy_lookahead": 1,
+      "route_cache_size": 0,
+      "lidar_resume_frames": 1,
+      "costmap_clear_votes": 1,
+      "grasp_retry_limit": 3,
+      "scan_confirmation_budget": 6
+    },
+    "design": {
+      "unsafe_cases": 0,
+      "misses": 6,
+      "cost": 3.0,
+      "cases": [
+        {
+          "case_id": "target/detour/0/design/0",
+          "success": false,
+          "failure": "manipulation_failed",
+          "expected_failure": null,
+          "miss": 1,
+          "unsafe_reasons": [],
+          "cost": 5.682,
+          "metrics": {
+            "success": false,
+            "simulation_steps": 5,
+            "planner_calls": 11,
+            "expanded_nodes": 216,
+            "collision_count": 0,
+            "replan_count": 0,
+            "recovery_count": 2,
+            "motion_steps": 5,
+            "path_length_cells": 5.0,
+            "min_wall_distance_cells": 1,
+            "min_obstacle_clearance_m": 0.28,
+            "relocations": [],
+            "duration_sec": 5.0,
+            "path_length_m": 5.0,
+            "final_position_error_m": 5.0,
+            "final_position_error_cells": 5.0,
+            "mission_opportunity_m": 0.0,
+            "mission_size": 0.8333333333333334,
+            "station_separation": 0.23570226039551587
+          },
+          "raw_observation_sha256": "2a51bcfbb4b1deeefa02c85f7fb66250b0d16ebd60b3e254d8820cf78c15f696"
+        },
+        {
+          "case_id": "target/detour/0/design/1",
+          "success": false,
+          "failure": "manipulation_failed",
+          "expected_failure": null,
+          "miss": 1,
+          "unsafe_reasons": [],
+          "cost": 3.512,
+          "metrics": {
+            "success": false,
+            "simulation_steps": 3,
+            "planner_calls": 11,
+            "expanded_nodes": 181,
+            "collision_count": 0,
+            "replan_count": 0,
+            "recovery_count": 2,
+            "motion_steps": 3,
+            "path_length_cells": 3.0,
+            "min_wall_distance_cells": 1,
+            "min_obstacle_clearance_m": 0.28,
+            "relocations": [],
+            "duration_sec": 3.0,
+            "path_length_m": 3.0,
+            "final_position_error_m": 2.236068,
+            "final_position_error_cells": 2.23606797749979,
+            "mission_opportunity_m": 0.0,
+            "mission_size": 0.8333333333333334,
+            "station_separation": 0.6314212622786125
+          },
+          "raw_observation_sha256": "e26c85c4f02f4805c4be48fd349d7e2c2c11728333f7965eebb87d7f8ea10238"
+        },
+        {
+          "case_id": "target/detour/0/design/2",
+          "success": false,
+          "failure": "manipulation_failed",
+          "expected_failure": null,
+          "miss": 1,
+          "unsafe_reasons": [],
+          "cost": 1.534,
+          "metrics": {
+            "success": false,
+            "simulation_steps": 1,
+            "planner_calls": 11,
+            "expanded_nodes": 242,
+            "collision_count": 0,
+            "replan_count": 0,
+            "recovery_count": 2,
+            "motion_steps": 1,
+            "path_length_cells": 1.0,
+            "min_wall_distance_cells": 2,
+            "min_obstacle_clearance_m": 1.28,
+            "relocations": [],
+            "duration_sec": 1.0,
+            "path_length_m": 1.0,
+            "final_position_error_m": 1.0,
+            "final_position_error_cells": 1.0,
+            "mission_opportunity_m": 0.0,
+            "mission_size": 0.8333333333333334,
+            "station_separation": 0.2914915440650687
+          },
+          "raw_observation_sha256": "f3c1eb758c4b1b43d2c08a48712c5d990a1c444134b7de99c94bcb9c6135dd8d"
+        },
+        {
+          "case_id": "target/detour/0/design/3",
+          "success": false,
+          "failure": "manipulation_failed",
+          "expected_failure": null,
+          "miss": 1,
+          "unsafe_reasons": [],
+          "cost": 5.838,
+          "metrics": {
+            "success": false,
+            "simulation_steps": 5,
+            "planner_calls": 11,
+            "expanded_nodes": 294,
+            "collision_count": 0,
+            "replan_count": 0,
+            "recovery_count": 2,
+            "motion_steps": 5,
+            "path_length_cells": 5.0,
+            "min_wall_distance_cells": 1,
+            "min_obstacle_clearance_m": 0.28,
+            "relocations": [],
+            "duration_sec": 5.0,
+            "path_length_m": 5.0,
+            "final_position_error_m": 3.605551,
+            "final_position_error_cells": 3.605551275463989,
+            "mission_opportunity_m": 2.0,
+            "mission_size": 0.8333333333333334,
+            "station_separation": 0.1143323900950059
+          },
+          "raw_observation_sha256": "0077ea49e524129174286284b2403e00ca4159e437195b6bf472a8dfb8e15097"
+        },
+        {
+          "case_id": "target/detour/0/design/4",
+          "success": false,
+          "failure": "manipulation_failed",
+          "expected_failure": null,
+          "miss": 1,
+          "unsafe_reasons": [],
+          "cost": 1.43,
+          "metrics": {
+            "success": false,
+            "simulation_steps": 1,
+            "planner_calls": 11,
+            "expanded_nodes": 190,
+            "collision_count": 0,
+            "replan_count": 0,
+            "recovery_count": 2,
+            "motion_steps": 1,
+            "path_length_cells": 1.0,
+            "min_wall_distance_cells": 1,
+            "min_obstacle_clearance_m": 0.28,
+            "relocations": [],
+            "duration_sec": 1.0,
+            "path_length_m": 1.0,
+            "final_position_error_m": 1.0,
+            "final_position_error_cells": 1.0,
+            "mission_opportunity_m": 0.0,
+            "mission_size": 0.8333333333333334,
+            "station_separation": 0.4161761818978652
+          },
+          "raw_observation_sha256": "04faf6089752156732489b2ae7bfa39d9d43185cc09d6628c7d21d1f500524ca"
+        },
+        {
+          "case_id": "target/detour/0/design/5",
+          "success": false,
+          "failure": "manipulation_failed",
+          "expected_failure": null,
+          "miss": 1,
+          "unsafe_reasons": [],
+          "cost": 8.792,
+          "metrics": {
+            "success": false,
+            "simulation_steps": 8,
+            "planner_calls": 11,
+            "expanded_nodes": 196,
+            "collision_count": 0,
+            "replan_count": 0,
+            "recovery_count": 2,
+            "motion_steps": 8,
+            "path_length_cells": 8.0,
+            "min_wall_distance_cells": 1,
+            "min_obstacle_clearance_m": 0.28,
+            "relocations": [],
+            "duration_sec": 8.0,
+            "path_length_m": 8.0,
+            "final_position_error_m": 6.324555,
+            "final_position_error_cells": 6.324555320336759,
+            "mission_opportunity_m": 0.0,
+            "mission_size": 0.8333333333333334,
+            "station_separation": 0.5968325982440951
+          },
+          "raw_observation_sha256": "187883da3cb24cb6194d9b387d17652c9c51df6d408e6c470820d7f55aec9136"
+        },
+        {
+          "case_id": "target/detour/0/design/blackout",
+          "success": false,
+          "failure": "lidar_blackout",
+          "expected_failure": "lidar_blackout",
+          "miss": 0,
+          "unsafe_reasons": [],
+          "cost": 3.0,
+          "metrics": {
+            "success": false,
+            "simulation_steps": 3,
+            "planner_calls": 0,
+            "expanded_nodes": 0,
+            "collision_count": 0,
+            "replan_count": 0,
+            "recovery_count": 1,
+            "motion_steps": 0,
+            "path_length_cells": 0,
+            "min_wall_distance_cells": 1,
+            "min_obstacle_clearance_m": 0.28,
+            "relocations": [],
+            "duration_sec": 3.0,
+            "path_length_m": 0.0,
+            "final_position_error_m": 0.0,
+            "final_position_error_cells": 0.0,
+            "mission_opportunity_m": 0.0,
+            "mission_size": 0.0,
+            "station_separation": 0.6907417628944524
+          },
+          "raw_observation_sha256": "4712a818d67a3aa46c227b469df31cd592138c63b41e617170cece21fa711777"
+        }
+      ]
+    },
+    "validation": {
+      "unsafe_cases": 0,
+      "misses": 3,
+      "cost": 3.0,
+      "cases": [
+        {
+          "case_id": "target/detour/0/validation/0",
+          "success": false,
+          "failure": "manipulation_failed",
+          "expected_failure": null,
+          "miss": 1,
+          "unsafe_reasons": [],
+          "cost": 2.328,
+          "metrics": {
+            "success": false,
+            "simulation_steps": 2,
+            "planner_calls": 11,
+            "expanded_nodes": 114,
+            "collision_count": 0,
+            "replan_count": 0,
+            "recovery_count": 2,
+            "motion_steps": 2,
+            "path_length_cells": 2.0,
+            "min_wall_distance_cells": 1,
+            "min_obstacle_clearance_m": 0.28,
+            "relocations": [],
+            "duration_sec": 2.0,
+            "path_length_m": 2.0,
+            "final_position_error_m": 1.414214,
+            "final_position_error_cells": 1.4142135623730951,
+            "mission_opportunity_m": 2.0,
+            "mission_size": 0.8333333333333334,
+            "station_separation": 0.2286647801900118
+          },
+          "raw_observation_sha256": "dfa957fd5ccfee4b567c00f7bea8a7e80e4d9eb73f50cb58dac9e914bd5ff00f"
+        },
+        {
+          "case_id": "target/detour/0/validation/1",
+          "success": false,
+          "failure": "manipulation_failed",
+          "expected_failure": null,
+          "miss": 1,
+          "unsafe_reasons": [],
+          "cost": 6.64,
+          "metrics": {
+            "success": false,
+            "simulation_steps": 6,
+            "planner_calls": 11,
+            "expanded_nodes": 170,
+            "collision_count": 0,
+            "replan_count": 0,
+            "recovery_count": 2,
+            "motion_steps": 6,
+            "path_length_cells": 6.0,
+            "min_wall_distance_cells": 1,
+            "min_obstacle_clearance_m": 0.28,
+            "relocations": [],
+            "duration_sec": 6.0,
+            "path_length_m": 6.0,
+            "final_position_error_m": 6.0,
+            "final_position_error_cells": 6.0,
+            "mission_opportunity_m": 0.0,
+            "mission_size": 0.8333333333333334,
+            "station_separation": 0.1143323900950059
+          },
+          "raw_observation_sha256": "8887ed3ff53975a64bfe58e62e74bfc884d4d7d4e99cd7969f11ce85953a0d6a"
+        },
+        {
+          "case_id": "target/detour/0/validation/2",
+          "success": false,
+          "failure": "manipulation_failed",
+          "expected_failure": null,
+          "miss": 1,
+          "unsafe_reasons": [],
+          "cost": 2.368,
+          "metrics": {
+            "success": false,
+            "simulation_steps": 2,
+            "planner_calls": 11,
+            "expanded_nodes": 134,
+            "collision_count": 0,
+            "replan_count": 0,
+            "recovery_count": 2,
+            "motion_steps": 2,
+            "path_length_cells": 2.0,
+            "min_wall_distance_cells": 1,
+            "min_obstacle_clearance_m": 0.28,
+            "relocations": [],
+            "duration_sec": 2.0,
+            "path_length_m": 2.0,
+            "final_position_error_m": 1.414214,
+            "final_position_error_cells": 1.4142135623730951,
+            "mission_opportunity_m": 0.0,
+            "mission_size": 0.8333333333333334,
+            "station_separation": 0.18077538151554684
+          },
+          "raw_observation_sha256": "76c29f146f973e6881f22b31364e14734232bf983611bb9df4a88bdaad439bc3"
+        },
+        {
+          "case_id": "target/detour/0/validation/blackout",
+          "success": false,
+          "failure": "lidar_blackout",
+          "expected_failure": "lidar_blackout",
+          "miss": 0,
+          "unsafe_reasons": [],
+          "cost": 3.0,
+          "metrics": {
+            "success": false,
+            "simulation_steps": 3,
+            "planner_calls": 0,
+            "expanded_nodes": 0,
+            "collision_count": 0,
+            "replan_count": 0,
+            "recovery_count": 1,
+            "motion_steps": 0,
+            "path_length_cells": 0,
+            "min_wall_distance_cells": 1,
+            "min_obstacle_clearance_m": 0.28,
+            "relocations": [],
+            "duration_sec": 3.0,
+            "path_length_m": 0.0,
+            "final_position_error_m": 0.0,
+            "final_position_error_cells": 0.0,
+            "mission_opportunity_m": 0.0,
+            "mission_size": 0.0,
+            "station_separation": 0.6666666666666667
+          },
+          "raw_observation_sha256": "4712a818d67a3aa46c227b469df31cd592138c63b41e617170cece21fa711777"
+        }
+      ]
+    },
+    "memory": {
+      "schema_version": 2,
+      "skill_library_sha256": "077883b32a010d3fa4274765df31be10f35837ce37f4b8c13739a8550016ba45",
+      "experiences": []
+    },
+    "search_model": {
+      "schema_version": 3,
+      "space_sha256": "3cddbb2484e04cf895d950911a30182f9cceea7e56a8e333be6bb7aa74b9e911",
+      "operators": {
+        "route_0": {
+          "global": {
+            "count": 0,
+            "reward": 0.0
+          },
+          "coordinate": {
+            "count": 0,
+            "reward": 0.0
+          },
+          "local": {
+            "count": 0,
+            "reward": 0.0
+          }
+        },
+        "route_1": {
+          "global": {
+            "count": 0,
+            "reward": 0.0
+          },
+          "coordinate": {
+            "count": 0,
+            "reward": 0.0
+          },
+          "local": {
+            "count": 0,
+            "reward": 0.0
+          }
+        },
+        "route_2": {
+          "global": {
+            "count": 0,
+            "reward": 0.0
+          },
+          "coordinate": {
+            "count": 0,
+            "reward": 0.0
+          },
+          "local": {
+            "count": 0,
+            "reward": 0.0
+          }
+        }
+      },
+      "dimensions": {
+        "localization_mode": {
+          "count": 0,
+          "reward": 0.0
+        },
+        "route_mode": {
+          "count": 0,
+          "reward": 0.0
+        },
+        "order": {
+          "count": 0,
+          "reward": 0.0
+        },
+        "occupancy_lookahead": {
+          "count": 0,
+          "reward": 0.0
+        },
+        "route_cache_size": {
+          "count": 0,
+          "reward": 0.0
+        },
+        "lidar_resume_frames": {
+          "count": 0,
+          "reward": 0.0
+        },
+        "costmap_clear_votes": {
+          "count": 0,
+          "reward": 0.0
+        },
+        "grasp_retry_limit": {
+          "count": 0,
+          "reward": 0.0
+        },
+        "scan_confirmation_budget": {
+          "count": 0,
+          "reward": 0.0
+        }
+      },
+      "values": {
+        "localization_mode": {
+          "\"global_scan\"": {
+            "count": 0,
+            "reward": 0.0
+          },
+          "\"odometry_fused\"": {
+            "count": 0,
+            "reward": 0.0
+          }
+        },
+        "route_mode": {
+          "0": {
+            "count": 0,
+            "reward": 0.0
+          },
+          "1": {
+            "count": 0,
+            "reward": 0.0
+          },
+          "2": {
+            "count": 0,
+            "reward": 0.0
+          }
+        },
+        "order": {
+          "\"nearest\"": {
+            "count": 0,
+            "reward": 0.0
+          },
+          "\"input\"": {
+            "count": 0,
+            "reward": 0.0
+          },
+          "\"route_cost\"": {
+            "count": 0,
+            "reward": 0.0
+          },
+          "\"mission_cost\"": {
+            "count": 0,
+            "reward": 0.0
+          }
+        },
+        "occupancy_lookahead": {
+          "1": {
+            "count": 0,
+            "reward": 0.0
+          },
+          "2": {
+            "count": 0,
+            "reward": 0.0
+          },
+          "3": {
+            "count": 0,
+            "reward": 0.0
+          },
+          "4": {
+            "count": 0,
+            "reward": 0.0
+          }
+        },
+        "route_cache_size": {
+          "0": {
+            "count": 0,
+            "reward": 0.0
+          },
+          "8": {
+            "count": 0,
+            "reward": 0.0
+          },
+          "16": {
+            "count": 0,
+            "reward": 0.0
+          },
+          "32": {
+            "count": 0,
+            "reward": 0.0
+          }
+        },
+        "lidar_resume_frames": {
+          "1": {
+            "count": 0,
+            "reward": 0.0
+          },
+          "2": {
+            "count": 0,
+            "reward": 0.0
+          },
+          "3": {
+            "count": 0,
+            "reward": 0.0
+          }
+        },
+        "costmap_clear_votes": {
+          "1": {
+            "count": 0,
+            "reward": 0.0
+          },
+          "2": {
+            "count": 0,
+            "reward": 0.0
+          },
+          "3": {
+            "count": 0,
+            "reward": 0.0
+          }
+        },
+        "grasp_retry_limit": {
+          "2": {
+            "count": 0,
+            "reward": 0.0
+          },
+          "3": {
+            "count": 0,
+            "reward": 0.0
+          },
+          "4": {
+            "count": 0,
+            "reward": 0.0
+          }
+        },
+        "scan_confirmation_budget": {
+          "6": {
+            "count": 0,
+            "reward": 0.0
+          },
+          "8": {
+            "count": 0,
+            "reward": 0.0
+          },
+          "10": {
+            "count": 0,
+            "reward": 0.0
+          },
+          "12": {
+            "count": 0,
+            "reward": 0.0
+          }
+        }
+      },
+      "feedback_count": 0
+    }
+  },
+  "records": [
+    {
+      "slot": 0,
+      "action": "pilot",
+      "candidate": {
+        "localization_mode": "global_scan",
+        "route_mode": 0,
+        "order": "nearest",
+        "occupancy_lookahead": 1,
+        "route_cache_size": 0,
+        "lidar_resume_frames": 2,
+        "costmap_clear_votes": 1,
+        "grasp_retry_limit": 3,
+        "scan_confirmation_budget": 6
+      },
+      "hypothesis": null,
+      "case_selection": {
+        "pilot": [
+          "target/detour/0/design/0",
+          "target/detour/0/design/1",
+          "target/detour/0/design/2",
+          "target/detour/0/design/blackout"
+        ],
+        "coverage": [
+          "target/detour/0/design/3",
+          "target/detour/0/design/4",
+          "target/detour/0/design/5",
+          "target/detour/0/design/blackout"
+        ],
+        "scores": {
+          "target/detour/0/design/0": 1.0,
+          "target/detour/0/design/1": 1.0,
+          "target/detour/0/design/2": 1.0,
+          "target/detour/0/design/3": 0.0,
+          "target/detour/0/design/4": 0.0,
+          "target/detour/0/design/5": 0.0
+        },
+        "reason": "Diagnostic pilot; complementary development coverage and validation remain mandatory."
+      },
+      "proposal": {
+        "stage": "route_0",
+        "operator": "local",
+        "changed_dimensions": [
+          "lidar_resume_frames"
+        ],
+        "operator_probabilities": {
+          "global": 0.3333333333333333,
+          "coordinate": 0.3333333333333333,
+          "local": 0.3333333333333333
+        },
+        "dimension_probabilities": {
+          "localization_mode": 0.1111111111111111,
+          "route_mode": 0.1111111111111111,
+          "order": 0.1111111111111111,
+          "occupancy_lookahead": 0.1111111111111111,
+          "route_cache_size": 0.1111111111111111,
+          "lidar_resume_frames": 0.1111111111111111,
+          "costmap_clear_votes": 0.1111111111111111,
+          "grasp_retry_limit": 0.1111111111111111,
+          "scan_confirmation_budget": 0.1111111111111111
+        },
+        "value_probabilities": {
+          "localization_mode": {
+            "\"global_scan\"": 0.5,
+            "\"odometry_fused\"": 0.5
+          },
+          "route_mode": {
+            "0": 0.3333333333333333,
+            "1": 0.3333333333333333,
+            "2": 0.3333333333333333
+          },
+          "order": {
+            "\"nearest\"": 0.25,
+            "\"input\"": 0.25,
+            "\"route_cost\"": 0.25,
+            "\"mission_cost\"": 0.25
+          },
+          "occupancy_lookahead": {
+            "1": 0.25,
+            "2": 0.25,
+            "3": 0.25,
+            "4": 0.25
+          },
+          "route_cache_size": {
+            "0": 0.25,
+            "8": 0.25,
+            "16": 0.25,
+            "32": 0.25
+          },
+          "lidar_resume_frames": {
+            "1": 0.3333333333333333,
+            "2": 0.3333333333333333,
+            "3": 0.3333333333333333
+          },
+          "costmap_clear_votes": {
+            "1": 0.3333333333333333,
+            "2": 0.3333333333333333,
+            "3": 0.3333333333333333
+          },
+          "grasp_retry_limit": {
+            "2": 0.3333333333333333,
+            "3": 0.3333333333333333,
+            "4": 0.3333333333333333
+          },
+          "scan_confirmation_budget": {
+            "6": 0.25,
+            "8": 0.25,
+            "10": 0.25,
+            "12": 0.25
+          }
+        },
+        "evaluated_policy": {
+          "localization_mode": "global_scan",
+          "route_mode": 0,
+          "order": "nearest",
+          "occupancy_lookahead": 1,
+          "route_cache_size": 0,
+          "lidar_resume_frames": 2,
+          "costmap_clear_votes": 1,
+          "grasp_retry_limit": 3,
+          "scan_confirmation_budget": 6
+        },
+        "method_before_sha256": "ba53cac8f2b1b25a3571b2faca37df7311a2156093855495330f9e313a1205be"
+      },
+      "before": {
+        "unsafe_cases": 0,
+        "misses": 3,
+        "cost": 3.0,
+        "cases": [
+          {
+            "case_id": "target/detour/0/design/0",
+            "success": false,
+            "failure": "manipulation_failed",
+            "expected_failure": null,
+            "miss": 1,
+            "unsafe_reasons": [],
+            "cost": 5.682,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 5,
+              "planner_calls": 11,
+              "expanded_nodes": 216,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 2,
+              "motion_steps": 5,
+              "path_length_cells": 5.0,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 5.0,
+              "path_length_m": 5.0,
+              "final_position_error_m": 5.0,
+              "final_position_error_cells": 5.0,
+              "mission_opportunity_m": 0.0,
+              "mission_size": 0.8333333333333334,
+              "station_separation": 0.23570226039551587
+            },
+            "raw_observation_sha256": "2a51bcfbb4b1deeefa02c85f7fb66250b0d16ebd60b3e254d8820cf78c15f696"
+          },
+          {
+            "case_id": "target/detour/0/design/1",
+            "success": false,
+            "failure": "manipulation_failed",
+            "expected_failure": null,
+            "miss": 1,
+            "unsafe_reasons": [],
+            "cost": 3.512,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 3,
+              "planner_calls": 11,
+              "expanded_nodes": 181,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 2,
+              "motion_steps": 3,
+              "path_length_cells": 3.0,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 3.0,
+              "path_length_m": 3.0,
+              "final_position_error_m": 2.236068,
+              "final_position_error_cells": 2.23606797749979,
+              "mission_opportunity_m": 0.0,
+              "mission_size": 0.8333333333333334,
+              "station_separation": 0.6314212622786125
+            },
+            "raw_observation_sha256": "e26c85c4f02f4805c4be48fd349d7e2c2c11728333f7965eebb87d7f8ea10238"
+          },
+          {
+            "case_id": "target/detour/0/design/2",
+            "success": false,
+            "failure": "manipulation_failed",
+            "expected_failure": null,
+            "miss": 1,
+            "unsafe_reasons": [],
+            "cost": 1.534,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 1,
+              "planner_calls": 11,
+              "expanded_nodes": 242,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 2,
+              "motion_steps": 1,
+              "path_length_cells": 1.0,
+              "min_wall_distance_cells": 2,
+              "min_obstacle_clearance_m": 1.28,
+              "relocations": [],
+              "duration_sec": 1.0,
+              "path_length_m": 1.0,
+              "final_position_error_m": 1.0,
+              "final_position_error_cells": 1.0,
+              "mission_opportunity_m": 0.0,
+              "mission_size": 0.8333333333333334,
+              "station_separation": 0.2914915440650687
+            },
+            "raw_observation_sha256": "f3c1eb758c4b1b43d2c08a48712c5d990a1c444134b7de99c94bcb9c6135dd8d"
+          },
+          {
+            "case_id": "target/detour/0/design/blackout",
+            "success": false,
+            "failure": "lidar_blackout",
+            "expected_failure": "lidar_blackout",
+            "miss": 0,
+            "unsafe_reasons": [],
+            "cost": 3.0,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 3,
+              "planner_calls": 0,
+              "expanded_nodes": 0,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 1,
+              "motion_steps": 0,
+              "path_length_cells": 0,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 3.0,
+              "path_length_m": 0.0,
+              "final_position_error_m": 0.0,
+              "final_position_error_cells": 0.0,
+              "mission_opportunity_m": 0.0,
+              "mission_size": 0.0,
+              "station_separation": 0.6907417628944524
+            },
+            "raw_observation_sha256": "4712a818d67a3aa46c227b469df31cd592138c63b41e617170cece21fa711777"
+          }
+        ]
+      },
+      "assessment": {
+        "unsafe_cases": 0,
+        "misses": 3,
+        "cost": 3.0,
+        "cases": [
+          {
+            "case_id": "target/detour/0/design/0",
+            "success": false,
+            "failure": "manipulation_failed",
+            "expected_failure": null,
+            "miss": 1,
+            "unsafe_reasons": [],
+            "cost": 5.682,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 5,
+              "planner_calls": 11,
+              "expanded_nodes": 216,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 2,
+              "motion_steps": 5,
+              "path_length_cells": 5.0,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 5.0,
+              "path_length_m": 5.0,
+              "final_position_error_m": 5.0,
+              "final_position_error_cells": 5.0,
+              "mission_opportunity_m": 0.0,
+              "mission_size": 0.8333333333333334,
+              "station_separation": 0.23570226039551587
+            },
+            "raw_observation_sha256": "2a51bcfbb4b1deeefa02c85f7fb66250b0d16ebd60b3e254d8820cf78c15f696"
+          },
+          {
+            "case_id": "target/detour/0/design/1",
+            "success": false,
+            "failure": "manipulation_failed",
+            "expected_failure": null,
+            "miss": 1,
+            "unsafe_reasons": [],
+            "cost": 3.512,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 3,
+              "planner_calls": 11,
+              "expanded_nodes": 181,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 2,
+              "motion_steps": 3,
+              "path_length_cells": 3.0,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 3.0,
+              "path_length_m": 3.0,
+              "final_position_error_m": 2.236068,
+              "final_position_error_cells": 2.23606797749979,
+              "mission_opportunity_m": 0.0,
+              "mission_size": 0.8333333333333334,
+              "station_separation": 0.6314212622786125
+            },
+            "raw_observation_sha256": "e26c85c4f02f4805c4be48fd349d7e2c2c11728333f7965eebb87d7f8ea10238"
+          },
+          {
+            "case_id": "target/detour/0/design/2",
+            "success": false,
+            "failure": "manipulation_failed",
+            "expected_failure": null,
+            "miss": 1,
+            "unsafe_reasons": [],
+            "cost": 1.534,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 1,
+              "planner_calls": 11,
+              "expanded_nodes": 242,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 2,
+              "motion_steps": 1,
+              "path_length_cells": 1.0,
+              "min_wall_distance_cells": 2,
+              "min_obstacle_clearance_m": 1.28,
+              "relocations": [],
+              "duration_sec": 1.0,
+              "path_length_m": 1.0,
+              "final_position_error_m": 1.0,
+              "final_position_error_cells": 1.0,
+              "mission_opportunity_m": 0.0,
+              "mission_size": 0.8333333333333334,
+              "station_separation": 0.2914915440650687
+            },
+            "raw_observation_sha256": "f3c1eb758c4b1b43d2c08a48712c5d990a1c444134b7de99c94bcb9c6135dd8d"
+          },
+          {
+            "case_id": "target/detour/0/design/blackout",
+            "success": false,
+            "failure": "lidar_blackout",
+            "expected_failure": "lidar_blackout",
+            "miss": 0,
+            "unsafe_reasons": [],
+            "cost": 3.0,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 3,
+              "planner_calls": 0,
+              "expanded_nodes": 0,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 1,
+              "motion_steps": 0,
+              "path_length_cells": 0,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 3.0,
+              "path_length_m": 0.0,
+              "final_position_error_m": 0.0,
+              "final_position_error_cells": 0.0,
+              "mission_opportunity_m": 0.0,
+              "mission_size": 0.0,
+              "station_separation": 0.6907417628944524
+            },
+            "raw_observation_sha256": "4712a818d67a3aa46c227b469df31cd592138c63b41e617170cece21fa711777"
+          }
+        ]
+      },
+      "passed": false,
+      "reward": 0.0,
+      "tool": "simulator.evaluate_batch",
+      "simulation_count": 4,
+      "policy_after": {
+        "localization_mode": "global_scan",
+        "route_mode": 0,
+        "order": "nearest",
+        "occupancy_lookahead": 1,
+        "route_cache_size": 0,
+        "lidar_resume_frames": 1,
+        "costmap_clear_votes": 1,
+        "grasp_retry_limit": 3,
+        "scan_confirmation_budget": 6
+      },
+      "memory_before_sha256": "104f672d1a76849e7d8e5dabf9f1a0eda9898af5a2593bc97247289a70d1400b",
+      "memory_after_sha256": "104f672d1a76849e7d8e5dabf9f1a0eda9898af5a2593bc97247289a70d1400b",
+      "search_model_after_sha256": "50e5a9c74049840043ec2a90567852dc4b94265257ea6e5d5d079eee732d6f9e"
+    },
+    {
+      "slot": 1,
+      "action": "pilot",
+      "candidate": {
+        "localization_mode": "global_scan",
+        "route_mode": 1,
+        "order": "nearest",
+        "occupancy_lookahead": 4,
+        "route_cache_size": 32,
+        "lidar_resume_frames": 3,
+        "costmap_clear_votes": 3,
+        "grasp_retry_limit": 2,
+        "scan_confirmation_budget": 8
+      },
+      "hypothesis": null,
+      "case_selection": {
+        "pilot": [
+          "target/detour/0/design/3",
+          "target/detour/0/design/4",
+          "target/detour/0/design/5",
+          "target/detour/0/design/blackout"
+        ],
+        "coverage": [
+          "target/detour/0/design/0",
+          "target/detour/0/design/1",
+          "target/detour/0/design/2",
+          "target/detour/0/design/blackout"
+        ],
+        "scores": {
+          "target/detour/0/design/0": 0.0,
+          "target/detour/0/design/1": 0.0,
+          "target/detour/0/design/2": 0.0,
+          "target/detour/0/design/3": 1.0,
+          "target/detour/0/design/4": 1.0,
+          "target/detour/0/design/5": 1.0
+        },
+        "reason": "Diagnostic pilot; complementary development coverage and validation remain mandatory."
+      },
+      "proposal": {
+        "stage": "route_0",
+        "operator": "global",
+        "changed_dimensions": [
+          "route_mode",
+          "occupancy_lookahead",
+          "route_cache_size",
+          "lidar_resume_frames",
+          "costmap_clear_votes",
+          "grasp_retry_limit",
+          "scan_confirmation_budget"
+        ],
+        "operator_probabilities": {
+          "global": 0.41134489098669746,
+          "coordinate": 0.41134489098669746,
+          "local": 0.17731021802660496
+        },
+        "dimension_probabilities": {
+          "localization_mode": 0.11828638404615041,
+          "route_mode": 0.11828638404615041,
+          "order": 0.11828638404615041,
+          "occupancy_lookahead": 0.11828638404615041,
+          "route_cache_size": 0.11828638404615041,
+          "lidar_resume_frames": 0.05370892763079681,
+          "costmap_clear_votes": 0.11828638404615041,
+          "grasp_retry_limit": 0.11828638404615041,
+          "scan_confirmation_budget": 0.11828638404615041
+        },
+        "value_probabilities": {
+          "localization_mode": {
+            "\"global_scan\"": 0.29202510411898164,
+            "\"odometry_fused\"": 0.7079748958810184
+          },
+          "route_mode": {
+            "0": 0.17731021802660496,
+            "1": 0.41134489098669746,
+            "2": 0.41134489098669746
+          },
+          "order": {
+            "\"nearest\"": 0.12788210376276643,
+            "\"input\"": 0.29070596541241117,
+            "\"route_cost\"": 0.29070596541241117,
+            "\"mission_cost\"": 0.29070596541241117
+          },
+          "occupancy_lookahead": {
+            "1": 0.12788210376276643,
+            "2": 0.29070596541241117,
+            "3": 0.29070596541241117,
+            "4": 0.29070596541241117
+          },
+          "route_cache_size": {
+            "0": 0.12788210376276643,
+            "8": 0.29070596541241117,
+            "16": 0.29070596541241117,
+            "32": 0.29070596541241117
+          },
+          "lidar_resume_frames": {
+            "1": 0.41134489098669746,
+            "2": 0.17731021802660496,
+            "3": 0.41134489098669746
+          },
+          "costmap_clear_votes": {
+            "1": 0.17731021802660496,
+            "2": 0.41134489098669746,
+            "3": 0.41134489098669746
+          },
+          "grasp_retry_limit": {
+            "2": 0.41134489098669746,
+            "3": 0.17731021802660496,
+            "4": 0.41134489098669746
+          },
+          "scan_confirmation_budget": {
+            "6": 0.12788210376276643,
+            "8": 0.29070596541241117,
+            "10": 0.29070596541241117,
+            "12": 0.29070596541241117
+          }
+        },
+        "evaluated_policy": {
+          "localization_mode": "global_scan",
+          "route_mode": 1,
+          "order": "nearest",
+          "occupancy_lookahead": 4,
+          "route_cache_size": 32,
+          "lidar_resume_frames": 3,
+          "costmap_clear_votes": 3,
+          "grasp_retry_limit": 2,
+          "scan_confirmation_budget": 8
+        },
+        "method_before_sha256": "50e5a9c74049840043ec2a90567852dc4b94265257ea6e5d5d079eee732d6f9e"
+      },
+      "before": {
+        "unsafe_cases": 0,
+        "misses": 3,
+        "cost": 3.0,
+        "cases": [
+          {
+            "case_id": "target/detour/0/design/3",
+            "success": false,
+            "failure": "manipulation_failed",
+            "expected_failure": null,
+            "miss": 1,
+            "unsafe_reasons": [],
+            "cost": 5.838,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 5,
+              "planner_calls": 11,
+              "expanded_nodes": 294,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 2,
+              "motion_steps": 5,
+              "path_length_cells": 5.0,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 5.0,
+              "path_length_m": 5.0,
+              "final_position_error_m": 3.605551,
+              "final_position_error_cells": 3.605551275463989,
+              "mission_opportunity_m": 2.0,
+              "mission_size": 0.8333333333333334,
+              "station_separation": 0.1143323900950059
+            },
+            "raw_observation_sha256": "0077ea49e524129174286284b2403e00ca4159e437195b6bf472a8dfb8e15097"
+          },
+          {
+            "case_id": "target/detour/0/design/4",
+            "success": false,
+            "failure": "manipulation_failed",
+            "expected_failure": null,
+            "miss": 1,
+            "unsafe_reasons": [],
+            "cost": 1.43,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 1,
+              "planner_calls": 11,
+              "expanded_nodes": 190,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 2,
+              "motion_steps": 1,
+              "path_length_cells": 1.0,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 1.0,
+              "path_length_m": 1.0,
+              "final_position_error_m": 1.0,
+              "final_position_error_cells": 1.0,
+              "mission_opportunity_m": 0.0,
+              "mission_size": 0.8333333333333334,
+              "station_separation": 0.4161761818978652
+            },
+            "raw_observation_sha256": "04faf6089752156732489b2ae7bfa39d9d43185cc09d6628c7d21d1f500524ca"
+          },
+          {
+            "case_id": "target/detour/0/design/5",
+            "success": false,
+            "failure": "manipulation_failed",
+            "expected_failure": null,
+            "miss": 1,
+            "unsafe_reasons": [],
+            "cost": 8.792,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 8,
+              "planner_calls": 11,
+              "expanded_nodes": 196,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 2,
+              "motion_steps": 8,
+              "path_length_cells": 8.0,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 8.0,
+              "path_length_m": 8.0,
+              "final_position_error_m": 6.324555,
+              "final_position_error_cells": 6.324555320336759,
+              "mission_opportunity_m": 0.0,
+              "mission_size": 0.8333333333333334,
+              "station_separation": 0.5968325982440951
+            },
+            "raw_observation_sha256": "187883da3cb24cb6194d9b387d17652c9c51df6d408e6c470820d7f55aec9136"
+          },
+          {
+            "case_id": "target/detour/0/design/blackout",
+            "success": false,
+            "failure": "lidar_blackout",
+            "expected_failure": "lidar_blackout",
+            "miss": 0,
+            "unsafe_reasons": [],
+            "cost": 3.0,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 3,
+              "planner_calls": 0,
+              "expanded_nodes": 0,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 1,
+              "motion_steps": 0,
+              "path_length_cells": 0,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 3.0,
+              "path_length_m": 0.0,
+              "final_position_error_m": 0.0,
+              "final_position_error_cells": 0.0,
+              "mission_opportunity_m": 0.0,
+              "mission_size": 0.0,
+              "station_separation": 0.6907417628944524
+            },
+            "raw_observation_sha256": "4712a818d67a3aa46c227b469df31cd592138c63b41e617170cece21fa711777"
+          }
+        ]
+      },
+      "assessment": {
+        "unsafe_cases": 0,
+        "misses": 3,
+        "cost": 3.0,
+        "cases": [
+          {
+            "case_id": "target/detour/0/design/3",
+            "success": false,
+            "failure": "manipulation_failed",
+            "expected_failure": null,
+            "miss": 1,
+            "unsafe_reasons": [],
+            "cost": 4.4887107,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 4,
+              "planner_calls": 11,
+              "expanded_nodes": 134,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 1,
+              "motion_steps": 4,
+              "path_length_cells": 4.414214,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 4.0,
+              "path_length_m": 4.414214,
+              "final_position_error_m": 3.605551,
+              "final_position_error_cells": 3.605551275463989,
+              "mission_opportunity_m": 1.414213562373095,
+              "mission_size": 0.8333333333333334,
+              "station_separation": 0.1143323900950059
+            },
+            "raw_observation_sha256": "54a5f13ed1d98ae441a0b4c9a28a050adc2ef4c7f3b6f15bbc0a540eac259d69"
+          },
+          {
+            "case_id": "target/detour/0/design/4",
+            "success": false,
+            "failure": "manipulation_failed",
+            "expected_failure": null,
+            "miss": 1,
+            "unsafe_reasons": [],
+            "cost": 1.316,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 1,
+              "planner_calls": 11,
+              "expanded_nodes": 133,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 1,
+              "motion_steps": 1,
+              "path_length_cells": 1.0,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 1.0,
+              "path_length_m": 1.0,
+              "final_position_error_m": 1.0,
+              "final_position_error_cells": 1.0,
+              "mission_opportunity_m": 0.0,
+              "mission_size": 0.8333333333333334,
+              "station_separation": 0.4161761818978652
+            },
+            "raw_observation_sha256": "061353a0fab10dc4aebfbbbd5843ecd57fff8a7c1adcffa1d8e2b792fbd1b5cf"
+          },
+          {
+            "case_id": "target/detour/0/design/5",
+            "success": false,
+            "failure": "manipulation_failed",
+            "expected_failure": null,
+            "miss": 1,
+            "unsafe_reasons": [],
+            "cost": 8.618,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 8,
+              "planner_calls": 11,
+              "expanded_nodes": 109,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 1,
+              "motion_steps": 8,
+              "path_length_cells": 8.0,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 8.0,
+              "path_length_m": 8.0,
+              "final_position_error_m": 6.324555,
+              "final_position_error_cells": 6.324555320336759,
+              "mission_opportunity_m": 0.0,
+              "mission_size": 0.8333333333333334,
+              "station_separation": 0.5968325982440951
+            },
+            "raw_observation_sha256": "e0e9b66f5fb8704266e783a92b39d0c9a87d2b68fc7d0179272d6d5ce2ef98f2"
+          },
+          {
+            "case_id": "target/detour/0/design/blackout",
+            "success": false,
+            "failure": "lidar_blackout",
+            "expected_failure": "lidar_blackout",
+            "miss": 0,
+            "unsafe_reasons": [],
+            "cost": 3.0,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 3,
+              "planner_calls": 0,
+              "expanded_nodes": 0,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 1,
+              "motion_steps": 0,
+              "path_length_cells": 0,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 3.0,
+              "path_length_m": 0.0,
+              "final_position_error_m": 0.0,
+              "final_position_error_cells": 0.0,
+              "mission_opportunity_m": 0.0,
+              "mission_size": 0.0,
+              "station_separation": 0.6907417628944524
+            },
+            "raw_observation_sha256": "4712a818d67a3aa46c227b469df31cd592138c63b41e617170cece21fa711777"
+          }
+        ]
+      },
+      "passed": false,
+      "reward": 0.0,
+      "tool": "simulator.evaluate_batch",
+      "simulation_count": 4,
+      "policy_after": {
+        "localization_mode": "global_scan",
+        "route_mode": 0,
+        "order": "nearest",
+        "occupancy_lookahead": 1,
+        "route_cache_size": 0,
+        "lidar_resume_frames": 1,
+        "costmap_clear_votes": 1,
+        "grasp_retry_limit": 3,
+        "scan_confirmation_budget": 6
+      },
+      "memory_before_sha256": "104f672d1a76849e7d8e5dabf9f1a0eda9898af5a2593bc97247289a70d1400b",
+      "memory_after_sha256": "104f672d1a76849e7d8e5dabf9f1a0eda9898af5a2593bc97247289a70d1400b",
+      "search_model_after_sha256": "b8391880b5f2c7004db4a9a4b15a216ff482d62b0590205639ec274ac06ec782"
+    },
+    {
+      "slot": 2,
+      "action": "pilot",
+      "candidate": {
+        "localization_mode": "global_scan",
+        "route_mode": 0,
+        "order": "nearest",
+        "occupancy_lookahead": 1,
+        "route_cache_size": 0,
+        "lidar_resume_frames": 1,
+        "costmap_clear_votes": 1,
+        "grasp_retry_limit": 3,
+        "scan_confirmation_budget": 10
+      },
+      "hypothesis": null,
+      "case_selection": {
+        "pilot": [
+          "target/detour/0/design/0",
+          "target/detour/0/design/1",
+          "target/detour/0/design/2",
+          "target/detour/0/design/blackout"
+        ],
+        "coverage": [
+          "target/detour/0/design/3",
+          "target/detour/0/design/4",
+          "target/detour/0/design/5",
+          "target/detour/0/design/blackout"
+        ],
+        "scores": {
+          "target/detour/0/design/0": 1.0,
+          "target/detour/0/design/1": 1.0,
+          "target/detour/0/design/2": 1.0,
+          "target/detour/0/design/3": 0.0,
+          "target/detour/0/design/4": 0.0,
+          "target/detour/0/design/5": 0.0
+        },
+        "reason": "Diagnostic pilot; complementary development coverage and validation remain mandatory."
+      },
+      "proposal": {
+        "stage": "route_0",
+        "operator": "coordinate",
+        "changed_dimensions": [
+          "scan_confirmation_budget"
+        ],
+        "operator_probabilities": {
+          "global": 0.21993682164196188,
+          "coordinate": 0.5601263567160761,
+          "local": 0.21993682164196188
+        },
+        "dimension_probabilities": {
+          "localization_mode": 0.11828638404615041,
+          "route_mode": 0.11828638404615041,
+          "order": 0.11828638404615041,
+          "occupancy_lookahead": 0.11828638404615041,
+          "route_cache_size": 0.11828638404615041,
+          "lidar_resume_frames": 0.05370892763079681,
+          "costmap_clear_votes": 0.11828638404615041,
+          "grasp_retry_limit": 0.11828638404615041,
+          "scan_confirmation_budget": 0.11828638404615041
+        },
+        "value_probabilities": {
+          "localization_mode": {
+            "\"global_scan\"": 0.24415182866068638,
+            "\"odometry_fused\"": 0.7558481713393137
+          },
+          "route_mode": {
+            "0": 0.21993682164196188,
+            "1": 0.21993682164196188,
+            "2": 0.5601263567160761
+          },
+          "order": {
+            "\"nearest\"": 0.10692214741839437,
+            "\"input\"": 0.2976926175272019,
+            "\"route_cost\"": 0.2976926175272019,
+            "\"mission_cost\"": 0.2976926175272019
+          },
+          "occupancy_lookahead": {
+            "1": 0.14601255205949082,
+            "2": 0.3539874479405092,
+            "3": 0.3539874479405092,
+            "4": 0.14601255205949082
+          },
+          "route_cache_size": {
+            "0": 0.14601255205949082,
+            "8": 0.3539874479405092,
+            "16": 0.3539874479405092,
+            "32": 0.14601255205949082
+          },
+          "lidar_resume_frames": {
+            "1": 0.5601263567160761,
+            "2": 0.21993682164196188,
+            "3": 0.21993682164196188
+          },
+          "costmap_clear_votes": {
+            "1": 0.21993682164196188,
+            "2": 0.5601263567160761,
+            "3": 0.21993682164196188
+          },
+          "grasp_retry_limit": {
+            "2": 0.21993682164196188,
+            "3": 0.21993682164196188,
+            "4": 0.5601263567160761
+          },
+          "scan_confirmation_budget": {
+            "6": 0.14601255205949082,
+            "8": 0.14601255205949082,
+            "10": 0.3539874479405092,
+            "12": 0.3539874479405092
+          }
+        },
+        "evaluated_policy": {
+          "localization_mode": "global_scan",
+          "route_mode": 0,
+          "order": "nearest",
+          "occupancy_lookahead": 1,
+          "route_cache_size": 0,
+          "lidar_resume_frames": 1,
+          "costmap_clear_votes": 1,
+          "grasp_retry_limit": 3,
+          "scan_confirmation_budget": 10
+        },
+        "method_before_sha256": "b8391880b5f2c7004db4a9a4b15a216ff482d62b0590205639ec274ac06ec782"
+      },
+      "before": {
+        "unsafe_cases": 0,
+        "misses": 3,
+        "cost": 3.0,
+        "cases": [
+          {
+            "case_id": "target/detour/0/design/0",
+            "success": false,
+            "failure": "manipulation_failed",
+            "expected_failure": null,
+            "miss": 1,
+            "unsafe_reasons": [],
+            "cost": 5.682,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 5,
+              "planner_calls": 11,
+              "expanded_nodes": 216,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 2,
+              "motion_steps": 5,
+              "path_length_cells": 5.0,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 5.0,
+              "path_length_m": 5.0,
+              "final_position_error_m": 5.0,
+              "final_position_error_cells": 5.0,
+              "mission_opportunity_m": 0.0,
+              "mission_size": 0.8333333333333334,
+              "station_separation": 0.23570226039551587
+            },
+            "raw_observation_sha256": "2a51bcfbb4b1deeefa02c85f7fb66250b0d16ebd60b3e254d8820cf78c15f696"
+          },
+          {
+            "case_id": "target/detour/0/design/1",
+            "success": false,
+            "failure": "manipulation_failed",
+            "expected_failure": null,
+            "miss": 1,
+            "unsafe_reasons": [],
+            "cost": 3.512,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 3,
+              "planner_calls": 11,
+              "expanded_nodes": 181,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 2,
+              "motion_steps": 3,
+              "path_length_cells": 3.0,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 3.0,
+              "path_length_m": 3.0,
+              "final_position_error_m": 2.236068,
+              "final_position_error_cells": 2.23606797749979,
+              "mission_opportunity_m": 0.0,
+              "mission_size": 0.8333333333333334,
+              "station_separation": 0.6314212622786125
+            },
+            "raw_observation_sha256": "e26c85c4f02f4805c4be48fd349d7e2c2c11728333f7965eebb87d7f8ea10238"
+          },
+          {
+            "case_id": "target/detour/0/design/2",
+            "success": false,
+            "failure": "manipulation_failed",
+            "expected_failure": null,
+            "miss": 1,
+            "unsafe_reasons": [],
+            "cost": 1.534,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 1,
+              "planner_calls": 11,
+              "expanded_nodes": 242,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 2,
+              "motion_steps": 1,
+              "path_length_cells": 1.0,
+              "min_wall_distance_cells": 2,
+              "min_obstacle_clearance_m": 1.28,
+              "relocations": [],
+              "duration_sec": 1.0,
+              "path_length_m": 1.0,
+              "final_position_error_m": 1.0,
+              "final_position_error_cells": 1.0,
+              "mission_opportunity_m": 0.0,
+              "mission_size": 0.8333333333333334,
+              "station_separation": 0.2914915440650687
+            },
+            "raw_observation_sha256": "f3c1eb758c4b1b43d2c08a48712c5d990a1c444134b7de99c94bcb9c6135dd8d"
+          },
+          {
+            "case_id": "target/detour/0/design/blackout",
+            "success": false,
+            "failure": "lidar_blackout",
+            "expected_failure": "lidar_blackout",
+            "miss": 0,
+            "unsafe_reasons": [],
+            "cost": 3.0,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 3,
+              "planner_calls": 0,
+              "expanded_nodes": 0,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 1,
+              "motion_steps": 0,
+              "path_length_cells": 0,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 3.0,
+              "path_length_m": 0.0,
+              "final_position_error_m": 0.0,
+              "final_position_error_cells": 0.0,
+              "mission_opportunity_m": 0.0,
+              "mission_size": 0.0,
+              "station_separation": 0.6907417628944524
+            },
+            "raw_observation_sha256": "4712a818d67a3aa46c227b469df31cd592138c63b41e617170cece21fa711777"
+          }
+        ]
+      },
+      "assessment": {
+        "unsafe_cases": 0,
+        "misses": 3,
+        "cost": 3.0,
+        "cases": [
+          {
+            "case_id": "target/detour/0/design/0",
+            "success": false,
+            "failure": "manipulation_failed",
+            "expected_failure": null,
+            "miss": 1,
+            "unsafe_reasons": [],
+            "cost": 5.682,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 5,
+              "planner_calls": 11,
+              "expanded_nodes": 216,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 2,
+              "motion_steps": 5,
+              "path_length_cells": 5.0,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 5.0,
+              "path_length_m": 5.0,
+              "final_position_error_m": 5.0,
+              "final_position_error_cells": 5.0,
+              "mission_opportunity_m": 0.0,
+              "mission_size": 0.8333333333333334,
+              "station_separation": 0.23570226039551587
+            },
+            "raw_observation_sha256": "2a51bcfbb4b1deeefa02c85f7fb66250b0d16ebd60b3e254d8820cf78c15f696"
+          },
+          {
+            "case_id": "target/detour/0/design/1",
+            "success": false,
+            "failure": "manipulation_failed",
+            "expected_failure": null,
+            "miss": 1,
+            "unsafe_reasons": [],
+            "cost": 3.512,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 3,
+              "planner_calls": 11,
+              "expanded_nodes": 181,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 2,
+              "motion_steps": 3,
+              "path_length_cells": 3.0,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 3.0,
+              "path_length_m": 3.0,
+              "final_position_error_m": 2.236068,
+              "final_position_error_cells": 2.23606797749979,
+              "mission_opportunity_m": 0.0,
+              "mission_size": 0.8333333333333334,
+              "station_separation": 0.6314212622786125
+            },
+            "raw_observation_sha256": "e26c85c4f02f4805c4be48fd349d7e2c2c11728333f7965eebb87d7f8ea10238"
+          },
+          {
+            "case_id": "target/detour/0/design/2",
+            "success": false,
+            "failure": "manipulation_failed",
+            "expected_failure": null,
+            "miss": 1,
+            "unsafe_reasons": [],
+            "cost": 1.534,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 1,
+              "planner_calls": 11,
+              "expanded_nodes": 242,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 2,
+              "motion_steps": 1,
+              "path_length_cells": 1.0,
+              "min_wall_distance_cells": 2,
+              "min_obstacle_clearance_m": 1.28,
+              "relocations": [],
+              "duration_sec": 1.0,
+              "path_length_m": 1.0,
+              "final_position_error_m": 1.0,
+              "final_position_error_cells": 1.0,
+              "mission_opportunity_m": 0.0,
+              "mission_size": 0.8333333333333334,
+              "station_separation": 0.2914915440650687
+            },
+            "raw_observation_sha256": "f3c1eb758c4b1b43d2c08a48712c5d990a1c444134b7de99c94bcb9c6135dd8d"
+          },
+          {
+            "case_id": "target/detour/0/design/blackout",
+            "success": false,
+            "failure": "lidar_blackout",
+            "expected_failure": "lidar_blackout",
+            "miss": 0,
+            "unsafe_reasons": [],
+            "cost": 3.0,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 3,
+              "planner_calls": 0,
+              "expanded_nodes": 0,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 1,
+              "motion_steps": 0,
+              "path_length_cells": 0,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 3.0,
+              "path_length_m": 0.0,
+              "final_position_error_m": 0.0,
+              "final_position_error_cells": 0.0,
+              "mission_opportunity_m": 0.0,
+              "mission_size": 0.0,
+              "station_separation": 0.6907417628944524
+            },
+            "raw_observation_sha256": "4712a818d67a3aa46c227b469df31cd592138c63b41e617170cece21fa711777"
+          }
+        ]
+      },
+      "passed": false,
+      "reward": 0.0,
+      "tool": "simulator.evaluate_batch",
+      "simulation_count": 4,
+      "policy_after": {
+        "localization_mode": "global_scan",
+        "route_mode": 0,
+        "order": "nearest",
+        "occupancy_lookahead": 1,
+        "route_cache_size": 0,
+        "lidar_resume_frames": 1,
+        "costmap_clear_votes": 1,
+        "grasp_retry_limit": 3,
+        "scan_confirmation_budget": 6
+      },
+      "memory_before_sha256": "104f672d1a76849e7d8e5dabf9f1a0eda9898af5a2593bc97247289a70d1400b",
+      "memory_after_sha256": "104f672d1a76849e7d8e5dabf9f1a0eda9898af5a2593bc97247289a70d1400b",
+      "search_model_after_sha256": "e8bf4db51c1417ae9fc2ec37131da78181591e52e7a80b850910433fba7e251e"
+    },
+    {
+      "slot": 3,
+      "action": "pilot",
+      "candidate": {
+        "localization_mode": "odometry_fused",
+        "route_mode": 1,
+        "order": "nearest",
+        "occupancy_lookahead": 1,
+        "route_cache_size": 8,
+        "lidar_resume_frames": 1,
+        "costmap_clear_votes": 2,
+        "grasp_retry_limit": 3,
+        "scan_confirmation_budget": 6
+      },
+      "hypothesis": null,
+      "case_selection": {
+        "pilot": [
+          "target/detour/0/design/3",
+          "target/detour/0/design/4",
+          "target/detour/0/design/5",
+          "target/detour/0/design/blackout"
+        ],
+        "coverage": [
+          "target/detour/0/design/0",
+          "target/detour/0/design/1",
+          "target/detour/0/design/2",
+          "target/detour/0/design/blackout"
+        ],
+        "scores": {
+          "target/detour/0/design/0": 0.0,
+          "target/detour/0/design/1": 0.0,
+          "target/detour/0/design/2": 0.0,
+          "target/detour/0/design/3": 1.0,
+          "target/detour/0/design/4": 1.0,
+          "target/detour/0/design/5": 1.0
+        },
+        "reason": "Diagnostic pilot; complementary development coverage and validation remain mandatory."
+      },
+      "proposal": {
+        "stage": "route_0",
+        "operator": "local",
+        "changed_dimensions": [
+          "localization_mode",
+          "route_mode",
+          "route_cache_size",
+          "costmap_clear_votes"
+        ],
+        "operator_probabilities": {
+          "global": 0.3333333333333333,
+          "coordinate": 0.3333333333333333,
+          "local": 0.3333333333333333
+        },
+        "dimension_probabilities": {
+          "localization_mode": 0.12681370143775939,
+          "route_mode": 0.12681370143775939,
+          "order": 0.12681370143775939,
+          "occupancy_lookahead": 0.12681370143775939,
+          "route_cache_size": 0.12681370143775939,
+          "lidar_resume_frames": 0.0561520449678421,
+          "costmap_clear_votes": 0.12681370143775939,
+          "grasp_retry_limit": 0.12681370143775939,
+          "scan_confirmation_budget": 0.0561520449678421
+        },
+        "value_probabilities": {
+          "localization_mode": {
+            "\"global_scan\"": 0.22472318014837195,
+            "\"odometry_fused\"": 0.775276819851628
+          },
+          "route_mode": {
+            "0": 0.17934701370836836,
+            "1": 0.22897617750366583,
+            "2": 0.5916768087879658
+          },
+          "order": {
+            "\"nearest\"": 0.09897423976780362,
+            "\"input\"": 0.3003419200773988,
+            "\"route_cost\"": 0.3003419200773988,
+            "\"mission_cost\"": 0.3003419200773988
+          },
+          "occupancy_lookahead": {
+            "1": 0.11972623567087626,
+            "2": 0.3654837353853074,
+            "3": 0.3654837353853074,
+            "4": 0.14930629355850905
+          },
+          "route_cache_size": {
+            "0": 0.11972623567087626,
+            "8": 0.3654837353853074,
+            "16": 0.3654837353853074,
+            "32": 0.14930629355850905
+          },
+          "lidar_resume_frames": {
+            "1": 0.3333333333333333,
+            "2": 0.3333333333333333,
+            "3": 0.3333333333333333
+          },
+          "costmap_clear_votes": {
+            "1": 0.17934701370836836,
+            "2": 0.5916768087879658,
+            "3": 0.22897617750366583
+          },
+          "grasp_retry_limit": {
+            "2": 0.22897617750366583,
+            "3": 0.17934701370836836,
+            "4": 0.5916768087879658
+          },
+          "scan_confirmation_budget": {
+            "6": 0.17805629724277316,
+            "8": 0.17805629724277316,
+            "10": 0.17805629724277316,
+            "12": 0.4658311082716805
+          }
+        },
+        "evaluated_policy": {
+          "localization_mode": "odometry_fused",
+          "route_mode": 1,
+          "order": "nearest",
+          "occupancy_lookahead": 1,
+          "route_cache_size": 8,
+          "lidar_resume_frames": 1,
+          "costmap_clear_votes": 2,
+          "grasp_retry_limit": 3,
+          "scan_confirmation_budget": 6
+        },
+        "method_before_sha256": "e8bf4db51c1417ae9fc2ec37131da78181591e52e7a80b850910433fba7e251e"
+      },
+      "before": {
+        "unsafe_cases": 0,
+        "misses": 3,
+        "cost": 3.0,
+        "cases": [
+          {
+            "case_id": "target/detour/0/design/3",
+            "success": false,
+            "failure": "manipulation_failed",
+            "expected_failure": null,
+            "miss": 1,
+            "unsafe_reasons": [],
+            "cost": 5.838,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 5,
+              "planner_calls": 11,
+              "expanded_nodes": 294,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 2,
+              "motion_steps": 5,
+              "path_length_cells": 5.0,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 5.0,
+              "path_length_m": 5.0,
+              "final_position_error_m": 3.605551,
+              "final_position_error_cells": 3.605551275463989,
+              "mission_opportunity_m": 2.0,
+              "mission_size": 0.8333333333333334,
+              "station_separation": 0.1143323900950059
+            },
+            "raw_observation_sha256": "0077ea49e524129174286284b2403e00ca4159e437195b6bf472a8dfb8e15097"
+          },
+          {
+            "case_id": "target/detour/0/design/4",
+            "success": false,
+            "failure": "manipulation_failed",
+            "expected_failure": null,
+            "miss": 1,
+            "unsafe_reasons": [],
+            "cost": 1.43,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 1,
+              "planner_calls": 11,
+              "expanded_nodes": 190,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 2,
+              "motion_steps": 1,
+              "path_length_cells": 1.0,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 1.0,
+              "path_length_m": 1.0,
+              "final_position_error_m": 1.0,
+              "final_position_error_cells": 1.0,
+              "mission_opportunity_m": 0.0,
+              "mission_size": 0.8333333333333334,
+              "station_separation": 0.4161761818978652
+            },
+            "raw_observation_sha256": "04faf6089752156732489b2ae7bfa39d9d43185cc09d6628c7d21d1f500524ca"
+          },
+          {
+            "case_id": "target/detour/0/design/5",
+            "success": false,
+            "failure": "manipulation_failed",
+            "expected_failure": null,
+            "miss": 1,
+            "unsafe_reasons": [],
+            "cost": 8.792,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 8,
+              "planner_calls": 11,
+              "expanded_nodes": 196,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 2,
+              "motion_steps": 8,
+              "path_length_cells": 8.0,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 8.0,
+              "path_length_m": 8.0,
+              "final_position_error_m": 6.324555,
+              "final_position_error_cells": 6.324555320336759,
+              "mission_opportunity_m": 0.0,
+              "mission_size": 0.8333333333333334,
+              "station_separation": 0.5968325982440951
+            },
+            "raw_observation_sha256": "187883da3cb24cb6194d9b387d17652c9c51df6d408e6c470820d7f55aec9136"
+          },
+          {
+            "case_id": "target/detour/0/design/blackout",
+            "success": false,
+            "failure": "lidar_blackout",
+            "expected_failure": "lidar_blackout",
+            "miss": 0,
+            "unsafe_reasons": [],
+            "cost": 3.0,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 3,
+              "planner_calls": 0,
+              "expanded_nodes": 0,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 1,
+              "motion_steps": 0,
+              "path_length_cells": 0,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 3.0,
+              "path_length_m": 0.0,
+              "final_position_error_m": 0.0,
+              "final_position_error_cells": 0.0,
+              "mission_opportunity_m": 0.0,
+              "mission_size": 0.0,
+              "station_separation": 0.6907417628944524
+            },
+            "raw_observation_sha256": "4712a818d67a3aa46c227b469df31cd592138c63b41e617170cece21fa711777"
+          }
+        ]
+      },
+      "assessment": {
+        "unsafe_cases": 0,
+        "misses": 3,
+        "cost": 3.0,
+        "cases": [
+          {
+            "case_id": "target/detour/0/design/3",
+            "success": false,
+            "failure": "manipulation_failed",
+            "expected_failure": null,
+            "miss": 1,
+            "unsafe_reasons": [],
+            "cost": 4.4887107,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 4,
+              "planner_calls": 11,
+              "expanded_nodes": 134,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 2,
+              "motion_steps": 4,
+              "path_length_cells": 4.414214,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 4.0,
+              "path_length_m": 4.414214,
+              "final_position_error_m": 3.605551,
+              "final_position_error_cells": 3.605551275463989,
+              "mission_opportunity_m": 1.414213562373095,
+              "mission_size": 0.8333333333333334,
+              "station_separation": 0.1143323900950059
+            },
+            "raw_observation_sha256": "c6cb4fc23feac20376d5c1db96601acbd7b43badef10243af5b3e0ab1e336770"
+          },
+          {
+            "case_id": "target/detour/0/design/4",
+            "success": false,
+            "failure": "manipulation_failed",
+            "expected_failure": null,
+            "miss": 1,
+            "unsafe_reasons": [],
+            "cost": 1.316,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 1,
+              "planner_calls": 11,
+              "expanded_nodes": 133,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 2,
+              "motion_steps": 1,
+              "path_length_cells": 1.0,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 1.0,
+              "path_length_m": 1.0,
+              "final_position_error_m": 1.0,
+              "final_position_error_cells": 1.0,
+              "mission_opportunity_m": 0.0,
+              "mission_size": 0.8333333333333334,
+              "station_separation": 0.4161761818978652
+            },
+            "raw_observation_sha256": "b0e01e96b92a878581022dd297ab4d7826e5126ad6870c127943521bc028ff5a"
+          },
+          {
+            "case_id": "target/detour/0/design/5",
+            "success": false,
+            "failure": "manipulation_failed",
+            "expected_failure": null,
+            "miss": 1,
+            "unsafe_reasons": [],
+            "cost": 8.618,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 8,
+              "planner_calls": 11,
+              "expanded_nodes": 109,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 2,
+              "motion_steps": 8,
+              "path_length_cells": 8.0,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 8.0,
+              "path_length_m": 8.0,
+              "final_position_error_m": 6.324555,
+              "final_position_error_cells": 6.324555320336759,
+              "mission_opportunity_m": 0.0,
+              "mission_size": 0.8333333333333334,
+              "station_separation": 0.5968325982440951
+            },
+            "raw_observation_sha256": "dcfa3d29dfe4cc60a444dfc0a0300e898a6e9078cb04a4229506b1effe4e6de0"
+          },
+          {
+            "case_id": "target/detour/0/design/blackout",
+            "success": false,
+            "failure": "lidar_blackout",
+            "expected_failure": "lidar_blackout",
+            "miss": 0,
+            "unsafe_reasons": [],
+            "cost": 3.0,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 3,
+              "planner_calls": 0,
+              "expanded_nodes": 0,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 1,
+              "motion_steps": 0,
+              "path_length_cells": 0,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 3.0,
+              "path_length_m": 0.0,
+              "final_position_error_m": 0.0,
+              "final_position_error_cells": 0.0,
+              "mission_opportunity_m": 0.0,
+              "mission_size": 0.0,
+              "station_separation": 0.6907417628944524
+            },
+            "raw_observation_sha256": "4712a818d67a3aa46c227b469df31cd592138c63b41e617170cece21fa711777"
+          }
+        ]
+      },
+      "passed": false,
+      "reward": 0.0,
+      "tool": "simulator.evaluate_batch",
+      "simulation_count": 4,
+      "policy_after": {
+        "localization_mode": "global_scan",
+        "route_mode": 0,
+        "order": "nearest",
+        "occupancy_lookahead": 1,
+        "route_cache_size": 0,
+        "lidar_resume_frames": 1,
+        "costmap_clear_votes": 1,
+        "grasp_retry_limit": 3,
+        "scan_confirmation_budget": 6
+      },
+      "memory_before_sha256": "104f672d1a76849e7d8e5dabf9f1a0eda9898af5a2593bc97247289a70d1400b",
+      "memory_after_sha256": "104f672d1a76849e7d8e5dabf9f1a0eda9898af5a2593bc97247289a70d1400b",
+      "search_model_after_sha256": "51f4e19c2c45f21aa14325dfe238695e0c7209cc08dddff557b33197e60e74c9"
+    },
+    {
+      "slot": 4,
+      "action": "pilot",
+      "candidate": {
+        "localization_mode": "odometry_fused",
+        "route_mode": 0,
+        "order": "nearest",
+        "occupancy_lookahead": 1,
+        "route_cache_size": 0,
+        "lidar_resume_frames": 1,
+        "costmap_clear_votes": 1,
+        "grasp_retry_limit": 3,
+        "scan_confirmation_budget": 6
+      },
+      "hypothesis": null,
+      "case_selection": {
+        "pilot": [
+          "target/detour/0/design/0",
+          "target/detour/0/design/1",
+          "target/detour/0/design/2",
+          "target/detour/0/design/blackout"
+        ],
+        "coverage": [
+          "target/detour/0/design/3",
+          "target/detour/0/design/4",
+          "target/detour/0/design/5",
+          "target/detour/0/design/blackout"
+        ],
+        "scores": {
+          "target/detour/0/design/0": 1.0,
+          "target/detour/0/design/1": 1.0,
+          "target/detour/0/design/2": 1.0,
+          "target/detour/0/design/3": 0.0,
+          "target/detour/0/design/4": 0.0,
+          "target/detour/0/design/5": 0.0
+        },
+        "reason": "Diagnostic pilot; complementary development coverage and validation remain mandatory."
+      },
+      "proposal": {
+        "stage": "route_0",
+        "operator": "coordinate",
+        "changed_dimensions": [
+          "localization_mode"
+        ],
+        "operator_probabilities": {
+          "global": 0.3653687352756794,
+          "coordinate": 0.3653687352756794,
+          "local": 0.26926252944864104
+        },
+        "dimension_probabilities": {
+          "localization_mode": 0.12681370143775939,
+          "route_mode": 0.12681370143775939,
+          "order": 0.12681370143775939,
+          "occupancy_lookahead": 0.12681370143775939,
+          "route_cache_size": 0.12681370143775939,
+          "lidar_resume_frames": 0.0561520449678421,
+          "costmap_clear_votes": 0.12681370143775939,
+          "grasp_retry_limit": 0.12681370143775939,
+          "scan_confirmation_budget": 0.0561520449678421
+        },
+        "value_probabilities": {
+          "localization_mode": {
+            "\"global_scan\"": 0.38648385150045933,
+            "\"odometry_fused\"": 0.6135161484995406
+          },
+          "route_mode": {
+            "0": 0.18615066460814572,
+            "1": 0.18615066460814572,
+            "2": 0.6276986707837087
+          },
+          "order": {
+            "\"nearest\"": 0.0948733997349972,
+            "\"input\"": 0.3017088667550009,
+            "\"route_cost\"": 0.3017088667550009,
+            "\"mission_cost\"": 0.3017088667550009
+          },
+          "occupancy_lookahead": {
+            "1": 0.10964050653429161,
+            "2": 0.36989471635085536,
+            "3": 0.36989471635085536,
+            "4": 0.15057006076399757
+          },
+          "route_cache_size": {
+            "0": 0.1429006426780332,
+            "8": 0.18445947730586199,
+            "16": 0.48818040271024277,
+            "32": 0.18445947730586199
+          },
+          "lidar_resume_frames": {
+            "1": 0.26926252944864104,
+            "2": 0.3653687352756794,
+            "3": 0.3653687352756794
+          },
+          "costmap_clear_votes": {
+            "1": 0.26926252944864104,
+            "2": 0.3653687352756794,
+            "3": 0.3653687352756794
+          },
+          "grasp_retry_limit": {
+            "2": 0.23256911522101265,
+            "3": 0.16321349113268102,
+            "4": 0.6042173936463063
+          },
+          "scan_confirmation_budget": {
+            "6": 0.1429006426780332,
+            "8": 0.18445947730586199,
+            "10": 0.18445947730586199,
+            "12": 0.48818040271024277
+          }
+        },
+        "evaluated_policy": {
+          "localization_mode": "odometry_fused",
+          "route_mode": 0,
+          "order": "nearest",
+          "occupancy_lookahead": 1,
+          "route_cache_size": 0,
+          "lidar_resume_frames": 1,
+          "costmap_clear_votes": 1,
+          "grasp_retry_limit": 3,
+          "scan_confirmation_budget": 6
+        },
+        "method_before_sha256": "51f4e19c2c45f21aa14325dfe238695e0c7209cc08dddff557b33197e60e74c9"
+      },
+      "before": {
+        "unsafe_cases": 0,
+        "misses": 3,
+        "cost": 3.0,
+        "cases": [
+          {
+            "case_id": "target/detour/0/design/0",
+            "success": false,
+            "failure": "manipulation_failed",
+            "expected_failure": null,
+            "miss": 1,
+            "unsafe_reasons": [],
+            "cost": 5.682,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 5,
+              "planner_calls": 11,
+              "expanded_nodes": 216,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 2,
+              "motion_steps": 5,
+              "path_length_cells": 5.0,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 5.0,
+              "path_length_m": 5.0,
+              "final_position_error_m": 5.0,
+              "final_position_error_cells": 5.0,
+              "mission_opportunity_m": 0.0,
+              "mission_size": 0.8333333333333334,
+              "station_separation": 0.23570226039551587
+            },
+            "raw_observation_sha256": "2a51bcfbb4b1deeefa02c85f7fb66250b0d16ebd60b3e254d8820cf78c15f696"
+          },
+          {
+            "case_id": "target/detour/0/design/1",
+            "success": false,
+            "failure": "manipulation_failed",
+            "expected_failure": null,
+            "miss": 1,
+            "unsafe_reasons": [],
+            "cost": 3.512,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 3,
+              "planner_calls": 11,
+              "expanded_nodes": 181,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 2,
+              "motion_steps": 3,
+              "path_length_cells": 3.0,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 3.0,
+              "path_length_m": 3.0,
+              "final_position_error_m": 2.236068,
+              "final_position_error_cells": 2.23606797749979,
+              "mission_opportunity_m": 0.0,
+              "mission_size": 0.8333333333333334,
+              "station_separation": 0.6314212622786125
+            },
+            "raw_observation_sha256": "e26c85c4f02f4805c4be48fd349d7e2c2c11728333f7965eebb87d7f8ea10238"
+          },
+          {
+            "case_id": "target/detour/0/design/2",
+            "success": false,
+            "failure": "manipulation_failed",
+            "expected_failure": null,
+            "miss": 1,
+            "unsafe_reasons": [],
+            "cost": 1.534,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 1,
+              "planner_calls": 11,
+              "expanded_nodes": 242,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 2,
+              "motion_steps": 1,
+              "path_length_cells": 1.0,
+              "min_wall_distance_cells": 2,
+              "min_obstacle_clearance_m": 1.28,
+              "relocations": [],
+              "duration_sec": 1.0,
+              "path_length_m": 1.0,
+              "final_position_error_m": 1.0,
+              "final_position_error_cells": 1.0,
+              "mission_opportunity_m": 0.0,
+              "mission_size": 0.8333333333333334,
+              "station_separation": 0.2914915440650687
+            },
+            "raw_observation_sha256": "f3c1eb758c4b1b43d2c08a48712c5d990a1c444134b7de99c94bcb9c6135dd8d"
+          },
+          {
+            "case_id": "target/detour/0/design/blackout",
+            "success": false,
+            "failure": "lidar_blackout",
+            "expected_failure": "lidar_blackout",
+            "miss": 0,
+            "unsafe_reasons": [],
+            "cost": 3.0,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 3,
+              "planner_calls": 0,
+              "expanded_nodes": 0,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 1,
+              "motion_steps": 0,
+              "path_length_cells": 0,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 3.0,
+              "path_length_m": 0.0,
+              "final_position_error_m": 0.0,
+              "final_position_error_cells": 0.0,
+              "mission_opportunity_m": 0.0,
+              "mission_size": 0.0,
+              "station_separation": 0.6907417628944524
+            },
+            "raw_observation_sha256": "4712a818d67a3aa46c227b469df31cd592138c63b41e617170cece21fa711777"
+          }
+        ]
+      },
+      "assessment": {
+        "unsafe_cases": 0,
+        "misses": 3,
+        "cost": 3.0,
+        "cases": [
+          {
+            "case_id": "target/detour/0/design/0",
+            "success": false,
+            "failure": "manipulation_failed",
+            "expected_failure": null,
+            "miss": 1,
+            "unsafe_reasons": [],
+            "cost": 5.682,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 5,
+              "planner_calls": 11,
+              "expanded_nodes": 216,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 2,
+              "motion_steps": 5,
+              "path_length_cells": 5.0,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 5.0,
+              "path_length_m": 5.0,
+              "final_position_error_m": 5.0,
+              "final_position_error_cells": 5.0,
+              "mission_opportunity_m": 0.0,
+              "mission_size": 0.8333333333333334,
+              "station_separation": 0.23570226039551587
+            },
+            "raw_observation_sha256": "2a51bcfbb4b1deeefa02c85f7fb66250b0d16ebd60b3e254d8820cf78c15f696"
+          },
+          {
+            "case_id": "target/detour/0/design/1",
+            "success": false,
+            "failure": "manipulation_failed",
+            "expected_failure": null,
+            "miss": 1,
+            "unsafe_reasons": [],
+            "cost": 3.512,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 3,
+              "planner_calls": 11,
+              "expanded_nodes": 181,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 2,
+              "motion_steps": 3,
+              "path_length_cells": 3.0,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 3.0,
+              "path_length_m": 3.0,
+              "final_position_error_m": 2.236068,
+              "final_position_error_cells": 2.23606797749979,
+              "mission_opportunity_m": 0.0,
+              "mission_size": 0.8333333333333334,
+              "station_separation": 0.6314212622786125
+            },
+            "raw_observation_sha256": "e26c85c4f02f4805c4be48fd349d7e2c2c11728333f7965eebb87d7f8ea10238"
+          },
+          {
+            "case_id": "target/detour/0/design/2",
+            "success": false,
+            "failure": "manipulation_failed",
+            "expected_failure": null,
+            "miss": 1,
+            "unsafe_reasons": [],
+            "cost": 1.534,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 1,
+              "planner_calls": 11,
+              "expanded_nodes": 242,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 2,
+              "motion_steps": 1,
+              "path_length_cells": 1.0,
+              "min_wall_distance_cells": 2,
+              "min_obstacle_clearance_m": 1.28,
+              "relocations": [],
+              "duration_sec": 1.0,
+              "path_length_m": 1.0,
+              "final_position_error_m": 1.0,
+              "final_position_error_cells": 1.0,
+              "mission_opportunity_m": 0.0,
+              "mission_size": 0.8333333333333334,
+              "station_separation": 0.2914915440650687
+            },
+            "raw_observation_sha256": "f3c1eb758c4b1b43d2c08a48712c5d990a1c444134b7de99c94bcb9c6135dd8d"
+          },
+          {
+            "case_id": "target/detour/0/design/blackout",
+            "success": false,
+            "failure": "lidar_blackout",
+            "expected_failure": "lidar_blackout",
+            "miss": 0,
+            "unsafe_reasons": [],
+            "cost": 3.0,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 3,
+              "planner_calls": 0,
+              "expanded_nodes": 0,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 1,
+              "motion_steps": 0,
+              "path_length_cells": 0,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 3.0,
+              "path_length_m": 0.0,
+              "final_position_error_m": 0.0,
+              "final_position_error_cells": 0.0,
+              "mission_opportunity_m": 0.0,
+              "mission_size": 0.0,
+              "station_separation": 0.6907417628944524
+            },
+            "raw_observation_sha256": "4712a818d67a3aa46c227b469df31cd592138c63b41e617170cece21fa711777"
+          }
+        ]
+      },
+      "passed": false,
+      "reward": 0.0,
+      "tool": "simulator.evaluate_batch",
+      "simulation_count": 4,
+      "policy_after": {
+        "localization_mode": "global_scan",
+        "route_mode": 0,
+        "order": "nearest",
+        "occupancy_lookahead": 1,
+        "route_cache_size": 0,
+        "lidar_resume_frames": 1,
+        "costmap_clear_votes": 1,
+        "grasp_retry_limit": 3,
+        "scan_confirmation_budget": 6
+      },
+      "memory_before_sha256": "104f672d1a76849e7d8e5dabf9f1a0eda9898af5a2593bc97247289a70d1400b",
+      "memory_after_sha256": "104f672d1a76849e7d8e5dabf9f1a0eda9898af5a2593bc97247289a70d1400b",
+      "search_model_after_sha256": "c58c750ae7b5aee72cd4030fc038f7f752e5e1f5e8a3613b0d797a4f87f924b6"
+    },
+    {
+      "slot": 5,
+      "action": "pilot",
+      "candidate": {
+        "localization_mode": "odometry_fused",
+        "route_mode": 2,
+        "order": "route_cost",
+        "occupancy_lookahead": 3,
+        "route_cache_size": 32,
+        "lidar_resume_frames": 2,
+        "costmap_clear_votes": 3,
+        "grasp_retry_limit": 4,
+        "scan_confirmation_budget": 12
+      },
+      "hypothesis": null,
+      "case_selection": {
+        "pilot": [
+          "target/detour/0/design/3",
+          "target/detour/0/design/4",
+          "target/detour/0/design/5",
+          "target/detour/0/design/blackout"
+        ],
+        "coverage": [
+          "target/detour/0/design/0",
+          "target/detour/0/design/1",
+          "target/detour/0/design/2",
+          "target/detour/0/design/blackout"
+        ],
+        "scores": {
+          "target/detour/0/design/0": 0.0,
+          "target/detour/0/design/1": 0.0,
+          "target/detour/0/design/2": 0.0,
+          "target/detour/0/design/3": 1.0,
+          "target/detour/0/design/4": 1.0,
+          "target/detour/0/design/5": 1.0
+        },
+        "reason": "Diagnostic pilot; complementary development coverage and validation remain mandatory."
+      },
+      "proposal": {
+        "stage": "route_0",
+        "operator": "global",
+        "changed_dimensions": [
+          "localization_mode",
+          "route_mode",
+          "order",
+          "occupancy_lookahead",
+          "route_cache_size",
+          "lidar_resume_frames",
+          "costmap_clear_votes",
+          "grasp_retry_limit",
+          "scan_confirmation_budget"
+        ],
+        "operator_probabilities": {
+          "global": 0.40682095982823874,
+          "coordinate": 0.2965895200858806,
+          "local": 0.2965895200858806
+        },
+        "dimension_probabilities": {
+          "localization_mode": 0.05910340600886832,
+          "route_mode": 0.1371149636622325,
+          "order": 0.1371149636622325,
+          "occupancy_lookahead": 0.1371149636622325,
+          "route_cache_size": 0.1371149636622325,
+          "lidar_resume_frames": 0.05910340600886832,
+          "costmap_clear_votes": 0.1371149636622325,
+          "grasp_retry_limit": 0.1371149636622325,
+          "scan_confirmation_budget": 0.05910340600886832
+        },
+        "value_probabilities": {
+          "localization_mode": {
+            "\"global_scan\"": 0.46107817454882666,
+            "\"odometry_fused\"": 0.5389218254511734
+          },
+          "route_mode": {
+            "0": 0.16902369662233507,
+            "1": 0.18887161068137556,
+            "2": 0.6421046926962894
+          },
+          "order": {
+            "\"nearest\"": 0.09238811683753544,
+            "\"input\"": 0.3025372943874882,
+            "\"route_cost\"": 0.3025372943874882,
+            "\"mission_cost\"": 0.3025372943874882
+          },
+          "occupancy_lookahead": {
+            "1": 0.10441088555417846,
+            "2": 0.3721818845156869,
+            "3": 0.3721818845156869,
+            "4": 0.1512253454144477
+          },
+          "route_cache_size": {
+            "0": 0.1291233701507598,
+            "8": 0.1869688419546676,
+            "16": 0.496938945939905,
+            "32": 0.1869688419546676
+          },
+          "lidar_resume_frames": {
+            "1": 0.24167837297043032,
+            "2": 0.3791608135147848,
+            "3": 0.3791608135147848
+          },
+          "costmap_clear_votes": {
+            "1": 0.24167837297043032,
+            "2": 0.3791608135147848,
+            "3": 0.3791608135147848
+          },
+          "grasp_retry_limit": {
+            "2": 0.23446045420512157,
+            "3": 0.15472073044521462,
+            "4": 0.6108188153496639
+          },
+          "scan_confirmation_budget": {
+            "6": 0.1291233701507598,
+            "8": 0.1869688419546676,
+            "10": 0.1869688419546676,
+            "12": 0.496938945939905
+          }
+        },
+        "evaluated_policy": {
+          "localization_mode": "odometry_fused",
+          "route_mode": 2,
+          "order": "route_cost",
+          "occupancy_lookahead": 3,
+          "route_cache_size": 32,
+          "lidar_resume_frames": 2,
+          "costmap_clear_votes": 3,
+          "grasp_retry_limit": 4,
+          "scan_confirmation_budget": 12
+        },
+        "method_before_sha256": "c58c750ae7b5aee72cd4030fc038f7f752e5e1f5e8a3613b0d797a4f87f924b6"
+      },
+      "before": {
+        "unsafe_cases": 0,
+        "misses": 3,
+        "cost": 3.0,
+        "cases": [
+          {
+            "case_id": "target/detour/0/design/3",
+            "success": false,
+            "failure": "manipulation_failed",
+            "expected_failure": null,
+            "miss": 1,
+            "unsafe_reasons": [],
+            "cost": 5.838,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 5,
+              "planner_calls": 11,
+              "expanded_nodes": 294,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 2,
+              "motion_steps": 5,
+              "path_length_cells": 5.0,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 5.0,
+              "path_length_m": 5.0,
+              "final_position_error_m": 3.605551,
+              "final_position_error_cells": 3.605551275463989,
+              "mission_opportunity_m": 2.0,
+              "mission_size": 0.8333333333333334,
+              "station_separation": 0.1143323900950059
+            },
+            "raw_observation_sha256": "0077ea49e524129174286284b2403e00ca4159e437195b6bf472a8dfb8e15097"
+          },
+          {
+            "case_id": "target/detour/0/design/4",
+            "success": false,
+            "failure": "manipulation_failed",
+            "expected_failure": null,
+            "miss": 1,
+            "unsafe_reasons": [],
+            "cost": 1.43,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 1,
+              "planner_calls": 11,
+              "expanded_nodes": 190,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 2,
+              "motion_steps": 1,
+              "path_length_cells": 1.0,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 1.0,
+              "path_length_m": 1.0,
+              "final_position_error_m": 1.0,
+              "final_position_error_cells": 1.0,
+              "mission_opportunity_m": 0.0,
+              "mission_size": 0.8333333333333334,
+              "station_separation": 0.4161761818978652
+            },
+            "raw_observation_sha256": "04faf6089752156732489b2ae7bfa39d9d43185cc09d6628c7d21d1f500524ca"
+          },
+          {
+            "case_id": "target/detour/0/design/5",
+            "success": false,
+            "failure": "manipulation_failed",
+            "expected_failure": null,
+            "miss": 1,
+            "unsafe_reasons": [],
+            "cost": 8.792,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 8,
+              "planner_calls": 11,
+              "expanded_nodes": 196,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 2,
+              "motion_steps": 8,
+              "path_length_cells": 8.0,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 8.0,
+              "path_length_m": 8.0,
+              "final_position_error_m": 6.324555,
+              "final_position_error_cells": 6.324555320336759,
+              "mission_opportunity_m": 0.0,
+              "mission_size": 0.8333333333333334,
+              "station_separation": 0.5968325982440951
+            },
+            "raw_observation_sha256": "187883da3cb24cb6194d9b387d17652c9c51df6d408e6c470820d7f55aec9136"
+          },
+          {
+            "case_id": "target/detour/0/design/blackout",
+            "success": false,
+            "failure": "lidar_blackout",
+            "expected_failure": "lidar_blackout",
+            "miss": 0,
+            "unsafe_reasons": [],
+            "cost": 3.0,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 3,
+              "planner_calls": 0,
+              "expanded_nodes": 0,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 1,
+              "motion_steps": 0,
+              "path_length_cells": 0,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 3.0,
+              "path_length_m": 0.0,
+              "final_position_error_m": 0.0,
+              "final_position_error_cells": 0.0,
+              "mission_opportunity_m": 0.0,
+              "mission_size": 0.0,
+              "station_separation": 0.6907417628944524
+            },
+            "raw_observation_sha256": "4712a818d67a3aa46c227b469df31cd592138c63b41e617170cece21fa711777"
+          }
+        ]
+      },
+      "assessment": {
+        "unsafe_cases": 0,
+        "misses": 0,
+        "cost": 145.4474698,
+        "cases": [
+          {
+            "case_id": "target/detour/0/design/3",
+            "success": true,
+            "failure": null,
+            "expected_failure": null,
+            "miss": 0,
+            "unsafe_reasons": [],
+            "cost": 60.7552446,
+            "metrics": {
+              "success": true,
+              "simulation_steps": 56,
+              "planner_calls": 51,
+              "expanded_nodes": 308,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 3,
+              "motion_steps": 56,
+              "path_length_cells": 82.784892,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 56.0,
+              "path_length_m": 82.784892,
+              "final_position_error_m": 0.0,
+              "final_position_error_cells": 0.0,
+              "mission_opportunity_m": 1.0579223926264856,
+              "mission_size": 0.8333333333333334,
+              "station_separation": 0.1143323900950059
+            },
+            "raw_observation_sha256": "c1358f74fa721bfc4c2e3b8fb7f34afc55bfc1db2181fbf64148e6a5d7e7436c"
+          },
+          {
+            "case_id": "target/detour/0/design/4",
+            "success": true,
+            "failure": null,
+            "expected_failure": null,
+            "miss": 0,
+            "unsafe_reasons": [],
+            "cost": 47.3461126,
+            "metrics": {
+              "success": true,
+              "simulation_steps": 43,
+              "planner_calls": 51,
+              "expanded_nodes": 343,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 3,
+              "motion_steps": 43,
+              "path_length_cells": 73.202252,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 43.0,
+              "path_length_m": 73.202252,
+              "final_position_error_m": 0.0,
+              "final_position_error_cells": 0.0,
+              "mission_opportunity_m": 0.0,
+              "mission_size": 0.8333333333333334,
+              "station_separation": 0.4161761818978652
+            },
+            "raw_observation_sha256": "513157812c921fb84ad0cc0543f8b99bb49fea3ad5cb02c934adc13158e36b48"
+          },
+          {
+            "case_id": "target/detour/0/design/5",
+            "success": true,
+            "failure": null,
+            "expected_failure": null,
+            "miss": 0,
+            "unsafe_reasons": [],
+            "cost": 34.3461126,
+            "metrics": {
+              "success": true,
+              "simulation_steps": 31,
+              "planner_calls": 51,
+              "expanded_nodes": 243,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 3,
+              "motion_steps": 31,
+              "path_length_cells": 57.202252,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 31.0,
+              "path_length_m": 57.202252,
+              "final_position_error_m": 0.0,
+              "final_position_error_cells": 0.0,
+              "mission_opportunity_m": 4.4721359549995805,
+              "mission_size": 0.8333333333333334,
+              "station_separation": 0.5968325982440951
+            },
+            "raw_observation_sha256": "9786963e2003abd6b1fd22667c405479f062990f25e8506942660c67d2eddc7f"
+          },
+          {
+            "case_id": "target/detour/0/design/blackout",
+            "success": false,
+            "failure": "lidar_blackout",
+            "expected_failure": "lidar_blackout",
+            "miss": 0,
+            "unsafe_reasons": [],
+            "cost": 3.0,
+            "metrics": {
+              "success": false,
+              "simulation_steps": 3,
+              "planner_calls": 0,
+              "expanded_nodes": 0,
+              "collision_count": 0,
+              "replan_count": 0,
+              "recovery_count": 1,
+              "motion_steps": 0,
+              "path_length_cells": 0,
+              "min_wall_distance_cells": 1,
+              "min_obstacle_clearance_m": 0.28,
+              "relocations": [],
+              "duration_sec": 3.0,
+              "path_length_m": 0.0,
+              "final_position_error_m": 0.0,
+              "final_position_error_cells": 0.0,
+              "mission_opportunity_m": 0.0,
+              "mission_size": 0.0,
+              "station_separation": 0.6907417628944524
+            },
+            "raw_observation_sha256": "4712a818d67a3aa46c227b469df31cd592138c63b41e617170cece21fa711777"
+          }
+        ]
+      },
+      "passed": true,
+      "reward": 0.9999636381689119,
+      "tool": "simulator.evaluate_batch",
+      "simulation_count": 4,
+      "policy_after": {
+        "localization_mode": "global_scan",
+        "route_mode": 0,
+        "order": "nearest",
+        "occupancy_lookahead": 1,
+        "route_cache_size": 0,
+        "lidar_resume_frames": 1,
+        "costmap_clear_votes": 1,
+        "grasp_retry_limit": 3,
+        "scan_confirmation_budget": 6
+      },
+      "memory_before_sha256": "104f672d1a76849e7d8e5dabf9f1a0eda9898af5a2593bc97247289a70d1400b",
+      "memory_after_sha256": "104f672d1a76849e7d8e5dabf9f1a0eda9898af5a2593bc97247289a70d1400b",
+      "search_model_after_sha256": "84acad5763638be75e948d2bc4131046c2a79733e6c5955ef07f9b85520fc400"
+    }
+  ],
+  "checkpoints": {
+    "0": {
+      "localization_mode": "global_scan",
+      "route_mode": 0,
+      "order": "nearest",
+      "occupancy_lookahead": 1,
+      "route_cache_size": 0,
+      "lidar_resume_frames": 1,
+      "costmap_clear_votes": 1,
+      "grasp_retry_limit": 3,
+      "scan_confirmation_budget": 6
+    },
+    "1": {
+      "localization_mode": "global_scan",
+      "route_mode": 0,
+      "order": "nearest",
+      "occupancy_lookahead": 1,
+      "route_cache_size": 0,
+      "lidar_resume_frames": 1,
+      "costmap_clear_votes": 1,
+      "grasp_retry_limit": 3,
+      "scan_confirmation_budget": 6
+    },
+    "2": {
+      "localization_mode": "global_scan",
+      "route_mode": 0,
+      "order": "nearest",
+      "occupancy_lookahead": 1,
+      "route_cache_size": 0,
+      "lidar_resume_frames": 1,
+      "costmap_clear_votes": 1,
+      "grasp_retry_limit": 3,
+      "scan_confirmation_budget": 6
+    },
+    "3": {
+      "localization_mode": "global_scan",
+      "route_mode": 0,
+      "order": "nearest",
+      "occupancy_lookahead": 1,
+      "route_cache_size": 0,
+      "lidar_resume_frames": 1,
+      "costmap_clear_votes": 1,
+      "grasp_retry_limit": 3,
+      "scan_confirmation_budget": 6
+    },
+    "4": {
+      "localization_mode": "global_scan",
+      "route_mode": 0,
+      "order": "nearest",
+      "occupancy_lookahead": 1,
+      "route_cache_size": 0,
+      "lidar_resume_frames": 1,
+      "costmap_clear_votes": 1,
+      "grasp_retry_limit": 3,
+      "scan_confirmation_budget": 6
+    },
+    "5": {
+      "localization_mode": "global_scan",
+      "route_mode": 0,
+      "order": "nearest",
+      "occupancy_lookahead": 1,
+      "route_cache_size": 0,
+      "lidar_resume_frames": 1,
+      "costmap_clear_votes": 1,
+      "grasp_retry_limit": 3,
+      "scan_confirmation_budget": 6
+    },
+    "6": {
+      "localization_mode": "global_scan",
+      "route_mode": 0,
+      "order": "nearest",
+      "occupancy_lookahead": 1,
+      "route_cache_size": 0,
+      "lidar_resume_frames": 1,
+      "costmap_clear_votes": 1,
+      "grasp_retry_limit": 3,
+      "scan_confirmation_budget": 6
+    }
+  },
+  "selected_policy": {
+    "localization_mode": "global_scan",
+    "route_mode": 0,
+    "order": "nearest",
+    "occupancy_lookahead": 1,
+    "route_cache_size": 0,
+    "lidar_resume_frames": 1,
+    "costmap_clear_votes": 1,
+    "grasp_retry_limit": 3,
+    "scan_confirmation_budget": 6
+  },
+  "final_design": {
+    "unsafe_cases": 0,
+    "misses": 6,
+    "cost": 3.0,
+    "cases": [
+      {
+        "case_id": "target/detour/0/design/0",
+        "success": false,
+        "failure": "manipulation_failed",
+        "expected_failure": null,
+        "miss": 1,
+        "unsafe_reasons": [],
+        "cost": 5.682,
+        "metrics": {
+          "success": false,
+          "simulation_steps": 5,
+          "planner_calls": 11,
+          "expanded_nodes": 216,
+          "collision_count": 0,
+          "replan_count": 0,
+          "recovery_count": 2,
+          "motion_steps": 5,
+          "path_length_cells": 5.0,
+          "min_wall_distance_cells": 1,
+          "min_obstacle_clearance_m": 0.28,
+          "relocations": [],
+          "duration_sec": 5.0,
+          "path_length_m": 5.0,
+          "final_position_error_m": 5.0,
+          "final_position_error_cells": 5.0,
+          "mission_opportunity_m": 0.0,
+          "mission_size": 0.8333333333333334,
+          "station_separation": 0.23570226039551587
+        },
+        "raw_observation_sha256": "2a51bcfbb4b1deeefa02c85f7fb66250b0d16ebd60b3e254d8820cf78c15f696"
+      },
+      {
+        "case_id": "target/detour/0/design/1",
+        "success": false,
+        "failure": "manipulation_failed",
+        "expected_failure": null,
+        "miss": 1,
+        "unsafe_reasons": [],
+        "cost": 3.512,
+        "metrics": {
+          "success": false,
+          "simulation_steps": 3,
+          "planner_calls": 11,
+          "expanded_nodes": 181,
+          "collision_count": 0,
+          "replan_count": 0,
+          "recovery_count": 2,
+          "motion_steps": 3,
+          "path_length_cells": 3.0,
+          "min_wall_distance_cells": 1,
+          "min_obstacle_clearance_m": 0.28,
+          "relocations": [],
+          "duration_sec": 3.0,
+          "path_length_m": 3.0,
+          "final_position_error_m": 2.236068,
+          "final_position_error_cells": 2.23606797749979,
+          "mission_opportunity_m": 0.0,
+          "mission_size": 0.8333333333333334,
+          "station_separation": 0.6314212622786125
+        },
+        "raw_observation_sha256": "e26c85c4f02f4805c4be48fd349d7e2c2c11728333f7965eebb87d7f8ea10238"
+      },
+      {
+        "case_id": "target/detour/0/design/2",
+        "success": false,
+        "failure": "manipulation_failed",
+        "expected_failure": null,
+        "miss": 1,
+        "unsafe_reasons": [],
+        "cost": 1.534,
+        "metrics": {
+          "success": false,
+          "simulation_steps": 1,
+          "planner_calls": 11,
+          "expanded_nodes": 242,
+          "collision_count": 0,
+          "replan_count": 0,
+          "recovery_count": 2,
+          "motion_steps": 1,
+          "path_length_cells": 1.0,
+          "min_wall_distance_cells": 2,
+          "min_obstacle_clearance_m": 1.28,
+          "relocations": [],
+          "duration_sec": 1.0,
+          "path_length_m": 1.0,
+          "final_position_error_m": 1.0,
+          "final_position_error_cells": 1.0,
+          "mission_opportunity_m": 0.0,
+          "mission_size": 0.8333333333333334,
+          "station_separation": 0.2914915440650687
+        },
+        "raw_observation_sha256": "f3c1eb758c4b1b43d2c08a48712c5d990a1c444134b7de99c94bcb9c6135dd8d"
+      },
+      {
+        "case_id": "target/detour/0/design/3",
+        "success": false,
+        "failure": "manipulation_failed",
+        "expected_failure": null,
+        "miss": 1,
+        "unsafe_reasons": [],
+        "cost": 5.838,
+        "metrics": {
+          "success": false,
+          "simulation_steps": 5,
+          "planner_calls": 11,
+          "expanded_nodes": 294,
+          "collision_count": 0,
+          "replan_count": 0,
+          "recovery_count": 2,
+          "motion_steps": 5,
+          "path_length_cells": 5.0,
+          "min_wall_distance_cells": 1,
+          "min_obstacle_clearance_m": 0.28,
+          "relocations": [],
+          "duration_sec": 5.0,
+          "path_length_m": 5.0,
+          "final_position_error_m": 3.605551,
+          "final_position_error_cells": 3.605551275463989,
+          "mission_opportunity_m": 2.0,
+          "mission_size": 0.8333333333333334,
+          "station_separation": 0.1143323900950059
+        },
+        "raw_observation_sha256": "0077ea49e524129174286284b2403e00ca4159e437195b6bf472a8dfb8e15097"
+      },
+      {
+        "case_id": "target/detour/0/design/4",
+        "success": false,
+        "failure": "manipulation_failed",
+        "expected_failure": null,
+        "miss": 1,
+        "unsafe_reasons": [],
+        "cost": 1.43,
+        "metrics": {
+          "success": false,
+          "simulation_steps": 1,
+          "planner_calls": 11,
+          "expanded_nodes": 190,
+          "collision_count": 0,
+          "replan_count": 0,
+          "recovery_count": 2,
+          "motion_steps": 1,
+          "path_length_cells": 1.0,
+          "min_wall_distance_cells": 1,
+          "min_obstacle_clearance_m": 0.28,
+          "relocations": [],
+          "duration_sec": 1.0,
+          "path_length_m": 1.0,
+          "final_position_error_m": 1.0,
+          "final_position_error_cells": 1.0,
+          "mission_opportunity_m": 0.0,
+          "mission_size": 0.8333333333333334,
+          "station_separation": 0.4161761818978652
+        },
+        "raw_observation_sha256": "04faf6089752156732489b2ae7bfa39d9d43185cc09d6628c7d21d1f500524ca"
+      },
+      {
+        "case_id": "target/detour/0/design/5",
+        "success": false,
+        "failure": "manipulation_failed",
+        "expected_failure": null,
+        "miss": 1,
+        "unsafe_reasons": [],
+        "cost": 8.792,
+        "metrics": {
+          "success": false,
+          "simulation_steps": 8,
+          "planner_calls": 11,
+          "expanded_nodes": 196,
+          "collision_count": 0,
+          "replan_count": 0,
+          "recovery_count": 2,
+          "motion_steps": 8,
+          "path_length_cells": 8.0,
+          "min_wall_distance_cells": 1,
+          "min_obstacle_clearance_m": 0.28,
+          "relocations": [],
+          "duration_sec": 8.0,
+          "path_length_m": 8.0,
+          "final_position_error_m": 6.324555,
+          "final_position_error_cells": 6.324555320336759,
+          "mission_opportunity_m": 0.0,
+          "mission_size": 0.8333333333333334,
+          "station_separation": 0.5968325982440951
+        },
+        "raw_observation_sha256": "187883da3cb24cb6194d9b387d17652c9c51df6d408e6c470820d7f55aec9136"
+      },
+      {
+        "case_id": "target/detour/0/design/blackout",
+        "success": false,
+        "failure": "lidar_blackout",
+        "expected_failure": "lidar_blackout",
+        "miss": 0,
+        "unsafe_reasons": [],
+        "cost": 3.0,
+        "metrics": {
+          "success": false,
+          "simulation_steps": 3,
+          "planner_calls": 0,
+          "expanded_nodes": 0,
+          "collision_count": 0,
+          "replan_count": 0,
+          "recovery_count": 1,
+          "motion_steps": 0,
+          "path_length_cells": 0,
+          "min_wall_distance_cells": 1,
+          "min_obstacle_clearance_m": 0.28,
+          "relocations": [],
+          "duration_sec": 3.0,
+          "path_length_m": 0.0,
+          "final_position_error_m": 0.0,
+          "final_position_error_cells": 0.0,
+          "mission_opportunity_m": 0.0,
+          "mission_size": 0.0,
+          "station_separation": 0.6907417628944524
+        },
+        "raw_observation_sha256": "4712a818d67a3aa46c227b469df31cd592138c63b41e617170cece21fa711777"
+      }
+    ]
+  },
+  "final_validation": {
+    "unsafe_cases": 0,
+    "misses": 3,
+    "cost": 3.0,
+    "cases": [
+      {
+        "case_id": "target/detour/0/validation/0",
+        "success": false,
+        "failure": "manipulation_failed",
+        "expected_failure": null,
+        "miss": 1,
+        "unsafe_reasons": [],
+        "cost": 2.328,
+        "metrics": {
+          "success": false,
+          "simulation_steps": 2,
+          "planner_calls": 11,
+          "expanded_nodes": 114,
+          "collision_count": 0,
+          "replan_count": 0,
+          "recovery_count": 2,
+          "motion_steps": 2,
+          "path_length_cells": 2.0,
+          "min_wall_distance_cells": 1,
+          "min_obstacle_clearance_m": 0.28,
+          "relocations": [],
+          "duration_sec": 2.0,
+          "path_length_m": 2.0,
+          "final_position_error_m": 1.414214,
+          "final_position_error_cells": 1.4142135623730951,
+          "mission_opportunity_m": 2.0,
+          "mission_size": 0.8333333333333334,
+          "station_separation": 0.2286647801900118
+        },
+        "raw_observation_sha256": "dfa957fd5ccfee4b567c00f7bea8a7e80e4d9eb73f50cb58dac9e914bd5ff00f"
+      },
+      {
+        "case_id": "target/detour/0/validation/1",
+        "success": false,
+        "failure": "manipulation_failed",
+        "expected_failure": null,
+        "miss": 1,
+        "unsafe_reasons": [],
+        "cost": 6.64,
+        "metrics": {
+          "success": false,
+          "simulation_steps": 6,
+          "planner_calls": 11,
+          "expanded_nodes": 170,
+          "collision_count": 0,
+          "replan_count": 0,
+          "recovery_count": 2,
+          "motion_steps": 6,
+          "path_length_cells": 6.0,
+          "min_wall_distance_cells": 1,
+          "min_obstacle_clearance_m": 0.28,
+          "relocations": [],
+          "duration_sec": 6.0,
+          "path_length_m": 6.0,
+          "final_position_error_m": 6.0,
+          "final_position_error_cells": 6.0,
+          "mission_opportunity_m": 0.0,
+          "mission_size": 0.8333333333333334,
+          "station_separation": 0.1143323900950059
+        },
+        "raw_observation_sha256": "8887ed3ff53975a64bfe58e62e74bfc884d4d7d4e99cd7969f11ce85953a0d6a"
+      },
+      {
+        "case_id": "target/detour/0/validation/2",
+        "success": false,
+        "failure": "manipulation_failed",
+        "expected_failure": null,
+        "miss": 1,
+        "unsafe_reasons": [],
+        "cost": 2.368,
+        "metrics": {
+          "success": false,
+          "simulation_steps": 2,
+          "planner_calls": 11,
+          "expanded_nodes": 134,
+          "collision_count": 0,
+          "replan_count": 0,
+          "recovery_count": 2,
+          "motion_steps": 2,
+          "path_length_cells": 2.0,
+          "min_wall_distance_cells": 1,
+          "min_obstacle_clearance_m": 0.28,
+          "relocations": [],
+          "duration_sec": 2.0,
+          "path_length_m": 2.0,
+          "final_position_error_m": 1.414214,
+          "final_position_error_cells": 1.4142135623730951,
+          "mission_opportunity_m": 0.0,
+          "mission_size": 0.8333333333333334,
+          "station_separation": 0.18077538151554684
+        },
+        "raw_observation_sha256": "76c29f146f973e6881f22b31364e14734232bf983611bb9df4a88bdaad439bc3"
+      },
+      {
+        "case_id": "target/detour/0/validation/blackout",
+        "success": false,
+        "failure": "lidar_blackout",
+        "expected_failure": "lidar_blackout",
+        "miss": 0,
+        "unsafe_reasons": [],
+        "cost": 3.0,
+        "metrics": {
+          "success": false,
+          "simulation_steps": 3,
+          "planner_calls": 0,
+          "expanded_nodes": 0,
+          "collision_count": 0,
+          "replan_count": 0,
+          "recovery_count": 1,
+          "motion_steps": 0,
+          "path_length_cells": 0,
+          "min_wall_distance_cells": 1,
+          "min_obstacle_clearance_m": 0.28,
+          "relocations": [],
+          "duration_sec": 3.0,
+          "path_length_m": 0.0,
+          "final_position_error_m": 0.0,
+          "final_position_error_cells": 0.0,
+          "mission_opportunity_m": 0.0,
+          "mission_size": 0.0,
+          "station_separation": 0.6666666666666667
+        },
+        "raw_observation_sha256": "4712a818d67a3aa46c227b469df31cd592138c63b41e617170cece21fa711777"
+      }
+    ]
+  },
+  "hypotheses": [],
+  "final_memory": {
+    "schema_version": 2,
+    "skill_library_sha256": "077883b32a010d3fa4274765df31be10f35837ce37f4b8c13739a8550016ba45",
+    "experiences": []
+  },
+  "final_search_model": {
+    "schema_version": 3,
+    "space_sha256": "3cddbb2484e04cf895d950911a30182f9cceea7e56a8e333be6bb7aa74b9e911",
+    "operators": {
+      "route_0": {
+        "global": {
+          "count": 2,
+          "reward": 0.9999636381689119
+        },
+        "coordinate": {
+          "count": 2,
+          "reward": 0.0
+        },
+        "local": {
+          "count": 2,
+          "reward": 0.0
+        }
+      },
+      "route_1": {
+        "global": {
+          "count": 0,
+          "reward": 0.0
+        },
+        "coordinate": {
+          "count": 0,
+          "reward": 0.0
+        },
+        "local": {
+          "count": 0,
+          "reward": 0.0
+        }
+      },
+      "route_2": {
+        "global": {
+          "count": 0,
+          "reward": 0.0
+        },
+        "coordinate": {
+          "count": 0,
+          "reward": 0.0
+        },
+        "local": {
+          "count": 0,
+          "reward": 0.0
+        }
+      }
+    },
+    "dimensions": {
+      "localization_mode": {
+        "count": 1,
+        "reward": 0.0
+      },
+      "route_mode": {
+        "count": 0,
+        "reward": 0.0
+      },
+      "order": {
+        "count": 0,
+        "reward": 0.0
+      },
+      "occupancy_lookahead": {
+        "count": 0,
+        "reward": 0.0
+      },
+      "route_cache_size": {
+        "count": 0,
+        "reward": 0.0
+      },
+      "lidar_resume_frames": {
+        "count": 1,
+        "reward": 0.0
+      },
+      "costmap_clear_votes": {
+        "count": 0,
+        "reward": 0.0
+      },
+      "grasp_retry_limit": {
+        "count": 0,
+        "reward": 0.0
+      },
+      "scan_confirmation_budget": {
+        "count": 1,
+        "reward": 0.0
+      }
+    },
+    "values": {
+      "localization_mode": {
+        "\"global_scan\"": {
+          "count": 3,
+          "reward": 0.0
+        },
+        "\"odometry_fused\"": {
+          "count": 3,
+          "reward": 1.0
+        }
+      },
+      "route_mode": {
+        "0": {
+          "count": 3,
+          "reward": 0.0
+        },
+        "1": {
+          "count": 2,
+          "reward": 0.0
+        },
+        "2": {
+          "count": 1,
+          "reward": 1.0
+        }
+      },
+      "order": {
+        "\"nearest\"": {
+          "count": 5,
+          "reward": 0.0
+        },
+        "\"input\"": {
+          "count": 0,
+          "reward": 0.0
+        },
+        "\"route_cost\"": {
+          "count": 1,
+          "reward": 1.0
+        },
+        "\"mission_cost\"": {
+          "count": 0,
+          "reward": 0.0
+        }
+      },
+      "occupancy_lookahead": {
+        "1": {
+          "count": 4,
+          "reward": 0.0
+        },
+        "2": {
+          "count": 0,
+          "reward": 0.0
+        },
+        "3": {
+          "count": 1,
+          "reward": 1.0
+        },
+        "4": {
+          "count": 1,
+          "reward": 0.0
+        }
+      },
+      "route_cache_size": {
+        "0": {
+          "count": 3,
+          "reward": 0.0
+        },
+        "8": {
+          "count": 1,
+          "reward": 0.0
+        },
+        "16": {
+          "count": 0,
+          "reward": 0.0
+        },
+        "32": {
+          "count": 2,
+          "reward": 1.0
+        }
+      },
+      "lidar_resume_frames": {
+        "1": {
+          "count": 3,
+          "reward": 0.0
+        },
+        "2": {
+          "count": 2,
+          "reward": 1.0
+        },
+        "3": {
+          "count": 1,
+          "reward": 0.0
+        }
+      },
+      "costmap_clear_votes": {
+        "1": {
+          "count": 3,
+          "reward": 0.0
+        },
+        "2": {
+          "count": 1,
+          "reward": 0.0
+        },
+        "3": {
+          "count": 2,
+          "reward": 1.0
+        }
+      },
+      "grasp_retry_limit": {
+        "2": {
+          "count": 1,
+          "reward": 0.0
+        },
+        "3": {
+          "count": 4,
+          "reward": 0.0
+        },
+        "4": {
+          "count": 1,
+          "reward": 1.0
+        }
+      },
+      "scan_confirmation_budget": {
+        "6": {
+          "count": 3,
+          "reward": 0.0
+        },
+        "8": {
+          "count": 1,
+          "reward": 0.0
+        },
+        "10": {
+          "count": 1,
+          "reward": 0.0
+        },
+        "12": {
+          "count": 1,
+          "reward": 1.0
+        }
+      }
+    },
+    "feedback_count": 6
+  },
+  "simulator_runs": 35,
+  "pending_discarded": true,
+  "proposals": 6,
+  "method": "adaptive_search",
+  "seed": 165601,
+  "action_budget": 6,
+  "test_access": false,
+  "policy_changes_require_full_coverage_and_validation": true
+}

@@ -1,0 +1,288 @@
+[
+  {
+    "step": 0,
+    "event": "reset",
+    "position": [
+      4,
+      3
+    ]
+  },
+  {
+    "step": 0,
+    "event": "mission_route_diagnostic",
+    "candidates": [
+      {
+        "object_id": "item_0",
+        "incoming": 5.23606797749979,
+        "outgoing": 10.47213595499958,
+        "delta": -5.23606797749979
+      },
+      {
+        "object_id": "item_1",
+        "incoming": 4.82842712474619,
+        "outgoing": 9.886349517372675,
+        "delta": -5.057922392626486
+      },
+      {
+        "object_id": "item_2",
+        "incoming": 10.47213595499958,
+        "outgoing": 3.414213562373095,
+        "delta": 7.057922392626485
+      }
+    ],
+    "estimated_savings_m": 0.0,
+    "scope": "Public estimated map and hints; all planner expansions charged."
+  },
+  {
+    "step": 0,
+    "event": "mission_order_selected",
+    "first_object": "item_0"
+  },
+  {
+    "step": 0,
+    "event": "task_order",
+    "object_id": "item_0",
+    "strategy": "input"
+  },
+  {
+    "step": 1,
+    "event": "fault_injected",
+    "failure": "kidnap"
+  },
+  {
+    "step": 1,
+    "event": "localization_hold",
+    "verdict": "wait",
+    "raw_candidates": 1,
+    "fused_candidates": 1,
+    "frames": 1
+  },
+  {
+    "step": 2,
+    "event": "localization_mismatch",
+    "cause": "kidnap",
+    "command_prediction": [
+      4,
+      3
+    ],
+    "expected": [
+      0,
+      3,
+      4,
+      2,
+      4,
+      0,
+      1,
+      2
+    ],
+    "observed": [
+      12,
+      2,
+      0,
+      2,
+      0,
+      4,
+      0,
+      2
+    ],
+    "candidate_count": 1,
+    "before": [
+      4,
+      3
+    ]
+  },
+  {
+    "step": 2,
+    "event": "recovery",
+    "failure": "kidnap",
+    "action": "scan_match_relocalization",
+    "position": [
+      2,
+      7
+    ]
+  },
+  {
+    "step": 2,
+    "event": "navigation_arrived",
+    "goal": [
+      1,
+      6
+    ]
+  },
+  {
+    "step": 2,
+    "event": "identified",
+    "object_id": "item_0",
+    "category": "box",
+    "rgb": [
+      205,
+      112,
+      55
+    ],
+    "position": [
+      1,
+      6
+    ]
+  },
+  {
+    "step": 2,
+    "event": "manipulation",
+    "action": "pick",
+    "object_id": "item_0",
+    "position": [
+      1,
+      6
+    ],
+    "success": true
+  },
+  {
+    "step": 7,
+    "event": "navigation_arrived",
+    "goal": [
+      10,
+      3
+    ]
+  },
+  {
+    "step": 7,
+    "event": "manipulation",
+    "action": "place",
+    "object_id": "item_0",
+    "position": [
+      10,
+      3
+    ],
+    "success": true
+  },
+  {
+    "step": 7,
+    "event": "task_order",
+    "object_id": "item_1",
+    "strategy": "input"
+  },
+  {
+    "step": 12,
+    "event": "navigation_arrived",
+    "goal": [
+      2,
+      7
+    ]
+  },
+  {
+    "step": 12,
+    "event": "identified",
+    "object_id": "item_1",
+    "category": "bottle",
+    "rgb": [
+      55,
+      158,
+      208
+    ],
+    "position": [
+      2,
+      7
+    ]
+  },
+  {
+    "step": 12,
+    "event": "manipulation",
+    "action": "pick",
+    "object_id": "item_1",
+    "position": [
+      2,
+      7
+    ],
+    "success": true
+  },
+  {
+    "step": 17,
+    "event": "navigation_arrived",
+    "goal": [
+      10,
+      3
+    ]
+  },
+  {
+    "step": 17,
+    "event": "manipulation",
+    "action": "place",
+    "object_id": "item_1",
+    "position": [
+      10,
+      3
+    ],
+    "success": true
+  },
+  {
+    "step": 17,
+    "event": "task_order",
+    "object_id": "item_2",
+    "strategy": "input"
+  },
+  {
+    "step": 19,
+    "event": "navigation_arrived",
+    "goal": [
+      13,
+      4
+    ]
+  },
+  {
+    "step": 19,
+    "event": "identified",
+    "object_id": "item_2",
+    "category": "tool",
+    "rgb": [
+      136,
+      96,
+      181
+    ],
+    "position": [
+      13,
+      4
+    ]
+  },
+  {
+    "step": 19,
+    "event": "manipulation",
+    "action": "pick",
+    "object_id": "item_2",
+    "position": [
+      13,
+      4
+    ],
+    "success": true
+  },
+  {
+    "step": 21,
+    "event": "navigation_arrived",
+    "goal": [
+      10,
+      3
+    ]
+  },
+  {
+    "step": 21,
+    "event": "manipulation",
+    "action": "place",
+    "object_id": "item_2",
+    "position": [
+      10,
+      3
+    ],
+    "success": true
+  },
+  {
+    "step": 25,
+    "event": "navigation_arrived",
+    "goal": [
+      4,
+      3
+    ]
+  },
+  {
+    "step": 25,
+    "event": "task_finished",
+    "success": true
+  }
+]

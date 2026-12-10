@@ -1,0 +1,38 @@
+{
+  "version": "navlab_v2",
+  "recorded_before_held_out_runs": true,
+  "candidate_seed_base": 145600,
+  "candidate_action_budgets": [
+    6,
+    12,
+    24
+  ],
+  "target_tasks": 8,
+  "repeats": 3,
+  "source_tasks": 8,
+  "source_cycles": 2,
+  "source_action_budget": 18,
+  "candidate_selection": "Smallest budget passing the fixed gate; all budgets and failures retained",
+  "independent_confirmation_seed_base": 167900,
+  "confirmation": "Frozen source and gate, fresh source/target geometry; selected budget only; every control rerun",
+  "gate": "Original zero final unsafe/misses and positive lower 95% task-cluster interval vs fixed_global and learned_search; additionally require the same evidence vs navlab_no_diagnosis",
+  "same_candidate_space_for_all_methods": true,
+  "same_rotating_pilot_selection_for_all_methods": true,
+  "metric_and_safety_contract": "Unchanged original coefficients and per-case safety/failure checks",
+  "new_policy": "Mission-level ordering and observation/odometry fusion; guarded route/fusion joint hypotheses, all components available in identical spaces for all controls; all diagnostic planner nodes charged",
+  "scene_scope": "Independent seeded connected geometry, variable object count and stations; original four fault families plus bounded grasp retry faults; noisy localization target chosen by policy-independent scan observability criterion",
+  "development_only_seeds": [
+    128100,
+    129100,
+    130100,
+    131100,
+    132100,
+    133100,
+    135101,
+    135102,
+    136100,
+    136830
+  ],
+  "test_isolation": "No held-out outcomes or promotion labels enter the researcher, searcher or experience memory",
+  "limitations": "Finite 2D simulator; expanded workload is reported separately from old benchmark, not presented as same-world direct gain"
+}

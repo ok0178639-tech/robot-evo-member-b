@@ -1,0 +1,75 @@
+{
+  "task_id": "target/sensors/0/test/0",
+  "seed": 146320500,
+  "planner": "astar",
+  "map": [
+    "###############",
+    "#.............#",
+    "#....#........#",
+    "#....#........#",
+    "#.............#",
+    "#.#.##........#",
+    "#....#......#.#",
+    "#..........#..#",
+    "###############"
+  ],
+  "start": [
+    13,
+    1
+  ],
+  "destination": [
+    9,
+    3
+  ],
+  "objects": [
+    {
+      "id": "item_0",
+      "category": "box",
+      "position": [
+        13,
+        7
+      ]
+    }
+  ],
+  "faults": [
+    {
+      "type": "lidar_dropout",
+      "step": 2,
+      "duration": 2
+    },
+    {
+      "type": "costmap_pollution",
+      "step": 8,
+      "position": [
+        3,
+        4
+      ]
+    }
+  ],
+  "work_areas": {
+    "drop_station": [
+      [
+        9,
+        3
+      ]
+    ]
+  },
+  "robot": {
+    "name": "B-01",
+    "radius_m": 0.22
+  },
+  "scan_directions": 8,
+  "max_navigation_steps": 250,
+  "order": "route_cost",
+  "grasp_failures": 0,
+  "localization_mode": "odometry_fused",
+  "occupancy_lookahead": 3,
+  "route_cache_size": 16,
+  "lidar_resume_frames": 1,
+  "costmap_clear_votes": 2,
+  "grasp_retry_limit": 4,
+  "scan_confirmation_budget": 10,
+  "mission_ordering": false,
+  "connectivity": 8,
+  "shortcut_paths": true
+}

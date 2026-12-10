@@ -1,0 +1,958 @@
+{
+  "methods": {
+    "fixed_global": {
+      "mean_test_loss": 375116.34840726876,
+      "unsafe_cases": 0,
+      "misses": 9,
+      "episodes": 24
+    },
+    "adaptive_search": {
+      "mean_test_loss": 750098.2520762625,
+      "unsafe_cases": 0,
+      "misses": 18,
+      "episodes": 24
+    },
+    "learned_search": {
+      "mean_test_loss": 375096.9412499729,
+      "unsafe_cases": 0,
+      "misses": 9,
+      "episodes": 24
+    },
+    "navlab_no_memory": {
+      "mean_test_loss": 82.22096873125,
+      "unsafe_cases": 0,
+      "misses": 0,
+      "episodes": 24
+    },
+    "navlab_no_diagnosis": {
+      "mean_test_loss": 119.24061291875,
+      "unsafe_cases": 0,
+      "misses": 0,
+      "episodes": 24
+    },
+    "navlab_agent": {
+      "mean_test_loss": 82.0947419125,
+      "unsafe_cases": 0,
+      "misses": 0,
+      "episodes": 24
+    }
+  },
+  "comparisons": {
+    "fixed_global": {
+      "mean_reduction": 375034.25366535626,
+      "wins": 24,
+      "ties": 0,
+      "losses": 0,
+      "task_cluster_95_interval": [
+        125030.08443261457,
+        750018.2589655416
+      ],
+      "no_safety_regression": true,
+      "no_failure_regression": true,
+      "pairs": [
+        {
+          "task_id": "target/delivery/0",
+          "seed": 187900,
+          "reduction": 20.00890725,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/delivery/0",
+          "seed": 187901,
+          "reduction": 2999955.1962471,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/delivery/0",
+          "seed": 187902,
+          "reduction": 35.6242471,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/delivery/1",
+          "seed": 187900,
+          "reduction": 35.268165550000006,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/delivery/1",
+          "seed": 187901,
+          "reduction": 35.268165550000006,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/delivery/1",
+          "seed": 187902,
+          "reduction": 27.689454850000004,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/detour/0",
+          "seed": 187900,
+          "reduction": 90.16624415000001,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/detour/0",
+          "seed": 187901,
+          "reduction": 90.78024414999999,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/detour/0",
+          "seed": 187902,
+          "reduction": 77.1039801,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/detour/1",
+          "seed": 187900,
+          "reduction": 50.1579156,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/detour/1",
+          "seed": 187901,
+          "reduction": 50.1579156,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/detour/1",
+          "seed": 187902,
+          "reduction": 33.08907285,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/sensors/0",
+          "seed": 187900,
+          "reduction": 3.0160000000000053,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/sensors/0",
+          "seed": 187901,
+          "reduction": 16.034721750000003,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/sensors/0",
+          "seed": 187902,
+          "reduction": 20.393615000000004,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/sensors/1",
+          "seed": 187900,
+          "reduction": 29.370744099999996,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/sensors/1",
+          "seed": 187901,
+          "reduction": 2999929.43155585,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/sensors/1",
+          "seed": 187902,
+          "reduction": 69.59955585,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/localization/0",
+          "seed": 187900,
+          "reduction": 68.43051640000002,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/localization/0",
+          "seed": 187901,
+          "reduction": 2999849.3544544,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/localization/0",
+          "seed": 187902,
+          "reduction": 128.6864544,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/localization/1",
+          "seed": 187900,
+          "reduction": 58.56754455000001,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/localization/1",
+          "seed": 187901,
+          "reduction": 87.56754455000001,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/localization/1",
+          "seed": 187902,
+          "reduction": 61.12470185000001,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        }
+      ]
+    },
+    "adaptive_search": {
+      "mean_reduction": 750016.15733435,
+      "wins": 23,
+      "ties": 1,
+      "losses": 0,
+      "task_cluster_95_interval": [
+        250022.0681538646,
+        1499989.6848775272
+      ],
+      "no_safety_regression": true,
+      "no_failure_regression": true,
+      "pairs": [
+        {
+          "task_id": "target/delivery/0",
+          "seed": 187900,
+          "reduction": 35.6242471,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/delivery/0",
+          "seed": 187901,
+          "reduction": 2999955.1962471,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/delivery/0",
+          "seed": 187902,
+          "reduction": 2999955.1962471,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/delivery/1",
+          "seed": 187900,
+          "reduction": 65.40955585000002,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/delivery/1",
+          "seed": 187901,
+          "reduction": 35.080165550000004,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/delivery/1",
+          "seed": 187902,
+          "reduction": 0.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/detour/0",
+          "seed": 187900,
+          "reduction": 110.71723840000001,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/detour/0",
+          "seed": 187901,
+          "reduction": 78.1172694,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/detour/0",
+          "seed": 187902,
+          "reduction": 1.0098145499999873,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/detour/1",
+          "seed": 187900,
+          "reduction": 67.57930590000001,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/detour/1",
+          "seed": 187901,
+          "reduction": 40.50378355,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/detour/1",
+          "seed": 187902,
+          "reduction": 4.396896149999996,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/sensors/0",
+          "seed": 187900,
+          "reduction": 20.393615000000004,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/sensors/0",
+          "seed": 187901,
+          "reduction": 10.03872175,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/sensors/0",
+          "seed": 187902,
+          "reduction": 3.0120000000000005,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/sensors/1",
+          "seed": 187900,
+          "reduction": 55.145555849999994,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/sensors/1",
+          "seed": 187901,
+          "reduction": 2999929.43155585,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/sensors/1",
+          "seed": 187902,
+          "reduction": 2999929.43155585,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/localization/0",
+          "seed": 187900,
+          "reduction": 200.99045440000003,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/localization/0",
+          "seed": 187901,
+          "reduction": 2999849.3544544,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/localization/0",
+          "seed": 187902,
+          "reduction": 2999849.3544544,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/localization/1",
+          "seed": 187900,
+          "reduction": 65.33409220000001,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/localization/1",
+          "seed": 187901,
+          "reduction": 65.33409220000001,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/localization/1",
+          "seed": 187902,
+          "reduction": 61.12470185000001,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        }
+      ]
+    },
+    "learned_search": {
+      "mean_reduction": 375014.8465080604,
+      "wins": 15,
+      "ties": 9,
+      "losses": 0,
+      "task_cluster_95_interval": [
+        125002.02151916041,
+        750026.6268667624
+      ],
+      "no_safety_regression": true,
+      "no_failure_regression": true,
+      "pairs": [
+        {
+          "task_id": "target/delivery/0",
+          "seed": 187900,
+          "reduction": 35.6242471,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/delivery/0",
+          "seed": 187901,
+          "reduction": 35.6242471,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/delivery/0",
+          "seed": 187902,
+          "reduction": 2999955.1962471,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/delivery/1",
+          "seed": 187900,
+          "reduction": 0.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/delivery/1",
+          "seed": 187901,
+          "reduction": 0.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/delivery/1",
+          "seed": 187902,
+          "reduction": 0.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/detour/0",
+          "seed": 187900,
+          "reduction": 1.0098145499999873,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/detour/0",
+          "seed": 187901,
+          "reduction": 1.0098145499999873,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/detour/0",
+          "seed": 187902,
+          "reduction": 0.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/detour/1",
+          "seed": 187900,
+          "reduction": 4.396896149999996,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/detour/1",
+          "seed": 187901,
+          "reduction": 4.396896149999996,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/detour/1",
+          "seed": 187902,
+          "reduction": 0.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/sensors/0",
+          "seed": 187900,
+          "reduction": 0.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/sensors/0",
+          "seed": 187901,
+          "reduction": 0.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/sensors/0",
+          "seed": 187902,
+          "reduction": 0.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/sensors/1",
+          "seed": 187900,
+          "reduction": 55.145555849999994,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/sensors/1",
+          "seed": 187901,
+          "reduction": 55.145555849999994,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/sensors/1",
+          "seed": 187902,
+          "reduction": 2999929.43155585,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/localization/0",
+          "seed": 187900,
+          "reduction": 200.99045440000003,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/localization/0",
+          "seed": 187901,
+          "reduction": 200.99045440000003,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/localization/0",
+          "seed": 187902,
+          "reduction": 2999849.3544544,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/localization/1",
+          "seed": 187900,
+          "reduction": 14.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/localization/1",
+          "seed": 187901,
+          "reduction": 0.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/localization/1",
+          "seed": 187902,
+          "reduction": 14.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        }
+      ]
+    },
+    "navlab_no_memory": {
+      "mean_reduction": 0.12622681874999842,
+      "wins": 3,
+      "ties": 21,
+      "losses": 0,
+      "task_cluster_95_interval": [
+        0.0,
+        0.37868045624999525
+      ],
+      "no_safety_regression": true,
+      "no_failure_regression": true,
+      "pairs": [
+        {
+          "task_id": "target/delivery/0",
+          "seed": 187900,
+          "reduction": 0.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/delivery/0",
+          "seed": 187901,
+          "reduction": 0.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/delivery/0",
+          "seed": 187902,
+          "reduction": 0.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/delivery/1",
+          "seed": 187900,
+          "reduction": 0.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/delivery/1",
+          "seed": 187901,
+          "reduction": 0.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/delivery/1",
+          "seed": 187902,
+          "reduction": 0.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/detour/0",
+          "seed": 187900,
+          "reduction": 1.0098145499999873,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/detour/0",
+          "seed": 187901,
+          "reduction": 1.0098145499999873,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/detour/0",
+          "seed": 187902,
+          "reduction": 1.0098145499999873,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/detour/1",
+          "seed": 187900,
+          "reduction": 0.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/detour/1",
+          "seed": 187901,
+          "reduction": 0.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/detour/1",
+          "seed": 187902,
+          "reduction": 0.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/sensors/0",
+          "seed": 187900,
+          "reduction": 0.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/sensors/0",
+          "seed": 187901,
+          "reduction": 0.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/sensors/0",
+          "seed": 187902,
+          "reduction": 0.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/sensors/1",
+          "seed": 187900,
+          "reduction": 0.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/sensors/1",
+          "seed": 187901,
+          "reduction": 0.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/sensors/1",
+          "seed": 187902,
+          "reduction": 0.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/localization/0",
+          "seed": 187900,
+          "reduction": 0.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/localization/0",
+          "seed": 187901,
+          "reduction": 0.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/localization/0",
+          "seed": 187902,
+          "reduction": 0.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/localization/1",
+          "seed": 187900,
+          "reduction": 0.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/localization/1",
+          "seed": 187901,
+          "reduction": 0.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/localization/1",
+          "seed": 187902,
+          "reduction": 0.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        }
+      ]
+    },
+    "navlab_no_diagnosis": {
+      "mean_reduction": 37.14587100625,
+      "wins": 15,
+      "ties": 9,
+      "losses": 0,
+      "task_cluster_95_interval": [
+        4.831711343749995,
+        86.97009940625
+      ],
+      "no_safety_regression": true,
+      "no_failure_regression": true,
+      "pairs": [
+        {
+          "task_id": "target/delivery/0",
+          "seed": 187900,
+          "reduction": 35.6242471,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/delivery/0",
+          "seed": 187901,
+          "reduction": 35.6242471,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/delivery/0",
+          "seed": 187902,
+          "reduction": 35.6242471,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/delivery/1",
+          "seed": 187900,
+          "reduction": 0.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/delivery/1",
+          "seed": 187901,
+          "reduction": 0.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/delivery/1",
+          "seed": 187902,
+          "reduction": 0.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/detour/0",
+          "seed": 187900,
+          "reduction": 1.0098145499999873,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/detour/0",
+          "seed": 187901,
+          "reduction": 1.0098145499999873,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/detour/0",
+          "seed": 187902,
+          "reduction": 1.0098145499999873,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/detour/1",
+          "seed": 187900,
+          "reduction": 4.396896149999996,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/detour/1",
+          "seed": 187901,
+          "reduction": 4.396896149999996,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/detour/1",
+          "seed": 187902,
+          "reduction": 4.396896149999996,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/sensors/0",
+          "seed": 187900,
+          "reduction": 0.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/sensors/0",
+          "seed": 187901,
+          "reduction": 0.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/sensors/0",
+          "seed": 187902,
+          "reduction": 0.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/sensors/1",
+          "seed": 187900,
+          "reduction": 55.145555849999994,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/sensors/1",
+          "seed": 187901,
+          "reduction": 55.145555849999994,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/sensors/1",
+          "seed": 187902,
+          "reduction": 55.145555849999994,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/localization/0",
+          "seed": 187900,
+          "reduction": 200.99045440000003,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/localization/0",
+          "seed": 187901,
+          "reduction": 200.99045440000003,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/localization/0",
+          "seed": 187902,
+          "reduction": 200.99045440000003,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/localization/1",
+          "seed": 187900,
+          "reduction": 0.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/localization/1",
+          "seed": 187901,
+          "reduction": 0.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        },
+        {
+          "task_id": "target/localization/1",
+          "seed": 187902,
+          "reduction": 0.0,
+          "no_safety_regression": true,
+          "no_failure_regression": true
+        }
+      ]
+    }
+  },
+  "promotion": {
+    "promoted": true,
+    "active_method": "navlab_agent",
+    "rule": "Zero unsafe/misses and positive lower task-cluster interval against global search, learned search AND diagnostic ablation",
+    "note": "Finite benchmark gate; no claim of open-world validity."
+  }
+}

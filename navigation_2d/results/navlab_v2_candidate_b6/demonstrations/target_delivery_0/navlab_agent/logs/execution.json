@@ -1,0 +1,96 @@
+[
+  {
+    "step": 0,
+    "event": "reset",
+    "position": [
+      10,
+      5
+    ]
+  },
+  {
+    "step": 0,
+    "event": "mission_route_diagnostic",
+    "candidates": [
+      {
+        "object_id": "item_0",
+        "incoming": 4.82842712474619,
+        "outgoing": 5.656854249492381,
+        "delta": -0.8284271247461907
+      }
+    ],
+    "estimated_savings_m": 0.0,
+    "scope": "Public estimated map and hints; all planner expansions charged."
+  },
+  {
+    "step": 0,
+    "event": "task_order",
+    "object_id": "item_0",
+    "strategy": "nearest"
+  },
+  {
+    "step": 3,
+    "event": "navigation_arrived",
+    "goal": [
+      6,
+      3
+    ]
+  },
+  {
+    "step": 3,
+    "event": "identified",
+    "object_id": "item_0",
+    "category": "box",
+    "rgb": [
+      201,
+      109,
+      54
+    ],
+    "position": [
+      6,
+      3
+    ]
+  },
+  {
+    "step": 3,
+    "event": "manipulation",
+    "action": "pick",
+    "object_id": "item_0",
+    "position": [
+      6,
+      3
+    ],
+    "success": true
+  },
+  {
+    "step": 7,
+    "event": "navigation_arrived",
+    "goal": [
+      10,
+      7
+    ]
+  },
+  {
+    "step": 7,
+    "event": "manipulation",
+    "action": "place",
+    "object_id": "item_0",
+    "position": [
+      10,
+      7
+    ],
+    "success": true
+  },
+  {
+    "step": 8,
+    "event": "navigation_arrived",
+    "goal": [
+      10,
+      5
+    ]
+  },
+  {
+    "step": 8,
+    "event": "task_finished",
+    "success": true
+  }
+]

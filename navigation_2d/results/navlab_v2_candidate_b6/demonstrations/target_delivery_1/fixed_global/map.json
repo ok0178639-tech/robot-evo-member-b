@@ -1,0 +1,77 @@
+{
+  "task_id": "target/delivery/1/test/0",
+  "seed": 146301500,
+  "planner": "astar",
+  "map": [
+    "###############",
+    "#.............#",
+    "#....#........#",
+    "#....#........#",
+    "#..#.#........#",
+    "#.#..#........#",
+    "#....#........#",
+    "#..#..........#",
+    "###############"
+  ],
+  "start": [
+    12,
+    7
+  ],
+  "destination": [
+    6,
+    3
+  ],
+  "objects": [
+    {
+      "id": "item_0",
+      "category": "box",
+      "position": [
+        11,
+        4
+      ]
+    },
+    {
+      "id": "item_1",
+      "category": "bottle",
+      "position": [
+        1,
+        6
+      ]
+    },
+    {
+      "id": "item_2",
+      "category": "tool",
+      "position": [
+        6,
+        1
+      ]
+    }
+  ],
+  "faults": [],
+  "work_areas": {
+    "drop_station": [
+      [
+        6,
+        3
+      ]
+    ]
+  },
+  "robot": {
+    "name": "B-01",
+    "radius_m": 0.22
+  },
+  "scan_directions": 8,
+  "max_navigation_steps": 250,
+  "order": "nearest",
+  "grasp_failures": 3,
+  "localization_mode": "global_scan",
+  "occupancy_lookahead": 1,
+  "route_cache_size": 0,
+  "lidar_resume_frames": 1,
+  "costmap_clear_votes": 1,
+  "grasp_retry_limit": 3,
+  "scan_confirmation_budget": 6,
+  "mission_ordering": false,
+  "connectivity": 4,
+  "shortcut_paths": false
+}

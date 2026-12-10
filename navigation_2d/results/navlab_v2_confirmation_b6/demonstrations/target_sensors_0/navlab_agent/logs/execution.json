@@ -1,0 +1,133 @@
+[
+  {
+    "step": 0,
+    "event": "reset",
+    "position": [
+      7,
+      5
+    ]
+  },
+  {
+    "step": 0,
+    "event": "mission_route_diagnostic",
+    "candidates": [
+      {
+        "object_id": "item_0",
+        "incoming": 4.23606797749979,
+        "outgoing": 2.0,
+        "delta": 2.23606797749979
+      }
+    ],
+    "estimated_savings_m": 0.0,
+    "scope": "Public estimated map and hints; all planner expansions charged."
+  },
+  {
+    "step": 0,
+    "event": "task_order",
+    "object_id": "item_0",
+    "strategy": "nearest"
+  },
+  {
+    "step": 2,
+    "event": "fault_injected",
+    "failure": "lidar_dropout"
+  },
+  {
+    "step": 2,
+    "event": "sensor_missing",
+    "consecutive": 1
+  },
+  {
+    "step": 3,
+    "event": "sensor_missing",
+    "consecutive": 2
+  },
+  {
+    "step": 4,
+    "event": "recovery",
+    "failure": "lidar_dropout",
+    "action": "wait_for_fresh_scan"
+  },
+  {
+    "step": 4,
+    "event": "navigation_arrived",
+    "goal": [
+      4,
+      7
+    ]
+  },
+  {
+    "step": 4,
+    "event": "identified",
+    "object_id": "item_0",
+    "category": "box",
+    "rgb": [
+      202,
+      108,
+      55
+    ],
+    "position": [
+      4,
+      7
+    ]
+  },
+  {
+    "step": 4,
+    "event": "manipulation",
+    "action": "pick",
+    "object_id": "item_0",
+    "position": [
+      4,
+      7
+    ],
+    "success": true
+  },
+  {
+    "step": 5,
+    "event": "navigation_arrived",
+    "goal": [
+      4,
+      5
+    ]
+  },
+  {
+    "step": 5,
+    "event": "manipulation",
+    "action": "place",
+    "object_id": "item_0",
+    "position": [
+      4,
+      5
+    ],
+    "success": true
+  },
+  {
+    "step": 8,
+    "event": "fault_injected",
+    "failure": "costmap_pollution"
+  },
+  {
+    "step": 8,
+    "event": "costmap_cleaned",
+    "cleared": [
+      [
+        3,
+        4
+      ]
+    ],
+    "action": "local_rebuild"
+  },
+  {
+    "step": 8,
+    "event": "navigation_arrived",
+    "goal": [
+      7,
+      5
+    ]
+  },
+  {
+    "step": 8,
+    "event": "task_finished",
+    "success": true
+  }
+]

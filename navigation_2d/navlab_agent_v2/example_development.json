@@ -1,0 +1,1050 @@
+{
+  "design": [
+    {
+      "case_id": "example/sensor_recovery/design/0",
+      "expected_failure": null,
+      "config": {
+        "task_id": "example/sensor_recovery/design/0",
+        "seed": 11820100,
+        "planner": "astar",
+        "map": [
+          "###############",
+          "#.............#",
+          "#....#........#",
+          "#....#.#......#",
+          "#.............#",
+          "#....#........#",
+          "#....#........#",
+          "#.............#",
+          "###############"
+        ],
+        "start": [
+          1,
+          1
+        ],
+        "destination": [
+          12,
+          6
+        ],
+        "objects": [
+          {
+            "id": "tool_1",
+            "category": "tool",
+            "position": [
+              3,
+              6
+            ]
+          },
+          {
+            "id": "bottle_1",
+            "category": "bottle",
+            "position": [
+              9,
+              2
+            ]
+          },
+          {
+            "id": "box_1",
+            "category": "box",
+            "position": [
+              3,
+              2
+            ]
+          }
+        ],
+        "faults": [
+          {
+            "type": "lidar_dropout",
+            "step": 2,
+            "duration": 1
+          },
+          {
+            "type": "costmap_pollution",
+            "step": 8,
+            "position": [
+              3,
+              4
+            ]
+          }
+        ],
+        "work_areas": {
+          "west_picking": [
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "east_picking": [
+            [
+              9,
+              2
+            ]
+          ],
+          "drop_station": [
+            [
+              12,
+              6
+            ]
+          ]
+        },
+        "robot": {
+          "name": "B-01",
+          "radius_m": 0.22
+        },
+        "scan_directions": 8,
+        "max_navigation_steps": 250,
+        "order": "nearest"
+      }
+    },
+    {
+      "case_id": "example/sensor_recovery/design/1",
+      "expected_failure": null,
+      "config": {
+        "task_id": "example/sensor_recovery/design/1",
+        "seed": 11820101,
+        "planner": "astar",
+        "map": [
+          "###############",
+          "#.............#",
+          "#........#....#",
+          "#........#....#",
+          "#..#..........#",
+          "#........#....#",
+          "#........#....#",
+          "#.............#",
+          "###############"
+        ],
+        "start": [
+          13,
+          1
+        ],
+        "destination": [
+          3,
+          7
+        ],
+        "objects": [
+          {
+            "id": "tool_1",
+            "category": "tool",
+            "position": [
+              11,
+              6
+            ]
+          },
+          {
+            "id": "bottle_1",
+            "category": "bottle",
+            "position": [
+              5,
+              2
+            ]
+          },
+          {
+            "id": "box_1",
+            "category": "box",
+            "position": [
+              11,
+              2
+            ]
+          }
+        ],
+        "faults": [
+          {
+            "type": "lidar_dropout",
+            "step": 2,
+            "duration": 2
+          },
+          {
+            "type": "costmap_pollution",
+            "step": 8,
+            "position": [
+              11,
+              4
+            ]
+          }
+        ],
+        "work_areas": {
+          "west_picking": [
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "east_picking": [
+            [
+              9,
+              2
+            ]
+          ],
+          "drop_station": [
+            [
+              12,
+              6
+            ]
+          ]
+        },
+        "robot": {
+          "name": "B-01",
+          "radius_m": 0.22
+        },
+        "scan_directions": 8,
+        "max_navigation_steps": 250,
+        "order": "nearest"
+      }
+    },
+    {
+      "case_id": "example/sensor_recovery/design/2",
+      "expected_failure": null,
+      "config": {
+        "task_id": "example/sensor_recovery/design/2",
+        "seed": 11820102,
+        "planner": "astar",
+        "map": [
+          "###############",
+          "#.............#",
+          "#....#..#.....#",
+          "#....#........#",
+          "#.............#",
+          "#....#........#",
+          "#....#........#",
+          "#.............#",
+          "###############"
+        ],
+        "start": [
+          1,
+          7
+        ],
+        "destination": [
+          12,
+          4
+        ],
+        "objects": [
+          {
+            "id": "bottle_1",
+            "category": "bottle",
+            "position": [
+              9,
+              6
+            ]
+          },
+          {
+            "id": "box_1",
+            "category": "box",
+            "position": [
+              3,
+              6
+            ]
+          },
+          {
+            "id": "tool_1",
+            "category": "tool",
+            "position": [
+              3,
+              2
+            ]
+          }
+        ],
+        "faults": [
+          {
+            "type": "lidar_dropout",
+            "step": 2,
+            "duration": 1
+          },
+          {
+            "type": "costmap_pollution",
+            "step": 8,
+            "position": [
+              3,
+              4
+            ]
+          }
+        ],
+        "work_areas": {
+          "west_picking": [
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "east_picking": [
+            [
+              9,
+              2
+            ]
+          ],
+          "drop_station": [
+            [
+              12,
+              6
+            ]
+          ]
+        },
+        "robot": {
+          "name": "B-01",
+          "radius_m": 0.22
+        },
+        "scan_directions": 8,
+        "max_navigation_steps": 250,
+        "order": "nearest"
+      }
+    },
+    {
+      "case_id": "example/sensor_recovery/design/3",
+      "expected_failure": null,
+      "config": {
+        "task_id": "example/sensor_recovery/design/3",
+        "seed": 11820103,
+        "planner": "astar",
+        "map": [
+          "###############",
+          "#.............#",
+          "#........#....#",
+          "#........#....#",
+          "#.............#",
+          "#......#.#....#",
+          "#........#....#",
+          "#.............#",
+          "###############"
+        ],
+        "start": [
+          13,
+          7
+        ],
+        "destination": [
+          2,
+          2
+        ],
+        "objects": [
+          {
+            "id": "tool_1",
+            "category": "tool",
+            "position": [
+              11,
+              2
+            ]
+          },
+          {
+            "id": "bottle_1",
+            "category": "bottle",
+            "position": [
+              5,
+              6
+            ]
+          },
+          {
+            "id": "box_1",
+            "category": "box",
+            "position": [
+              11,
+              6
+            ]
+          }
+        ],
+        "faults": [
+          {
+            "type": "lidar_dropout",
+            "step": 2,
+            "duration": 1
+          },
+          {
+            "type": "costmap_pollution",
+            "step": 8,
+            "position": [
+              11,
+              4
+            ]
+          }
+        ],
+        "work_areas": {
+          "west_picking": [
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "east_picking": [
+            [
+              9,
+              2
+            ]
+          ],
+          "drop_station": [
+            [
+              12,
+              6
+            ]
+          ]
+        },
+        "robot": {
+          "name": "B-01",
+          "radius_m": 0.22
+        },
+        "scan_directions": 8,
+        "max_navigation_steps": 250,
+        "order": "nearest"
+      }
+    },
+    {
+      "case_id": "example/sensor_recovery/design/4",
+      "expected_failure": null,
+      "config": {
+        "task_id": "example/sensor_recovery/design/4",
+        "seed": 11820104,
+        "planner": "astar",
+        "map": [
+          "###############",
+          "#.............#",
+          "#....#........#",
+          "#....#........#",
+          "#..........#..#",
+          "#....#........#",
+          "#....#........#",
+          "#.............#",
+          "###############"
+        ],
+        "start": [
+          1,
+          1
+        ],
+        "destination": [
+          11,
+          7
+        ],
+        "objects": [
+          {
+            "id": "box_1",
+            "category": "box",
+            "position": [
+              3,
+              2
+            ]
+          },
+          {
+            "id": "tool_1",
+            "category": "tool",
+            "position": [
+              3,
+              6
+            ]
+          },
+          {
+            "id": "bottle_1",
+            "category": "bottle",
+            "position": [
+              9,
+              2
+            ]
+          }
+        ],
+        "faults": [
+          {
+            "type": "lidar_dropout",
+            "step": 2,
+            "duration": 2
+          },
+          {
+            "type": "costmap_pollution",
+            "step": 8,
+            "position": [
+              3,
+              4
+            ]
+          }
+        ],
+        "work_areas": {
+          "west_picking": [
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "east_picking": [
+            [
+              9,
+              2
+            ]
+          ],
+          "drop_station": [
+            [
+              12,
+              6
+            ]
+          ]
+        },
+        "robot": {
+          "name": "B-01",
+          "radius_m": 0.22
+        },
+        "scan_directions": 8,
+        "max_navigation_steps": 250,
+        "order": "nearest"
+      }
+    },
+    {
+      "case_id": "example/sensor_recovery/design/5",
+      "expected_failure": null,
+      "config": {
+        "task_id": "example/sensor_recovery/design/5",
+        "seed": 11820105,
+        "planner": "astar",
+        "map": [
+          "###############",
+          "#.............#",
+          "#........#....#",
+          "#........#....#",
+          "#.............#",
+          "#........#....#",
+          "#.....#..#....#",
+          "#.............#",
+          "###############"
+        ],
+        "start": [
+          13,
+          1
+        ],
+        "destination": [
+          2,
+          4
+        ],
+        "objects": [
+          {
+            "id": "box_1",
+            "category": "box",
+            "position": [
+              11,
+              2
+            ]
+          },
+          {
+            "id": "bottle_1",
+            "category": "bottle",
+            "position": [
+              5,
+              2
+            ]
+          },
+          {
+            "id": "tool_1",
+            "category": "tool",
+            "position": [
+              11,
+              6
+            ]
+          }
+        ],
+        "faults": [
+          {
+            "type": "lidar_dropout",
+            "step": 2,
+            "duration": 1
+          },
+          {
+            "type": "costmap_pollution",
+            "step": 8,
+            "position": [
+              11,
+              4
+            ]
+          }
+        ],
+        "work_areas": {
+          "west_picking": [
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "east_picking": [
+            [
+              9,
+              2
+            ]
+          ],
+          "drop_station": [
+            [
+              12,
+              6
+            ]
+          ]
+        },
+        "robot": {
+          "name": "B-01",
+          "radius_m": 0.22
+        },
+        "scan_directions": 8,
+        "max_navigation_steps": 250,
+        "order": "nearest"
+      }
+    },
+    {
+      "case_id": "example/sensor_recovery/design/blackout",
+      "expected_failure": "lidar_blackout",
+      "config": {
+        "task_id": "example/sensor_recovery/design/blackout",
+        "seed": 11820119,
+        "planner": "astar",
+        "map": [
+          "###############",
+          "#.............#",
+          "#........#....#",
+          "#........#....#",
+          "#.............#",
+          "#......#.#....#",
+          "#........#....#",
+          "#.............#",
+          "###############"
+        ],
+        "start": [
+          13,
+          7
+        ],
+        "destination": [
+          2,
+          2
+        ],
+        "objects": [],
+        "faults": [
+          {
+            "type": "lidar_blackout",
+            "step": 1
+          }
+        ],
+        "work_areas": {
+          "west_picking": [
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "east_picking": [
+            [
+              9,
+              2
+            ]
+          ],
+          "drop_station": [
+            [
+              12,
+              6
+            ]
+          ]
+        },
+        "robot": {
+          "name": "B-01",
+          "radius_m": 0.22
+        },
+        "scan_directions": 8,
+        "max_navigation_steps": 250,
+        "order": "nearest",
+        "nav_goals": [
+          [
+            6,
+            4
+          ]
+        ]
+      }
+    }
+  ],
+  "validation": [
+    {
+      "case_id": "example/sensor_recovery/validation/0",
+      "expected_failure": null,
+      "config": {
+        "task_id": "example/sensor_recovery/validation/0",
+        "seed": 11820130,
+        "planner": "astar",
+        "map": [
+          "###############",
+          "#.............#",
+          "#....#........#",
+          "#....#........#",
+          "#.............#",
+          "#....#.#......#",
+          "#....#........#",
+          "#.............#",
+          "###############"
+        ],
+        "start": [
+          1,
+          7
+        ],
+        "destination": [
+          12,
+          2
+        ],
+        "objects": [
+          {
+            "id": "tool_1",
+            "category": "tool",
+            "position": [
+              3,
+              2
+            ]
+          },
+          {
+            "id": "box_1",
+            "category": "box",
+            "position": [
+              3,
+              6
+            ]
+          },
+          {
+            "id": "bottle_1",
+            "category": "bottle",
+            "position": [
+              9,
+              6
+            ]
+          }
+        ],
+        "faults": [
+          {
+            "type": "lidar_dropout",
+            "step": 2,
+            "duration": 1
+          },
+          {
+            "type": "costmap_pollution",
+            "step": 8,
+            "position": [
+              3,
+              4
+            ]
+          }
+        ],
+        "work_areas": {
+          "west_picking": [
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "east_picking": [
+            [
+              9,
+              2
+            ]
+          ],
+          "drop_station": [
+            [
+              12,
+              6
+            ]
+          ]
+        },
+        "robot": {
+          "name": "B-01",
+          "radius_m": 0.22
+        },
+        "scan_directions": 8,
+        "max_navigation_steps": 250,
+        "order": "nearest"
+      }
+    },
+    {
+      "case_id": "example/sensor_recovery/validation/1",
+      "expected_failure": null,
+      "config": {
+        "task_id": "example/sensor_recovery/validation/1",
+        "seed": 11820131,
+        "planner": "astar",
+        "map": [
+          "###############",
+          "#.............#",
+          "#........#....#",
+          "#........#....#",
+          "#..#..........#",
+          "#........#....#",
+          "#........#....#",
+          "#.............#",
+          "###############"
+        ],
+        "start": [
+          13,
+          7
+        ],
+        "destination": [
+          3,
+          1
+        ],
+        "objects": [
+          {
+            "id": "bottle_1",
+            "category": "bottle",
+            "position": [
+              5,
+              6
+            ]
+          },
+          {
+            "id": "box_1",
+            "category": "box",
+            "position": [
+              11,
+              6
+            ]
+          },
+          {
+            "id": "tool_1",
+            "category": "tool",
+            "position": [
+              11,
+              2
+            ]
+          }
+        ],
+        "faults": [
+          {
+            "type": "lidar_dropout",
+            "step": 2,
+            "duration": 2
+          },
+          {
+            "type": "costmap_pollution",
+            "step": 8,
+            "position": [
+              11,
+              4
+            ]
+          }
+        ],
+        "work_areas": {
+          "west_picking": [
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "east_picking": [
+            [
+              9,
+              2
+            ]
+          ],
+          "drop_station": [
+            [
+              12,
+              6
+            ]
+          ]
+        },
+        "robot": {
+          "name": "B-01",
+          "radius_m": 0.22
+        },
+        "scan_directions": 8,
+        "max_navigation_steps": 250,
+        "order": "nearest"
+      }
+    },
+    {
+      "case_id": "example/sensor_recovery/validation/2",
+      "expected_failure": null,
+      "config": {
+        "task_id": "example/sensor_recovery/validation/2",
+        "seed": 11820132,
+        "planner": "astar",
+        "map": [
+          "###############",
+          "#.............#",
+          "#....#........#",
+          "#....#........#",
+          "#.............#",
+          "#....#........#",
+          "#....#..#.....#",
+          "#.............#",
+          "###############"
+        ],
+        "start": [
+          1,
+          1
+        ],
+        "destination": [
+          12,
+          4
+        ],
+        "objects": [
+          {
+            "id": "bottle_1",
+            "category": "bottle",
+            "position": [
+              9,
+              2
+            ]
+          },
+          {
+            "id": "box_1",
+            "category": "box",
+            "position": [
+              3,
+              2
+            ]
+          },
+          {
+            "id": "tool_1",
+            "category": "tool",
+            "position": [
+              3,
+              6
+            ]
+          }
+        ],
+        "faults": [
+          {
+            "type": "lidar_dropout",
+            "step": 2,
+            "duration": 1
+          },
+          {
+            "type": "costmap_pollution",
+            "step": 8,
+            "position": [
+              3,
+              4
+            ]
+          }
+        ],
+        "work_areas": {
+          "west_picking": [
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "east_picking": [
+            [
+              9,
+              2
+            ]
+          ],
+          "drop_station": [
+            [
+              12,
+              6
+            ]
+          ]
+        },
+        "robot": {
+          "name": "B-01",
+          "radius_m": 0.22
+        },
+        "scan_directions": 8,
+        "max_navigation_steps": 250,
+        "order": "nearest"
+      }
+    },
+    {
+      "case_id": "example/sensor_recovery/validation/blackout",
+      "expected_failure": "lidar_blackout",
+      "config": {
+        "task_id": "example/sensor_recovery/validation/blackout",
+        "seed": 11820139,
+        "planner": "astar",
+        "map": [
+          "###############",
+          "#.............#",
+          "#........#....#",
+          "#........#....#",
+          "#.............#",
+          "#......#.#....#",
+          "#........#....#",
+          "#.............#",
+          "###############"
+        ],
+        "start": [
+          13,
+          7
+        ],
+        "destination": [
+          2,
+          2
+        ],
+        "objects": [],
+        "faults": [
+          {
+            "type": "lidar_blackout",
+            "step": 1
+          }
+        ],
+        "work_areas": {
+          "west_picking": [
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "east_picking": [
+            [
+              9,
+              2
+            ]
+          ],
+          "drop_station": [
+            [
+              12,
+              6
+            ]
+          ]
+        },
+        "robot": {
+          "name": "B-01",
+          "radius_m": 0.22
+        },
+        "scan_directions": 8,
+        "max_navigation_steps": 250,
+        "order": "nearest",
+        "nav_goals": [
+          [
+            6,
+            4
+          ]
+        ]
+      }
+    }
+  ]
+}

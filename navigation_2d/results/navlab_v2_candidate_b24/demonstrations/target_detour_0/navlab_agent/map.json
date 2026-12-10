@@ -1,0 +1,102 @@
+{
+  "task_id": "target/detour/0/test/0",
+  "seed": 146310500,
+  "planner": "astar",
+  "map": [
+    "###############",
+    "#.............#",
+    "#....#.......##",
+    "#.#..#........#",
+    "#.............#",
+    "#.#..#........#",
+    "#....#........#",
+    "#.......#.....#",
+    "###############"
+  ],
+  "start": [
+    8,
+    4
+  ],
+  "destination": [
+    3,
+    2
+  ],
+  "objects": [
+    {
+      "id": "item_0",
+      "category": "box",
+      "position": [
+        10,
+        1
+      ]
+    },
+    {
+      "id": "item_1",
+      "category": "bottle",
+      "position": [
+        7,
+        1
+      ]
+    },
+    {
+      "id": "item_2",
+      "category": "tool",
+      "position": [
+        2,
+        1
+      ]
+    },
+    {
+      "id": "item_3",
+      "category": "box",
+      "position": [
+        3,
+        1
+      ]
+    },
+    {
+      "id": "item_4",
+      "category": "bottle",
+      "position": [
+        2,
+        2
+      ]
+    }
+  ],
+  "faults": [
+    {
+      "type": "path_blocked",
+      "step": 1,
+      "position": [
+        1,
+        2
+      ]
+    }
+  ],
+  "work_areas": {
+    "drop_station": [
+      [
+        3,
+        2
+      ]
+    ]
+  },
+  "robot": {
+    "name": "B-01",
+    "radius_m": 0.22
+  },
+  "scan_directions": 8,
+  "max_navigation_steps": 250,
+  "order": "nearest",
+  "grasp_failures": 3,
+  "localization_mode": "global_scan",
+  "occupancy_lookahead": 1,
+  "route_cache_size": 0,
+  "lidar_resume_frames": 1,
+  "costmap_clear_votes": 1,
+  "grasp_retry_limit": 4,
+  "scan_confirmation_budget": 6,
+  "mission_ordering": false,
+  "connectivity": 8,
+  "shortcut_paths": true
+}

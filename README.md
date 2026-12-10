@@ -13,7 +13,21 @@
 
 核心仿真、适配器与自动评测使用 Python 标准库，不依赖 ROS 或 Gazebo。视觉、抓取与碰撞的含义以随包二维模型为准。
 
-## 新增：Stella NavLab 实验研究 Agent
+## 当前发布：NavLab v2（6动作配置）
+
+修复诊断成本量纲、跨策略状态错误复用和无效实验记分，并增加所有对照均可选择的整趟搬运顺序与观测/里程计融合策略。固定6、12、24动作预算后，6动作配置通过候选筛选和另一批新场景独立确认；原门槛不变，并额外通过“优于关闭诊断”检查。
+
+独立确认中，相对关闭诊断的综合成本降低约 **31.2%**，双方最终均无不安全案例或任务契约失败，配对区间下界大于零。92项测试通过，旧场景96次测试无不安全或失败。**只发布6动作配置**，12与24动作配置未过严格门槛；不宣称所有模块、预算或真实机器人都有收益。
+
+[v2设计与边界](NAVLAB_V2.md) · [完整结果与独立确认](NAVLAB_V2_RESULTS.md)
+
+```bash
+python tools/run_navlab_release.py --check
+python tools/run_navlab_release.py --task navigation_2d/navlab_agent_v2/example_development.json --out navigation_2d/results/my_released_research
+python -m navigation_2d.navlab_agent_v2 audit-research navigation_2d/results/my_released_research
+```
+
+## 首版：Stella NavLab 实验研究 Agent（历史结果）
 
 在反馈搜索器之上增加问题诊断、假设管理、实验选择和跨任务经验复用。Agent 根据实际仿真观测安排下一项实验：先运行诊断小试，再补齐开发场景覆盖，最后通过独立开发验证才接受策略。正负经验均保存，未完成验证的候选不能替换当前策略。
 

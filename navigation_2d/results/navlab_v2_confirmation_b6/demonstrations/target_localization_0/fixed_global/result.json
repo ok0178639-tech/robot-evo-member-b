@@ -1,0 +1,45 @@
+{
+  "task_id": "target/localization/0/test/0",
+  "status": "success",
+  "failure_type": null,
+  "recovery_action": "scan_match_relocalization",
+  "risk_score": 0.667,
+  "metrics": {
+    "success": true,
+    "simulation_steps": 62,
+    "planner_calls": 51,
+    "expanded_nodes": 246,
+    "collision_count": 0,
+    "replan_count": 1,
+    "recovery_count": 4,
+    "motion_steps": 61,
+    "path_length_cells": 69.284271,
+    "min_wall_distance_cells": 1,
+    "min_obstacle_clearance_m": 0.28,
+    "relocations": [
+      {
+        "step": 2,
+        "cause": "kidnap",
+        "before_m": 2.23606797749979,
+        "after_m": 0.0
+      }
+    ],
+    "duration_sec": 62.0,
+    "path_length_m": 69.284271,
+    "final_position_error_m": 0.0,
+    "final_position_error_cells": 0.0,
+    "mission_opportunity_m": 1.414213562373094,
+    "mission_size": 0.8333333333333334,
+    "station_separation": 0.33333333333333337
+  },
+  "evidence": [
+    "map.json",
+    "observations.json",
+    "trajectory/base_path.csv",
+    "trajectory/manipulation.json",
+    "logs/execution.json",
+    "trajectory/overview.svg",
+    "trajectory/replay.html",
+    "trajectory/timeline.json"
+  ]
+}

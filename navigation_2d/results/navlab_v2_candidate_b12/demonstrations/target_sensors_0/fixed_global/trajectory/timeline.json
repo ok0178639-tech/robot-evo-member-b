@@ -1,0 +1,1095 @@
+[
+  {
+    "step": 0,
+    "label": "reset",
+    "details": {
+      "step": 0,
+      "event": "reset",
+      "position": [
+        13,
+        1
+      ]
+    },
+    "pos": [
+      13,
+      1
+    ],
+    "estimate": [
+      13,
+      1
+    ],
+    "heading": [
+      1,
+      0
+    ],
+    "items": [
+      {
+        "id": "item_0",
+        "category": "box",
+        "position": [
+          13,
+          7
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [],
+    "gap": 0.28
+  },
+  {
+    "step": 0,
+    "label": "mission_route_diagnostic",
+    "details": {
+      "step": 0,
+      "event": "mission_route_diagnostic",
+      "candidates": [
+        {
+          "object_id": "item_0",
+          "incoming": 6.0,
+          "outgoing": 6.82842712474619,
+          "delta": -0.8284271247461898
+        }
+      ],
+      "estimated_savings_m": 0.0,
+      "scope": "Public estimated map and hints; all planner expansions charged."
+    },
+    "pos": [
+      13,
+      1
+    ],
+    "estimate": [
+      13,
+      1
+    ],
+    "heading": [
+      1,
+      0
+    ],
+    "items": [
+      {
+        "id": "item_0",
+        "category": "box",
+        "position": [
+          13,
+          7
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [],
+    "gap": 0.28
+  },
+  {
+    "step": 0,
+    "label": "task_order",
+    "details": {
+      "step": 0,
+      "event": "task_order",
+      "object_id": "item_0",
+      "strategy": "route_cost"
+    },
+    "pos": [
+      13,
+      1
+    ],
+    "estimate": [
+      13,
+      1
+    ],
+    "heading": [
+      1,
+      0
+    ],
+    "items": [
+      {
+        "id": "item_0",
+        "category": "box",
+        "position": [
+          13,
+          7
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [],
+    "gap": 0.28
+  },
+  {
+    "step": 1,
+    "label": "move",
+    "details": {},
+    "pos": [
+      13,
+      3
+    ],
+    "estimate": [
+      13,
+      3
+    ],
+    "heading": [
+      0,
+      2
+    ],
+    "items": [
+      {
+        "id": "item_0",
+        "category": "box",
+        "position": [
+          13,
+          7
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        13,
+        3
+      ],
+      [
+        13,
+        5
+      ],
+      [
+        13,
+        7
+      ]
+    ],
+    "gap": 0.28
+  },
+  {
+    "step": 2,
+    "label": "fault_injected",
+    "details": {
+      "step": 2,
+      "event": "fault_injected",
+      "failure": "lidar_dropout"
+    },
+    "pos": [
+      13,
+      3
+    ],
+    "estimate": [
+      13,
+      3
+    ],
+    "heading": [
+      0,
+      2
+    ],
+    "items": [
+      {
+        "id": "item_0",
+        "category": "box",
+        "position": [
+          13,
+          7
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        13,
+        3
+      ],
+      [
+        13,
+        5
+      ],
+      [
+        13,
+        7
+      ]
+    ],
+    "gap": 0.28
+  },
+  {
+    "step": 2,
+    "label": "sensor_missing",
+    "details": {
+      "step": 2,
+      "event": "sensor_missing",
+      "consecutive": 1
+    },
+    "pos": [
+      13,
+      3
+    ],
+    "estimate": [
+      13,
+      3
+    ],
+    "heading": [
+      0,
+      2
+    ],
+    "items": [
+      {
+        "id": "item_0",
+        "category": "box",
+        "position": [
+          13,
+          7
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        13,
+        3
+      ],
+      [
+        13,
+        5
+      ],
+      [
+        13,
+        7
+      ]
+    ],
+    "gap": 0.28
+  },
+  {
+    "step": 3,
+    "label": "sensor_missing",
+    "details": {
+      "step": 3,
+      "event": "sensor_missing",
+      "consecutive": 2
+    },
+    "pos": [
+      13,
+      3
+    ],
+    "estimate": [
+      13,
+      3
+    ],
+    "heading": [
+      0,
+      2
+    ],
+    "items": [
+      {
+        "id": "item_0",
+        "category": "box",
+        "position": [
+          13,
+          7
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        13,
+        3
+      ],
+      [
+        13,
+        5
+      ],
+      [
+        13,
+        7
+      ]
+    ],
+    "gap": 0.28
+  },
+  {
+    "step": 4,
+    "label": "recovery",
+    "details": {
+      "step": 4,
+      "event": "recovery",
+      "failure": "lidar_dropout",
+      "action": "wait_for_fresh_scan"
+    },
+    "pos": [
+      13,
+      3
+    ],
+    "estimate": [
+      13,
+      3
+    ],
+    "heading": [
+      0,
+      2
+    ],
+    "items": [
+      {
+        "id": "item_0",
+        "category": "box",
+        "position": [
+          13,
+          7
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        13,
+        3
+      ],
+      [
+        13,
+        5
+      ],
+      [
+        13,
+        7
+      ]
+    ],
+    "gap": 0.28
+  },
+  {
+    "step": 4,
+    "label": "move",
+    "details": {},
+    "pos": [
+      13,
+      5
+    ],
+    "estimate": [
+      13,
+      5
+    ],
+    "heading": [
+      0,
+      2
+    ],
+    "items": [
+      {
+        "id": "item_0",
+        "category": "box",
+        "position": [
+          13,
+          7
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        13,
+        5
+      ],
+      [
+        13,
+        7
+      ]
+    ],
+    "gap": 0.28
+  },
+  {
+    "step": 5,
+    "label": "move",
+    "details": {},
+    "pos": [
+      13,
+      7
+    ],
+    "estimate": [
+      13,
+      7
+    ],
+    "heading": [
+      0,
+      2
+    ],
+    "items": [
+      {
+        "id": "item_0",
+        "category": "box",
+        "position": [
+          13,
+          7
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        13,
+        7
+      ]
+    ],
+    "gap": 0.28
+  },
+  {
+    "step": 5,
+    "label": "navigation_arrived",
+    "details": {
+      "step": 5,
+      "event": "navigation_arrived",
+      "goal": [
+        13,
+        7
+      ]
+    },
+    "pos": [
+      13,
+      7
+    ],
+    "estimate": [
+      13,
+      7
+    ],
+    "heading": [
+      0,
+      2
+    ],
+    "items": [
+      {
+        "id": "item_0",
+        "category": "box",
+        "position": [
+          13,
+          7
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [],
+    "gap": 0.28
+  },
+  {
+    "step": 5,
+    "label": "identified",
+    "details": {
+      "step": 5,
+      "event": "identified",
+      "object_id": "item_0",
+      "category": "box",
+      "rgb": [
+        205,
+        113,
+        53
+      ],
+      "position": [
+        13,
+        7
+      ]
+    },
+    "pos": [
+      13,
+      7
+    ],
+    "estimate": [
+      13,
+      7
+    ],
+    "heading": [
+      0,
+      2
+    ],
+    "items": [
+      {
+        "id": "item_0",
+        "category": "box",
+        "position": [
+          13,
+          7
+        ],
+        "state": "available"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [],
+    "gap": 0.28
+  },
+  {
+    "step": 5,
+    "label": "manipulation",
+    "details": {
+      "step": 5,
+      "event": "manipulation",
+      "action": "pick",
+      "object_id": "item_0",
+      "position": [
+        13,
+        7
+      ],
+      "success": true
+    },
+    "pos": [
+      13,
+      7
+    ],
+    "estimate": [
+      13,
+      7
+    ],
+    "heading": [
+      0,
+      2
+    ],
+    "items": [
+      {
+        "id": "item_0",
+        "category": "box",
+        "position": [
+          13,
+          7
+        ],
+        "state": "carried"
+      }
+    ],
+    "carried": "item_0",
+    "blocked": [],
+    "person": null,
+    "plan": [],
+    "gap": 0.28
+  },
+  {
+    "step": 6,
+    "label": "move",
+    "details": {},
+    "pos": [
+      13,
+      5
+    ],
+    "estimate": [
+      13,
+      5
+    ],
+    "heading": [
+      0,
+      -2
+    ],
+    "items": [
+      {
+        "id": "item_0",
+        "category": "box",
+        "position": [
+          13,
+          5
+        ],
+        "state": "carried"
+      }
+    ],
+    "carried": "item_0",
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        13,
+        5
+      ],
+      [
+        11,
+        5
+      ],
+      [
+        10,
+        4
+      ],
+      [
+        9,
+        3
+      ]
+    ],
+    "gap": 0.28
+  },
+  {
+    "step": 7,
+    "label": "move",
+    "details": {},
+    "pos": [
+      11,
+      5
+    ],
+    "estimate": [
+      11,
+      5
+    ],
+    "heading": [
+      -2,
+      0
+    ],
+    "items": [
+      {
+        "id": "item_0",
+        "category": "box",
+        "position": [
+          11,
+          5
+        ],
+        "state": "carried"
+      }
+    ],
+    "carried": "item_0",
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        11,
+        5
+      ],
+      [
+        10,
+        4
+      ],
+      [
+        9,
+        3
+      ]
+    ],
+    "gap": 0.487
+  },
+  {
+    "step": 8,
+    "label": "fault_injected",
+    "details": {
+      "step": 8,
+      "event": "fault_injected",
+      "failure": "costmap_pollution"
+    },
+    "pos": [
+      11,
+      5
+    ],
+    "estimate": [
+      11,
+      5
+    ],
+    "heading": [
+      -2,
+      0
+    ],
+    "items": [
+      {
+        "id": "item_0",
+        "category": "box",
+        "position": [
+          11,
+          5
+        ],
+        "state": "carried"
+      }
+    ],
+    "carried": "item_0",
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        11,
+        5
+      ],
+      [
+        10,
+        4
+      ],
+      [
+        9,
+        3
+      ]
+    ],
+    "gap": 0.487
+  },
+  {
+    "step": 8,
+    "label": "move",
+    "details": {},
+    "pos": [
+      10,
+      4
+    ],
+    "estimate": [
+      10,
+      4
+    ],
+    "heading": [
+      -1,
+      -1
+    ],
+    "items": [
+      {
+        "id": "item_0",
+        "category": "box",
+        "position": [
+          10,
+          4
+        ],
+        "state": "carried"
+      }
+    ],
+    "carried": "item_0",
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        10,
+        4
+      ],
+      [
+        9,
+        3
+      ]
+    ],
+    "gap": 1.901
+  },
+  {
+    "step": 9,
+    "label": "move",
+    "details": {},
+    "pos": [
+      9,
+      3
+    ],
+    "estimate": [
+      9,
+      3
+    ],
+    "heading": [
+      -1,
+      -1
+    ],
+    "items": [
+      {
+        "id": "item_0",
+        "category": "box",
+        "position": [
+          9,
+          3
+        ],
+        "state": "carried"
+      }
+    ],
+    "carried": "item_0",
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        9,
+        3
+      ]
+    ],
+    "gap": 2.28
+  },
+  {
+    "step": 9,
+    "label": "navigation_arrived",
+    "details": {
+      "step": 9,
+      "event": "navigation_arrived",
+      "goal": [
+        9,
+        3
+      ]
+    },
+    "pos": [
+      9,
+      3
+    ],
+    "estimate": [
+      9,
+      3
+    ],
+    "heading": [
+      -1,
+      -1
+    ],
+    "items": [
+      {
+        "id": "item_0",
+        "category": "box",
+        "position": [
+          9,
+          3
+        ],
+        "state": "carried"
+      }
+    ],
+    "carried": "item_0",
+    "blocked": [],
+    "person": null,
+    "plan": [],
+    "gap": 2.28
+  },
+  {
+    "step": 9,
+    "label": "manipulation",
+    "details": {
+      "step": 9,
+      "event": "manipulation",
+      "action": "place",
+      "object_id": "item_0",
+      "position": [
+        9,
+        3
+      ],
+      "success": true
+    },
+    "pos": [
+      9,
+      3
+    ],
+    "estimate": [
+      9,
+      3
+    ],
+    "heading": [
+      -1,
+      -1
+    ],
+    "items": [
+      {
+        "id": "item_0",
+        "category": "box",
+        "position": [
+          9,
+          3
+        ],
+        "state": "placed"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [],
+    "gap": 2.28
+  },
+  {
+    "step": 10,
+    "label": "move",
+    "details": {},
+    "pos": [
+      11,
+      3
+    ],
+    "estimate": [
+      11,
+      3
+    ],
+    "heading": [
+      2,
+      0
+    ],
+    "items": [
+      {
+        "id": "item_0",
+        "category": "box",
+        "position": [
+          9,
+          3
+        ],
+        "state": "placed"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        11,
+        3
+      ],
+      [
+        12,
+        2
+      ],
+      [
+        13,
+        1
+      ]
+    ],
+    "gap": 2.28
+  },
+  {
+    "step": 11,
+    "label": "move",
+    "details": {},
+    "pos": [
+      12,
+      2
+    ],
+    "estimate": [
+      12,
+      2
+    ],
+    "heading": [
+      1,
+      -1
+    ],
+    "items": [
+      {
+        "id": "item_0",
+        "category": "box",
+        "position": [
+          9,
+          3
+        ],
+        "state": "placed"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        12,
+        2
+      ],
+      [
+        13,
+        1
+      ]
+    ],
+    "gap": 1.28
+  },
+  {
+    "step": 12,
+    "label": "move",
+    "details": {},
+    "pos": [
+      13,
+      1
+    ],
+    "estimate": [
+      13,
+      1
+    ],
+    "heading": [
+      1,
+      -1
+    ],
+    "items": [
+      {
+        "id": "item_0",
+        "category": "box",
+        "position": [
+          9,
+          3
+        ],
+        "state": "placed"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [
+      [
+        13,
+        1
+      ]
+    ],
+    "gap": 0.28
+  },
+  {
+    "step": 12,
+    "label": "navigation_arrived",
+    "details": {
+      "step": 12,
+      "event": "navigation_arrived",
+      "goal": [
+        13,
+        1
+      ]
+    },
+    "pos": [
+      13,
+      1
+    ],
+    "estimate": [
+      13,
+      1
+    ],
+    "heading": [
+      1,
+      -1
+    ],
+    "items": [
+      {
+        "id": "item_0",
+        "category": "box",
+        "position": [
+          9,
+          3
+        ],
+        "state": "placed"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [],
+    "gap": 0.28
+  },
+  {
+    "step": 12,
+    "label": "task_finished",
+    "details": {
+      "step": 12,
+      "event": "task_finished",
+      "success": true
+    },
+    "pos": [
+      13,
+      1
+    ],
+    "estimate": [
+      13,
+      1
+    ],
+    "heading": [
+      1,
+      -1
+    ],
+    "items": [
+      {
+        "id": "item_0",
+        "category": "box",
+        "position": [
+          9,
+          3
+        ],
+        "state": "placed"
+      }
+    ],
+    "carried": null,
+    "blocked": [],
+    "person": null,
+    "plan": [],
+    "gap": 0.28
+  }
+]

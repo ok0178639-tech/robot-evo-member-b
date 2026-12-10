@@ -1,0 +1,231 @@
+[
+  {
+    "step": 0,
+    "event": "reset",
+    "position": [
+      7,
+      7
+    ]
+  },
+  {
+    "step": 0,
+    "event": "mission_route_diagnostic",
+    "candidates": [
+      {
+        "object_id": "item_0",
+        "incoming": 6.414213562373095,
+        "outgoing": 6.0,
+        "delta": 0.4142135623730949
+      },
+      {
+        "object_id": "item_1",
+        "incoming": 5.414213562373095,
+        "outgoing": 12.414213562373096,
+        "delta": -7.000000000000001
+      },
+      {
+        "object_id": "item_2",
+        "incoming": 8.82842712474619,
+        "outgoing": 2.414213562373095,
+        "delta": 6.414213562373095
+      }
+    ],
+    "estimated_savings_m": 13.414213562373096,
+    "scope": "Public estimated map and hints; all planner expansions charged."
+  },
+  {
+    "step": 0,
+    "event": "task_order",
+    "object_id": "item_2",
+    "strategy": "route_cost"
+  },
+  {
+    "step": 1,
+    "event": "fault_injected",
+    "failure": "path_blocked"
+  },
+  {
+    "step": 8,
+    "event": "navigation_arrived",
+    "goal": [
+      2,
+      2
+    ]
+  },
+  {
+    "step": 8,
+    "event": "identified",
+    "object_id": "item_2",
+    "category": "tool",
+    "rgb": [
+      135,
+      95,
+      180
+    ],
+    "position": [
+      2,
+      2
+    ]
+  },
+  {
+    "step": 8,
+    "event": "manipulation",
+    "action": "pick",
+    "object_id": "item_2",
+    "position": [
+      2,
+      2
+    ],
+    "success": true
+  },
+  {
+    "step": 10,
+    "event": "navigation_arrived",
+    "goal": [
+      4,
+      3
+    ]
+  },
+  {
+    "step": 10,
+    "event": "manipulation",
+    "action": "place",
+    "object_id": "item_2",
+    "position": [
+      4,
+      3
+    ],
+    "success": true
+  },
+  {
+    "step": 10,
+    "event": "task_order",
+    "object_id": "item_0",
+    "strategy": "route_cost"
+  },
+  {
+    "step": 16,
+    "event": "navigation_arrived",
+    "goal": [
+      6,
+      3
+    ]
+  },
+  {
+    "step": 16,
+    "event": "identified",
+    "object_id": "item_0",
+    "category": "box",
+    "rgb": [
+      205,
+      109,
+      53
+    ],
+    "position": [
+      6,
+      3
+    ]
+  },
+  {
+    "step": 16,
+    "event": "manipulation",
+    "action": "pick",
+    "object_id": "item_0",
+    "position": [
+      6,
+      3
+    ],
+    "success": true
+  },
+  {
+    "step": 22,
+    "event": "navigation_arrived",
+    "goal": [
+      4,
+      3
+    ]
+  },
+  {
+    "step": 22,
+    "event": "manipulation",
+    "action": "place",
+    "object_id": "item_0",
+    "position": [
+      4,
+      3
+    ],
+    "success": true
+  },
+  {
+    "step": 22,
+    "event": "task_order",
+    "object_id": "item_1",
+    "strategy": "route_cost"
+  },
+  {
+    "step": 34,
+    "event": "navigation_arrived",
+    "goal": [
+      12,
+      6
+    ]
+  },
+  {
+    "step": 34,
+    "event": "identified",
+    "object_id": "item_1",
+    "category": "bottle",
+    "rgb": [
+      59,
+      160,
+      205
+    ],
+    "position": [
+      12,
+      6
+    ]
+  },
+  {
+    "step": 34,
+    "event": "manipulation",
+    "action": "pick",
+    "object_id": "item_1",
+    "position": [
+      12,
+      6
+    ],
+    "success": true
+  },
+  {
+    "step": 46,
+    "event": "navigation_arrived",
+    "goal": [
+      4,
+      3
+    ]
+  },
+  {
+    "step": 46,
+    "event": "manipulation",
+    "action": "place",
+    "object_id": "item_1",
+    "position": [
+      4,
+      3
+    ],
+    "success": true
+  },
+  {
+    "step": 53,
+    "event": "navigation_arrived",
+    "goal": [
+      7,
+      7
+    ]
+  },
+  {
+    "step": 53,
+    "event": "task_finished",
+    "success": true
+  }
+]
