@@ -53,6 +53,26 @@ def package(destination):
         if len(negatives) != 3 or not all(row['rejected'] for row in negatives):
             raise ValueError('Incomplete negative checks: ' + run)
 
+    for budget in (12, 24):
+        run = f'navlab_agent_v1_1_budget{budget}'
+        folder = ROOT / 'navigation_2d/results' / run
+        manifest = json.loads((folder / 'manifest.json').read_text(encoding='utf-8'))
+        for kind, hashes in manifest['source_hashes'].items():
+            prefix = 'navigation_2d/' + ('navlab_agent/' if kind == 'agent' else '')
+            for name, expected in hashes.items():
+                if files.get(prefix + name) != expected:
+                    raise ValueError('Agent source differs from actual experiment: ' + prefix + name)
+                hash_checks += 1
+        audit = json.loads((folder / 'independent_replay_audit.json').read_text())
+        if not all(v for v in audit.values() if isinstance(v, bool)):
+            raise ValueError('Incomplete research replay: ' + run)
+        negatives = json.loads((folder / 'negative_evidence_checks.json').read_text())
+        if len(negatives) != 3 or not all(r['rejected'] for r in negatives):
+            raise ValueError('Incomplete research negative checks: ' + run)
+    chain = json.loads((ROOT / 'navigation_2d/results/navlab_agent_continuation_v1_1/chain_verification.json').read_text())
+    if not chain['memory_and_search_statistics_chain_match']:
+        raise ValueError('Incomplete experience continuation')
+
     destination = Path(destination).resolve()
     if destination == ROOT or ROOT in destination.parents:
         raise ValueError('Write the package outside the repository')

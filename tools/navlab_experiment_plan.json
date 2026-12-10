@@ -1,0 +1,18 @@
+{
+  "recorded_before_formal_runs": true,
+  "project": "Stella NavLab Agent",
+  "seed_base": 117300,
+  "target_action_budgets": [12, 24],
+  "repeats_per_target_task": 3,
+  "target_tasks": 8,
+  "source_tasks": 8,
+  "source_cycles": 2,
+  "source_action_budget": 18,
+  "methods": ["fixed_global", "adaptive_search", "learned_search", "navlab_no_memory", "navlab_no_diagnosis", "navlab_agent"],
+  "fixed_accounting": "11 initial simulations per episode plus 4 per action; source learning is extra",
+  "primary_metric": "fixed penalized composite test loss from the existing benchmark contract",
+  "promotion": "zero final unsafe cases and contract misses; positive lower task-cluster 95% reduction interval against fixed_global and learned_search",
+  "negative_result_policy": "retain both budgets, ablations and all failed promotion decisions",
+  "test_policy": "all research decisions complete before held-out test execution; never feed test observations or promotion decisions back into memory",
+  "development_preflight": "seed 108800, 3 actions, 1 repeat; implementation validation only"
+}

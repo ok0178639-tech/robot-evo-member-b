@@ -13,6 +13,21 @@
 
 核心仿真、适配器与自动评测使用 Python 标准库，不依赖 ROS 或 Gazebo。视觉、抓取与碰撞的含义以随包二维模型为准。
 
+## 新增：Stella NavLab 实验研究 Agent
+
+在反馈搜索器之上增加问题诊断、假设管理、实验选择和跨任务经验复用。Agent 根据实际仿真观测安排下一项实验：先运行诊断小试，再补齐开发场景覆盖，最后通过独立开发验证才接受策略。正负经验均保存，未完成验证的候选不能替换当前策略。
+
+这是具有固定假设库与工具接口的规则式 Agent，运行不需要模型 API。诊断与控制框架由开发者编写，Agent 自主更新搜索分配与实验经验；不把它描述为自主改写代码或通用 RSI。
+
+[Agent 设计与运行方法](NAVLAB_AGENT.md) · [六组对照与实际结果](NAVLAB_RESULTS.md)
+
+两档实测中，完整 Agent 相对全局随机的最终综合成本分别降低约17.1%和2.6%，但相对复用源统计的搜索器优势尚不充分，去掉诊断的对照均值反而更好。因此保留回退，完整报告同时公开消融结果与未通过的发布决定。
+
+```bash
+python -m navigation_2d.navlab_agent research --task navigation_2d/navlab_agent/example_development.json --out navigation_2d/results/my_research --budget 18
+python -m navigation_2d.navlab_agent audit-research navigation_2d/results/my_research
+```
+
 ## 新增：根据实验反馈改进搜索方法
 
 最新源码位于 [`navigation_2d/`](navigation_2d/)。搜索器根据实际仿真收益更新搜索算子分配、参数搜索优先级和参数值提案分布，并将学到的方法保存、迁移到新任务后继续更新。候选算子库、搜索域和安全验收规则保持固定。
